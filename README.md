@@ -9,4 +9,13 @@ Répare ta station et ramène ton équipage entier. Jeu Windows 64 bits, en fran
 
 À partir de la version 11, le menu du jeu prévient quand une nouvelle version est sortie. Ta partie est gardée d'une version à l'autre.
 
-Windows peut afficher un avertissement, car le programme n'est pas signé.
+## « Windows a protégé votre ordinateur »
+
+Windows peut afficher ce message au premier lancement, avec « Éditeur inconnu ». Ce n'est pas une alerte virus : le jeu n'est pas signé et Windows ne le connaît pas encore.
+
+1. Vérifie que tu as bien téléchargé le jeu depuis cette page.
+2. Clique sur **Informations complémentaires**, puis sur **Exécuter quand même**.
+
+Si ton antivirus annonce une vraie menace, avec un nom de virus, ne lance pas le jeu.
+
+Pour vérifier ton fichier, ouvre PowerShell dans le dossier du jeu et tape `Get-FileHash .\Aphelie_N.exe`, en remplaçant `N` par le numéro de ta version. Pour la dernière version, le résultat doit être le même que `sha256_exe` dans [version.json](version.json), sans tenir compte des majuscules.
