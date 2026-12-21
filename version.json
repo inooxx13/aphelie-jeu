@@ -1,15 +1,15 @@
 {
-  "numero": 14,
-  "fichier": "Aphelie_14.zip",
-  "sha256": "58599528006061c84c22ef6854a6a0802ed0575ffe5edd28727dff7db6140b37",
-  "taille": 183931875,
-  "sha256_exe": "3860638d2a6a5090b2194a79abf33d40486af576d44e73262377c6d462aa599a",
-  "taille_exe": 423855008,
-  "notes": "• Une surprise pour Inox au lancement d'une partie. (mwarfou)",
+  "numero": 15,
+  "fichier": "Aphelie_15.zip",
+  "sha256": "5c958b4ff679d7cd468f2759541d5dcc206aa3d7b6eb7ce59f724c743199c04f",
+  "taille": 189353315,
+  "sha256_exe": "841b03aba2d8c5b6eeb40ace6b52d1bae33bff7516244665e423deeb9d33a9a5",
+  "taille_exe": 429282096,
+  "notes": "• L'équipage, les clients des contrats et les visiteurs du jour ont un visage. (inooxx13)\n• Construire une salle prend 2 minutes, puis un peu plus à chaque niveau. Les travaux avancent aussi pendant tes sorties. (inooxx13)\n• Rien ne s'affiche là où rien n'est construit : des passerelles relient les salles. (inooxx13)\n• Nouveau bouton « Construire » avec toutes les salles, leur prix et la durée des travaux. (inooxx13)\n• La surprise du lancement est retirée. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_14_maj.zip",
-    "sha256": "9c61a7eb190834e41d7a703558e547dfd971b7ed7f0851a2b24d860a8a15fc0f",
-    "taille": 10009872,
+    "fichier": "Aphelie_15_maj.zip",
+    "sha256": "69bf46c303a2a07b5322594eab8e4feadde6c61db1bd78d8824310b96214c2c1",
+    "taille": 15544337,
     "socle": 13
   }
 }
