@@ -1,9 +1,9 @@
 {
- "numero": 10,
- "fichier": "Aphelie_10.zip",
- "sha256": "689fca69b32689737ae56e77f6491adf031b72579f4d3fcadf339b584f597687",
- "taille": 188140103,
- "sha256_exe": "b34a1655dc8e2850cbc8ba2d492b7e9a6d8ab5e9daaa42935693b4a0c1f040c7",
- "taille_exe": 423798288,
- "notes": "Abordage des vaisseaux paralysés et nouveaux aliens."
+  "numero": 11,
+  "fichier": "Aphelie_11.zip",
+  "sha256": "cc49b39983935cc6e5425d9b412ca7163f25f2d5cae55cbcf633853aea000cee",
+  "taille": 183881041,
+  "sha256_exe": "4d349525e1930f0dcd9f567be488fce8756324b36247eac66d091f8175239a7c",
+  "taille_exe": 423802024,
+  "notes": "• Le menu prévient quand une nouvelle version est sortie.\n• Un bouton « Nouveautés » montre ce qui a changé dans chaque version."
 }
