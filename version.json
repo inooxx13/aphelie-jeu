@@ -1,9 +1,15 @@
 {
-  "numero": 13,
-  "fichier": "Aphelie_13.zip",
-  "sha256": "eb5c1c9dcb503b78da0799a119d0ab22a651fee19e040c8ac9e314b311a1794a",
-  "taille": 183929047,
-  "sha256_exe": "1a06464771af52ec53e6db2599fee244fed01d576311f6b1386669cb1df00f73",
-  "taille_exe": 423852568,
-  "notes": "• Le jeu se met à jour tout seul : il télécharge les changements avec une barre de progression, puis redémarre. Plus rien à dézipper à partir de la version 14. (inooxx13)\n• En pleine partie, la mise à jour attend le prochain lancement. La sauvegarde est gardée. (inooxx13)"
+  "numero": 14,
+  "fichier": "Aphelie_14.zip",
+  "sha256": "58599528006061c84c22ef6854a6a0802ed0575ffe5edd28727dff7db6140b37",
+  "taille": 183931875,
+  "sha256_exe": "3860638d2a6a5090b2194a79abf33d40486af576d44e73262377c6d462aa599a",
+  "taille_exe": 423855008,
+  "notes": "• Une surprise pour Inox au lancement d'une partie. (mwarfou)",
+  "maj": {
+    "fichier": "Aphelie_14_maj.zip",
+    "sha256": "9c61a7eb190834e41d7a703558e547dfd971b7ed7f0851a2b24d860a8a15fc0f",
+    "taille": 10009872,
+    "socle": 13
+  }
 }
