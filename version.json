@@ -1,15 +1,15 @@
 {
-  "numero": 15,
-  "fichier": "Aphelie_15.zip",
-  "sha256": "5c958b4ff679d7cd468f2759541d5dcc206aa3d7b6eb7ce59f724c743199c04f",
-  "taille": 189353315,
-  "sha256_exe": "841b03aba2d8c5b6eeb40ace6b52d1bae33bff7516244665e423deeb9d33a9a5",
-  "taille_exe": 429282096,
-  "notes": "• L'équipage, les clients des contrats et les visiteurs du jour ont un visage. (inooxx13)\n• Construire une salle prend 2 minutes, puis un peu plus à chaque niveau. Les travaux avancent aussi pendant tes sorties. (inooxx13)\n• Rien ne s'affiche là où rien n'est construit : des passerelles relient les salles. (inooxx13)\n• Nouveau bouton « Construire » avec toutes les salles, leur prix et la durée des travaux. (inooxx13)\n• La surprise du lancement est retirée. (inooxx13)",
+  "numero": 16,
+  "fichier": "Aphelie_16.zip",
+  "sha256": "cbf15cebf3fed2f3e68f3c35ef91e88cf9c8f24dc1a4cb183de7f52ae2aa0467",
+  "taille": 189373308,
+  "sha256_exe": "cb95ff4b97627c0f2083621916d9bd71d0c808e83b1cea10d56ca9e5ffb6afff",
+  "taille_exe": 429302632,
+  "notes": "• Toutes les touches se changent dans « Commandes », depuis le menu ou la pause. (inooxx13)\n• La manette marche partout : en vol, en scaphandre, à la station, en mission et dans les menus. (inooxx13)\n• Le mémorial est toujours relié à la station par une passerelle. (inooxx13)\n• Sensibilité, vitesse du curseur et sens du stick réglables. Les textes du jeu montrent tes propres touches. (inooxx13)\n• La fenêtre des nouveautés se ferme à nouveau : les longs textes défilent, et Échap ferme les fenêtres. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_15_maj.zip",
-    "sha256": "69bf46c303a2a07b5322594eab8e4feadde6c61db1bd78d8824310b96214c2c1",
-    "taille": 15544337,
+    "fichier": "Aphelie_16_maj.zip",
+    "sha256": "34991e46bc8ace9060331f0c6311b7d93d17d663f6e2d3025f624fe1ec4a33ba",
+    "taille": 15649021,
     "socle": 13
   }
 }
