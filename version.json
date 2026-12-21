@@ -1,9 +1,9 @@
 {
-  "numero": 12,
-  "fichier": "Aphelie_12.zip",
-  "sha256": "a2faf68c5f3d2c0d10316446d8daf5fce5e4fac39d46f509bddc666b352d06de",
-  "taille": 183923331,
-  "sha256_exe": "d3bb841eac3d02a9b080ad23770fb2afb1e474a609104eb356466ba782441150",
-  "taille_exe": 423845360,
-  "notes": "• Six factions : pirates, mercenaires, marchands, contrebandiers, explorateurs, royalistes. Chacune a ses contrats, dont huit se jouent en vol. (mwarfou)\n• Le visiteur du jour a un vrai quai, avec une piste pour sa navette. (inooxx13)\n• L'équipage apporte les caisses au visiteur, qui repart ensuite avec sa navette. (inooxx13)\n• Renommée : elle monte quand ta station tient parole, et améliore les prix. (inooxx13)"
+  "numero": 13,
+  "fichier": "Aphelie_13.zip",
+  "sha256": "eb5c1c9dcb503b78da0799a119d0ab22a651fee19e040c8ac9e314b311a1794a",
+  "taille": 183929047,
+  "sha256_exe": "1a06464771af52ec53e6db2599fee244fed01d576311f6b1386669cb1df00f73",
+  "taille_exe": 423852568,
+  "notes": "• Le jeu se met à jour tout seul : il télécharge les changements avec une barre de progression, puis redémarre. Plus rien à dézipper à partir de la version 14. (inooxx13)\n• En pleine partie, la mise à jour attend le prochain lancement. La sauvegarde est gardée. (inooxx13)"
 }
