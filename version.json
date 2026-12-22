@@ -1,15 +1,15 @@
 {
-  "numero": 26,
-  "fichier": "Aphelie_26.zip",
-  "sha256": "39a4734374d0cdd5a7030596ebe5c7b31a202d801eccb1670b758bd202a0300d",
-  "taille": 207261351,
-  "sha256_exe": "b89986390cb32e9505766218300e8cf1427fef8e0dcd2677febf81850c3ffe6e",
-  "taille_exe": 447264832,
-  "notes": "• Ton vaisseau grandit : navette, frégate, puis croiseur, avec plus de coque, plus de soute et des planètes plus lointaines. Les parties en cours gardent leur vaisseau et leurs planètes. (inooxx13)\n• Derrière la Porte : L'Autre Rive, une sixième planète de verre noir, avec trois nouvelles créatures. (inooxx13)\n• Deux nouveaux chapitres et une vraie fin. (inooxx13)\n• Grands travaux : cinq gros chantiers pour dépenser tes crédits, jusqu'au Phare d'Aphélie. (inooxx13)\n• Chantier : un bouton pour élargir toute la coque d'un coup. (inooxx13)",
+  "numero": 27,
+  "fichier": "Aphelie_27.zip",
+  "sha256": "621310abedb349b57384f43503ed9a7caf2727febc0e2fe38a9c51b33d2e0cf1",
+  "taille": 207291431,
+  "sha256_exe": "615f887f38b2cab3bb25672ff03b67af6f682d4d97e8d60b3030e6302c9b7c7a",
+  "taille_exe": 447295496,
+  "notes": "• Factions rivales : chaque camp a ses ennemis et son allié. L'effet d'un contrat sur chaque camp est affiché avant d'accepter. (inooxx13)\n• Neuf dilemmes où deux camps demandent ton aide en même temps, et une grande affaire en trois étapes pour chaque camp. (inooxx13)\n• Un camp fâché tend des embuscades et monte ses prix ; un camp ami envoie des cadeaux et des renforts en vol. (inooxx13)\n• Au sol : secourir un équipage, tenir un relais ou abattre une créature géante. (inooxx13)\n• Trois niveaux de difficulté, à changer quand tu veux dans le menu de pause. (inooxx13)\n• Au sol, l'équipage ne reste plus coincé derrière les rochers. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_26_maj.zip",
-    "sha256": "306de103dbc456c7f89920be044618357e9c2b39187bf88cbc103575abd98c13",
-    "taille": 33758955,
+    "fichier": "Aphelie_27_maj.zip",
+    "sha256": "f27dea4a8686eac64d581594be05fae1ae64c9fd01a48d50a50f5c85caf94140",
+    "taille": 33794952,
     "socle": 13
   }
 }
