@@ -1,15 +1,15 @@
 {
-  "numero": 30,
-  "fichier": "Aphelie_30.zip",
-  "sha256": "9aff3044dc2842649aac6f6e2f72f0ae7e56d7be2145310e1210bb233aee1835",
-  "taille": 212721046,
-  "sha256_exe": "5cfd5c2ff216746bd69ec2df5e651c309a11a8bf4e4b3fc4e2fc876632fa6d31",
-  "taille_exe": 452735032,
-  "notes": "• Marche toi-même ! Touche C : tu prends la place de quelqu'un, à la station, au sol et dans les vaisseaux abordés. Par-dessus l'épaule ou par les yeux, avec V. (inooxx13)\n• Tu vises et tu tires avec la souris ou la manette. Bouge pour esquiver. Garde E appuyé pour miner, réparer ou relever quelqu'un. (inooxx13)\n• Ton équipe marche avec toi, ou part en vadrouille : touche F. Avec G, tu l'envoies où tu regardes. (inooxx13)\n• Vue de l'intérieur, la station a de vrais murs, des plafonds et des couloirs voûtés. (inooxx13)",
+  "numero": 31,
+  "fichier": "Aphelie_31.zip",
+  "sha256": "5d773ae428b30e5fa322b37d53cf901e9c988875fdfb678328fa2656b4958451",
+  "taille": 213226812,
+  "sha256_exe": "3d55a8ed96981c5f84fe145a840fa14be1dbd0bdb80b02c47b9495071b0c471b",
+  "taille_exe": 453243304,
+  "notes": "• De vrais mouvements : pas de côté, marche arrière, sprint, et l'arme tenue à deux mains, pointée vers la cible. (inooxx13)\n• À pied : une roulade pour esquiver, et Ctrl pour s'accroupir. Accroupi, une balle fait moins mal. Les touches s'affichent à l'écran. (inooxx13)\n• La station vit : on mange assis, on jardine, on répare à genoux, on discute, on téléphone. (inooxx13)\n• Les pieds suivent les pentes, les têtes te regardent passer, et on soigne à genoux. (inooxx13)\n• En scaphandre, le corps flotte vraiment. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_30_maj.zip",
-    "sha256": "ad6d357e6e7fb3c6726b612539dbd4a819b7bd13e920ef23577668af2066ab90",
-    "taille": 39236871,
+    "fichier": "Aphelie_31_maj.zip",
+    "sha256": "2ff82730274c154feeadd2e550db5e3d5d240da72a52c856de19045bc78040ea",
+    "taille": 39744630,
     "socle": 13
   }
 }
