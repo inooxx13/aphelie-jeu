@@ -1,15 +1,15 @@
 {
-  "numero": 38,
-  "fichier": "Aphelie_38.zip",
-  "sha256": "08ea4bdbb4ca56d83c8e55bf9ccef2b09579c01a9ad3e9ff062aa7e7c7a6d0b5",
-  "taille": 219409152,
-  "sha256_exe": "83eaa8d061ed9adb0381ff35eca27e07a1345b5b0bd3efa08913c2eb68e2a7d7",
-  "taille_exe": 459488168,
-  "notes": "• Harpon ! Devant un vaisseau paralysé, F tire le harpon : le câble le ramène contre toi, et les écoutilles s'accrochent. À deux, la tourelle peut aussi le tirer. (inooxx13)\n• Abordages : chaque vaisseau a son plan, selon sa forme. 54 pièces différentes, selon le camp et la taille : taverne, arène, serre, coffre, chenil… (inooxx13)\n• Les pièces déjà vues reviennent rarement. (inooxx13)\n• Des prisonniers à libérer : ramène-les au sas pour des crédits et du respect. Certains voudront rester. (inooxx13)\n• Méfie-toi des cages et des robots. (inooxx13)\n• Menu Échap rangé : six boutons, et une seule page « Réglages » pour le son, l'écran, la difficulté et les touches. (inooxx13)",
+  "numero": 39,
+  "fichier": "Aphelie_39.zip",
+  "sha256": "fd8089441ce55d6f022754999d7fbfad5e90783a703fd2c2eed9087c1cfd36b0",
+  "taille": 219672627,
+  "sha256_exe": "376e8cefd7a2ec927684bb417faf3ffc9f97da76003164850f15df3686932cdb",
+  "taille_exe": 459750696,
+  "notes": "• Cellules : une nouvelle salle pour ceux qui se rendent pendant un abordage. Échange-les, libère-les, partage un repas ou propose-leur de rester. (inooxx13)\n• Quarantaine : les malades y guérissent plus vite, et la porte tient. (inooxx13)\n• Ramène une bête vivante d'une sortie pour l'étudier : des données, de la résine, puis une dose de sérum. (inooxx13)\n• Attention aux pannes : une salle cassée la nuit laisse filer quelqu'un. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_38_maj.zip",
-    "sha256": "85bfc9ca9d47c67928cc65e5b7db09a5dd39f69b0705b2fcabc299a8758c6dbd",
-    "taille": 45952371,
+    "fichier": "Aphelie_39_maj.zip",
+    "sha256": "687525a4d51696aee51d9caf150a5d112c2be26d794c85833cd0e4cffd63d602",
+    "taille": 46214832,
     "socle": 13
   }
 }
