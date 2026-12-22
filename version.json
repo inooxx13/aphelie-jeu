@@ -1,15 +1,15 @@
 {
-  "numero": 25,
-  "fichier": "Aphelie_25.zip",
-  "sha256": "ffa1068f424c0f1ba7d2b0f1a577b3913373d04b52a0a9202a224dcdf5201fde",
-  "taille": 206784185,
-  "sha256_exe": "292b4f3eeeb42c2ab020f5f29c8cecbe7068ccd06374cf49839bd701d75d2f3b",
-  "taille_exe": 446787104,
-  "notes": "• Chantier du vaisseau refait en trois étapes : Structure, Équiper, Vérifier. (inooxx13)\n• Neuf salles toutes prêtes à poser d'un coup, avec murs, porte et meubles. (inooxx13)\n• Câbles et tuyaux se branchent tout seuls. Tu peux encore les tirer à la main. (inooxx13)\n• L'effet sur l'énergie, l'air ou la vitesse s'affiche avant de poser. (inooxx13)\n• Le jeu liste ce qui ne va pas à bord et propose de le réparer. (inooxx13)\n• Corrigé : une chasseuse de primes réclamait parfois une recrue déjà partie. (inooxx13)",
+  "numero": 26,
+  "fichier": "Aphelie_26.zip",
+  "sha256": "39a4734374d0cdd5a7030596ebe5c7b31a202d801eccb1670b758bd202a0300d",
+  "taille": 207261351,
+  "sha256_exe": "b89986390cb32e9505766218300e8cf1427fef8e0dcd2677febf81850c3ffe6e",
+  "taille_exe": 447264832,
+  "notes": "• Ton vaisseau grandit : navette, frégate, puis croiseur, avec plus de coque, plus de soute et des planètes plus lointaines. Les parties en cours gardent leur vaisseau et leurs planètes. (inooxx13)\n• Derrière la Porte : L'Autre Rive, une sixième planète de verre noir, avec trois nouvelles créatures. (inooxx13)\n• Deux nouveaux chapitres et une vraie fin. (inooxx13)\n• Grands travaux : cinq gros chantiers pour dépenser tes crédits, jusqu'au Phare d'Aphélie. (inooxx13)\n• Chantier : un bouton pour élargir toute la coque d'un coup. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_25_maj.zip",
-    "sha256": "e53d918eb918d645f41084879a0e0a81fdfb92a30d3e95a6b37b968ddf3c07a6",
-    "taille": 33263171,
+    "fichier": "Aphelie_26_maj.zip",
+    "sha256": "306de103dbc456c7f89920be044618357e9c2b39187bf88cbc103575abd98c13",
+    "taille": 33758955,
     "socle": 13
   }
 }
