@@ -1,15 +1,15 @@
 {
-  "numero": 34,
-  "fichier": "Aphelie_34.zip",
-  "sha256": "e6445a38e06b8e289e0d96d323c37a987b5866d5415e9c80a89f98ef144d9f83",
-  "taille": 215098306,
-  "sha256_exe": "875835b181c4c99d81c8e3b104ec7084f686b0814de740b597a4f5478a598aeb",
-  "taille_exe": 455127416,
-  "notes": "• Jouer à deux dans le même vaisseau ! Menu « Jouer à deux » : crée une invitation, envoie le code, et l'autre joueur monte à bord dès que tu décolles. (inooxx13)\n• L'un pilote. L'autre tient une tourelle qui tire tout autour, ou soude les brèches et renforce le bouclier (touche T). (inooxx13)\n• Touche Y : proposer d'échanger les postes en plein vol. (inooxx13)\n• L'invité joue dans la partie de l'autre : la sienne ne change pas. Il faut avoir la même version tous les deux. (inooxx13)",
+  "numero": 35,
+  "fichier": "Aphelie_35.zip",
+  "sha256": "220726baa31863a9a5ed6cdf94d91f9c22896e753b934e777dcdb06724ebbb74",
+  "taille": 215125403,
+  "sha256_exe": "906efd4d5e5a14c3e8329ae84d5fdaaf67e11f6ab907c57b0c5ffdcac6e2fa97",
+  "taille_exe": 455157272,
+  "notes": "• Les soldats orcs ont enfin leur vraie tête : capitaine, matelot, vieux loup, canonnier, cogneur et mousse, chacun en deux tenues. (mwarfou)\n• On les croise en abordant un vaisseau orc, avec leurs pétoires, leurs harpons et leurs gros canons. (mwarfou)",
   "maj": {
-    "fichier": "Aphelie_34_maj.zip",
-    "sha256": "9c6fbd4260a5188fa52840e2533002cb9dae398eae548f6951bff77eef3250d1",
-    "taille": 41622630,
+    "fichier": "Aphelie_35_maj.zip",
+    "sha256": "b59f28eb935c7655e8466ed3388bd957087885df3beac25365bbe4b3f50d41eb",
+    "taille": 41651178,
     "socle": 13
   }
 }
