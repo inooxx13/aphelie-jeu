@@ -1,15 +1,15 @@
 {
-  "numero": 22,
-  "fichier": "Aphelie_22.zip",
-  "sha256": "0e348fb932711d2d036baf85beaa82e1a62b2fafbd3f2ec1eafc122a21324820",
-  "taille": 190076594,
-  "sha256_exe": "4885a928aeab7d853684609c4b35a2433f865d2cb99b58e16226f73fa02a457d",
-  "taille_exe": 430055112,
-  "notes": "• Nouvelle salle : la fonderie. Le métal devient de l'acier, puis du câblage, de l'alliage, des processeurs, des cellules d'énergie et du biocomposite. (inooxx13)\n• Les fours tournent pendant tes sorties et quand le jeu est fermé. (inooxx13)\n• Trempe des armes : jusqu'à 45 % de dégâts en plus. (inooxx13)\n• Les pièces du vaisseau montent jusqu'au niveau 5. Les salles demandent de l'acier à partir du niveau 3. (inooxx13)\n• Contrats et livraisons réclament ces produits, seulement quand tu sais les fabriquer. (inooxx13)",
+  "numero": 23,
+  "fichier": "Aphelie_23.zip",
+  "sha256": "b52c03e2587636abf60f2be39967973d961ab3da8c52522d238903b2aa00553c",
+  "taille": 190085033,
+  "sha256_exe": "68ff32716d01df025e0c069332e6dc3cb2a93de126df58c37f025c3aa8039470",
+  "taille_exe": 430063960,
+  "notes": "• Arbre de recherche refait : quatre branches, Industrie, Navigation, Combat et Vie à bord. (inooxx13)\n• 25 nouvelles recherches : robots fondeurs, four d'appoint, cartes stellaires, tuyères réglées, lasers focalisés, trousses de combat, hydroponie… (inooxx13)\n• Les plus avancées demandent des produits de la fonderie et un meilleur laboratoire. (inooxx13)\n• Tes recherches déjà trouvées sont gardées. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_22_maj.zip",
-    "sha256": "ad87b1513331919c79b51995c82465d05a1e565c21d4d81d523055c35bf4d482",
-    "taille": 16510502,
+    "fichier": "Aphelie_23_maj.zip",
+    "sha256": "042a5fe906a2a4c449165abca57218006036266517798b29ddded5c759d097f7",
+    "taille": 16539955,
     "socle": 13
   }
 }
