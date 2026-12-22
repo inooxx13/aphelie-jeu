@@ -1,15 +1,15 @@
 {
-  "numero": 27,
-  "fichier": "Aphelie_27.zip",
-  "sha256": "621310abedb349b57384f43503ed9a7caf2727febc0e2fe38a9c51b33d2e0cf1",
-  "taille": 207291431,
-  "sha256_exe": "615f887f38b2cab3bb25672ff03b67af6f682d4d97e8d60b3030e6302c9b7c7a",
-  "taille_exe": 447295496,
-  "notes": "• Factions rivales : chaque camp a ses ennemis et son allié. L'effet d'un contrat sur chaque camp est affiché avant d'accepter. (inooxx13)\n• Neuf dilemmes où deux camps demandent ton aide en même temps, et une grande affaire en trois étapes pour chaque camp. (inooxx13)\n• Un camp fâché tend des embuscades et monte ses prix ; un camp ami envoie des cadeaux et des renforts en vol. (inooxx13)\n• Au sol : secourir un équipage, tenir un relais ou abattre une créature géante. (inooxx13)\n• Trois niveaux de difficulté, à changer quand tu veux dans le menu de pause. (inooxx13)\n• Au sol, l'équipage ne reste plus coincé derrière les rochers. (inooxx13)",
+  "numero": 28,
+  "fichier": "Aphelie_28.zip",
+  "sha256": "7a56d7e75f252aa67ecd9f2f4608b33b9d01e969339042a8837ec4fe4b8d0b29",
+  "taille": 207357591,
+  "sha256_exe": "4a8e718914513433e909026d1f92df1a668f9be782424eb37d71e7c2d9e73a67",
+  "taille_exe": 447365200,
+  "notes": "• La vie à bord : des incendies qui s'étendent et des fuites d'air qui vident la station. Une ronde aux Ateliers les évite pour la journée. (inooxx13)\n• Amitiés et disputes, où tu tranches. Maëlle, Idris et Noor ont chacun une histoire à deux fins, et chaque recrue te demandera un service. (inooxx13)\n• Six compétences qui progressent, des dons, et un bouton « Recruter » avec trois candidats au choix. (inooxx13)\n• Commandes : une page pour le clavier, une pour la manette. Tab ferme une page et ramène à la station. (inooxx13)\n• Cinq parties au choix, à copier ou à effacer. Un guide pour les premières minutes, puis des conseils au bon moment. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_27_maj.zip",
-    "sha256": "f27dea4a8686eac64d581594be05fae1ae64c9fd01a48d50a50f5c85caf94140",
-    "taille": 33794952,
+    "fichier": "Aphelie_28_maj.zip",
+    "sha256": "71f400067c58934ce1324c1ef062b776fedb127a6abe6898084086cb792ce537",
+    "taille": 33864163,
     "socle": 13
   }
 }
