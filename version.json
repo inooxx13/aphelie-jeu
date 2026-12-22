@@ -1,15 +1,15 @@
 {
-  "numero": 16,
-  "fichier": "Aphelie_16.zip",
-  "sha256": "cbf15cebf3fed2f3e68f3c35ef91e88cf9c8f24dc1a4cb183de7f52ae2aa0467",
-  "taille": 189373308,
-  "sha256_exe": "cb95ff4b97627c0f2083621916d9bd71d0c808e83b1cea10d56ca9e5ffb6afff",
-  "taille_exe": 429302632,
-  "notes": "• Toutes les touches se changent dans « Commandes », depuis le menu ou la pause. (inooxx13)\n• La manette marche partout : en vol, en scaphandre, à la station, en mission et dans les menus. (inooxx13)\n• Le mémorial est toujours relié à la station par une passerelle. (inooxx13)\n• Sensibilité, vitesse du curseur et sens du stick réglables. Les textes du jeu montrent tes propres touches. (inooxx13)\n• La fenêtre des nouveautés se ferme à nouveau : les longs textes défilent, et Échap ferme les fenêtres. (inooxx13)",
+  "numero": 17,
+  "fichier": "Aphelie_17.zip",
+  "sha256": "6f6eb3733f6fcec229f98fba574b04cbb65fcc099044b215d31495f4a2427169",
+  "taille": 189977924,
+  "sha256_exe": "51b570b17de8720264d7b569e77a95f0650b14dff74adea93e056eb7bc7cf817",
+  "taille_exe": 429943232,
+  "notes": "• Ton vaisseau se construit comme une vraie maison : cloisons, portes, sols, meubles et pièces reconnues (cabine, cuisine, salle des machines…). (inooxx13)\n• Chaque pièce posée s'améliore sur 3 niveaux avec tes ressources : bouclier, soute, réservoirs, canons, air. (inooxx13)\n• Carburant et soute : fais le plein avant de partir, et agrandis la soute pour rapporter plus. (inooxx13)\n• Le confort à bord remonte le moral de l'équipage. (inooxx13)\n• Zones de récolte refaites : sols, roches, plantes, cristaux, brume et lumière propres à chaque secteur. (inooxx13)\n• Interface toute neuve : police, barre de ressources, carte radar, portraits, fenêtres et boutons. (inooxx13)\n• Des repères signalent le butin proche de l'équipe. (inooxx13)\n• Sensibilité et sens de la souris réglables dans « Commandes ». (inooxx13)\n• Bouton « Rafraîchir » dans le menu et la pause, pour chercher une mise à jour. (inooxx13)\n• Console d'essai (F10) : ressources, soins, combats et travaux instantanés, pour tester. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_16_maj.zip",
-    "sha256": "34991e46bc8ace9060331f0c6311b7d93d17d663f6e2d3025f624fe1ec4a33ba",
-    "taille": 15649021,
+    "fichier": "Aphelie_17_maj.zip",
+    "sha256": "6e812f70a167c3262355069685fe3683c42de6f0a97761f677f1749ea6385844",
+    "taille": 16372962,
     "socle": 13
   }
 }
