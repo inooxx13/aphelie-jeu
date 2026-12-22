@@ -1,15 +1,15 @@
 {
-  "numero": 36,
-  "fichier": "Aphelie_36.zip",
-  "sha256": "156ec633d9d544948d25ea640c371d573f4f0154a6f2ed2f247981a710a0775d",
-  "taille": 219145178,
-  "sha256_exe": "ad6f09b23d8bbe4a37a8c527e40c207176c51235ec23e1739971cdf8f35c6d20",
-  "taille_exe": 459187688,
-  "notes": "• Faction orque : il n'y a plus un seul humain dans ton camp. Équipage, recrues, clients et visiteurs ont un corps, un visage et un nom orcs. (mwarfou)\n• Ta flotte devient pirate : une barque à voile, un voilier, un bélier et une grande gueule qui mange la roche. (mwarfou)\n• Le clan t'offre un vaisseau orc, proposé dès l'ouverture de ta partie. L'ancien reste au hangar. (mwarfou)\n• Si tu quittes les orcs, chacun retrouve sa tête et son nom. (mwarfou)",
+  "numero": 38,
+  "fichier": "Aphelie_38.zip",
+  "sha256": "08ea4bdbb4ca56d83c8e55bf9ccef2b09579c01a9ad3e9ff062aa7e7c7a6d0b5",
+  "taille": 219409152,
+  "sha256_exe": "83eaa8d061ed9adb0381ff35eca27e07a1345b5b0bd3efa08913c2eb68e2a7d7",
+  "taille_exe": 459488168,
+  "notes": "• Harpon ! Devant un vaisseau paralysé, F tire le harpon : le câble le ramène contre toi, et les écoutilles s'accrochent. À deux, la tourelle peut aussi le tirer. (inooxx13)\n• Abordages : chaque vaisseau a son plan, selon sa forme. 54 pièces différentes, selon le camp et la taille : taverne, arène, serre, coffre, chenil… (inooxx13)\n• Les pièces déjà vues reviennent rarement. (inooxx13)\n• Des prisonniers à libérer : ramène-les au sas pour des crédits et du respect. Certains voudront rester. (inooxx13)\n• Méfie-toi des cages et des robots. (inooxx13)\n• Menu Échap rangé : six boutons, et une seule page « Réglages » pour le son, l'écran, la difficulté et les touches. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_36_maj.zip",
-    "sha256": "f66808ada9aedca457fd04e30f1ea64a6acef5a791eda76c9309ac9be1bc035f",
-    "taille": 45680265,
+    "fichier": "Aphelie_38_maj.zip",
+    "sha256": "85bfc9ca9d47c67928cc65e5b7db09a5dd39f69b0705b2fcabc299a8758c6dbd",
+    "taille": 45952371,
     "socle": 13
   }
 }
