@@ -1,15 +1,15 @@
 {
-  "numero": 24,
-  "fichier": "Aphelie_24.zip",
-  "sha256": "254812fe130103d7483be128982394f7551493b4fcda66f6a3bcb6df3fb7aacd",
-  "taille": 206758229,
-  "sha256_exe": "a0ee29f940f426425bcf0f419702a8a9415c087db105bf2141d4deea141ebdbe",
-  "taille_exe": 446761240,
-  "notes": "• Interface refaite : barre d'icônes à gauche, pages plein écran avec la station floutée derrière. (inooxx13)\n• Un point orange sur une icône signale ce qui t'attend. (inooxx13)\n• 95 nouveaux dessins : objets, armes, salles, planètes, emblèmes des factions. (inooxx13)\n• Nouveau bestiaire : chaque créature vaincue y apparaît. Ouvre-le depuis Journée ou avant une expédition. (inooxx13)",
+  "numero": 25,
+  "fichier": "Aphelie_25.zip",
+  "sha256": "ffa1068f424c0f1ba7d2b0f1a577b3913373d04b52a0a9202a224dcdf5201fde",
+  "taille": 206784185,
+  "sha256_exe": "292b4f3eeeb42c2ab020f5f29c8cecbe7068ccd06374cf49839bd701d75d2f3b",
+  "taille_exe": 446787104,
+  "notes": "• Chantier du vaisseau refait en trois étapes : Structure, Équiper, Vérifier. (inooxx13)\n• Neuf salles toutes prêtes à poser d'un coup, avec murs, porte et meubles. (inooxx13)\n• Câbles et tuyaux se branchent tout seuls. Tu peux encore les tirer à la main. (inooxx13)\n• L'effet sur l'énergie, l'air ou la vitesse s'affiche avant de poser. (inooxx13)\n• Le jeu liste ce qui ne va pas à bord et propose de le réparer. (inooxx13)\n• Corrigé : une chasseuse de primes réclamait parfois une recrue déjà partie. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_24_maj.zip",
-    "sha256": "076051d866aea7bf6f8d6b5dbda7b0b571df10f28e9e839076922f531bcb860d",
-    "taille": 33237293,
+    "fichier": "Aphelie_25_maj.zip",
+    "sha256": "e53d918eb918d645f41084879a0e0a81fdfb92a30d3e95a6b37b968ddf3c07a6",
+    "taille": 33263171,
     "socle": 13
   }
 }
