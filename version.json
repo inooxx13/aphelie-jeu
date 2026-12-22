@@ -1,15 +1,15 @@
 {
-  "numero": 35,
-  "fichier": "Aphelie_35.zip",
-  "sha256": "220726baa31863a9a5ed6cdf94d91f9c22896e753b934e777dcdb06724ebbb74",
-  "taille": 215125403,
-  "sha256_exe": "906efd4d5e5a14c3e8329ae84d5fdaaf67e11f6ab907c57b0c5ffdcac6e2fa97",
-  "taille_exe": 455157272,
-  "notes": "• Les soldats orcs ont enfin leur vraie tête : capitaine, matelot, vieux loup, canonnier, cogneur et mousse, chacun en deux tenues. (mwarfou)\n• On les croise en abordant un vaisseau orc, avec leurs pétoires, leurs harpons et leurs gros canons. (mwarfou)",
+  "numero": 36,
+  "fichier": "Aphelie_36.zip",
+  "sha256": "156ec633d9d544948d25ea640c371d573f4f0154a6f2ed2f247981a710a0775d",
+  "taille": 219145178,
+  "sha256_exe": "ad6f09b23d8bbe4a37a8c527e40c207176c51235ec23e1739971cdf8f35c6d20",
+  "taille_exe": 459187688,
+  "notes": "• Faction orque : il n'y a plus un seul humain dans ton camp. Équipage, recrues, clients et visiteurs ont un corps, un visage et un nom orcs. (mwarfou)\n• Ta flotte devient pirate : une barque à voile, un voilier, un bélier et une grande gueule qui mange la roche. (mwarfou)\n• Le clan t'offre un vaisseau orc, proposé dès l'ouverture de ta partie. L'ancien reste au hangar. (mwarfou)\n• Si tu quittes les orcs, chacun retrouve sa tête et son nom. (mwarfou)",
   "maj": {
-    "fichier": "Aphelie_35_maj.zip",
-    "sha256": "b59f28eb935c7655e8466ed3388bd957087885df3beac25365bbe4b3f50d41eb",
-    "taille": 41651178,
+    "fichier": "Aphelie_36_maj.zip",
+    "sha256": "f66808ada9aedca457fd04e30f1ea64a6acef5a791eda76c9309ac9be1bc035f",
+    "taille": 45680265,
     "socle": 13
   }
 }
