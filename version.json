@@ -1,15 +1,15 @@
 {
-  "numero": 32,
-  "fichier": "Aphelie_32.zip",
-  "sha256": "e172a86935b909f9228a9571963db736914a2552752d691f83b6ac9252755dac",
-  "taille": 213258070,
-  "sha256_exe": "da18dc131c10eb3eea47f89449e2d29416c9518d0114037370cce454b89189d2",
-  "taille_exe": 453275000,
-  "notes": "• À pied, touche B (Y à la manette) : aménage la station toi-même ! La salle ou l'objet apparaît en hologramme devant toi, et tu le poses où tu veux. (inooxx13)\n• Choisis la place de chaque salle, et change-la quand tu veux, gratuitement. Un petit plan t'aide à viser. (inooxx13)\n• 14 objets à poser : canapé, plante, aquarium, borne à musique, tapis… L'équipage s'en sert, et une station confortable remonte le moral chaque jour. (inooxx13)\n• Vue de haut : « Plan de la station » dans la page Construire. (inooxx13)",
+  "numero": 33,
+  "fichier": "Aphelie_33.zip",
+  "sha256": "22babae92a02777899684de418a42f21a10a8a685484c6b05758c989027a3b1a",
+  "taille": 215052777,
+  "sha256_exe": "85d809c7573e208b6b804cec4177ace0b1e7ed2f068879a0724ef22ee7fd85a8",
+  "taille_exe": 455078624,
+  "notes": "• Les orcs débarquent : une faction de pillards sur des bateaux pirates de l'espace, avec sa boutique et ses contrats. (mwarfou)\n• Un orc peut prendre un astéroïde en vol, l'aménager au hangar et en faire son vaisseau. (mwarfou)\n• Kamikazes : une rampe pour les lancer. Les orcs en ont aussi ! Et un éperon pour foncer dans le tas. (mwarfou)\n• Le hangar : 138 vaisseaux à acheter, 18 par camp, et de nouvelles armes. (mwarfou)",
   "maj": {
-    "fichier": "Aphelie_32_maj.zip",
-    "sha256": "25d7e6609675fbc9218cad8386f233dc8aa9c3c3ef5ad007a07e4b21b757331a",
-    "taille": 39776041,
+    "fichier": "Aphelie_33_maj.zip",
+    "sha256": "01cd8d46821e85b218784fdd6260a67fb95e26086ceae0ff43fed094ddc8be5a",
+    "taille": 41574123,
     "socle": 13
   }
 }
