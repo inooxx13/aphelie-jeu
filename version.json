@@ -1,15 +1,15 @@
 {
-  "numero": 18,
-  "fichier": "Aphelie_18.zip",
-  "sha256": "f5a9619771e0d91ec59567e6b8f899af519523b465a4f9a7e9fe77670c24e376",
-  "taille": 190004490,
-  "sha256_exe": "1c8311232a12de318123877ba5db94f742f40a567111395c0d7fca91474def13",
-  "taille_exe": 429967192,
-  "notes": "• Abordage pour de vrai : donne l'assaut et bats-toi à l'intérieur du vaisseau paralysé, pièce par pièce. (inooxx13)\n• Le plan change selon l'ennemi : chasseur, canonnière, transport ou croiseur, avec soute, armurerie, machines, couchettes et cabine. (inooxx13)\n• Les marins se défendent, donnent l'alerte et se mettent à l'abri. Certains se rendent : prime, rançon, et parfois une recrue. (inooxx13)\n• Les portes et les murs cachent la vue : chaque pièce se découvre en entrant. (inooxx13)",
+  "numero": 21,
+  "fichier": "Aphelie_21.zip",
+  "sha256": "c7e8aa35bfaf0c8387a66a0463c5cbcf306e3589f2a2d624d3f25853db5cf7c8",
+  "taille": 190057980,
+  "sha256_exe": "40e63be2a22a61d6760b21f0196ecaacaacd24b1bf5e3b97248eea2a00ebfefd",
+  "taille_exe": 430036240,
+  "notes": "• Nouveau menu « Commerce » : le respect de toutes les factions d'un seul coup d'œil. (inooxx13)\n• Chaque faction a sa boutique : pièces de vaisseau, armes et ressources s'ouvrent quand elle te respecte, avec une remise. (inooxx13)\n• Demandes de livraison : apporte ce qu'une faction réclame pour gagner des crédits et du respect, ou pour te racheter. (inooxx13)\n• Commande des ressources : elles arrivent à la station le lendemain. (inooxx13)\n• Boutons « Commerce » et « Recherche » accessibles directement depuis la station. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_18_maj.zip",
-    "sha256": "3dac7c834dbb1d42dd79227d5f4277feb1d5a1ba5ced7de4579523ea9599a395",
-    "taille": 16412828,
+    "fichier": "Aphelie_21_maj.zip",
+    "sha256": "aefc455af45143bd79493ba78859d3dcc18b41c93f8de72043c59d1240f88529",
+    "taille": 16482098,
     "socle": 13
   }
 }
