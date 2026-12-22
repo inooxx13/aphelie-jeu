@@ -1,15 +1,15 @@
 {
-  "numero": 21,
-  "fichier": "Aphelie_21.zip",
-  "sha256": "c7e8aa35bfaf0c8387a66a0463c5cbcf306e3589f2a2d624d3f25853db5cf7c8",
-  "taille": 190057980,
-  "sha256_exe": "40e63be2a22a61d6760b21f0196ecaacaacd24b1bf5e3b97248eea2a00ebfefd",
-  "taille_exe": 430036240,
-  "notes": "• Nouveau menu « Commerce » : le respect de toutes les factions d'un seul coup d'œil. (inooxx13)\n• Chaque faction a sa boutique : pièces de vaisseau, armes et ressources s'ouvrent quand elle te respecte, avec une remise. (inooxx13)\n• Demandes de livraison : apporte ce qu'une faction réclame pour gagner des crédits et du respect, ou pour te racheter. (inooxx13)\n• Commande des ressources : elles arrivent à la station le lendemain. (inooxx13)\n• Boutons « Commerce » et « Recherche » accessibles directement depuis la station. (inooxx13)",
+  "numero": 22,
+  "fichier": "Aphelie_22.zip",
+  "sha256": "0e348fb932711d2d036baf85beaa82e1a62b2fafbd3f2ec1eafc122a21324820",
+  "taille": 190076594,
+  "sha256_exe": "4885a928aeab7d853684609c4b35a2433f865d2cb99b58e16226f73fa02a457d",
+  "taille_exe": 430055112,
+  "notes": "• Nouvelle salle : la fonderie. Le métal devient de l'acier, puis du câblage, de l'alliage, des processeurs, des cellules d'énergie et du biocomposite. (inooxx13)\n• Les fours tournent pendant tes sorties et quand le jeu est fermé. (inooxx13)\n• Trempe des armes : jusqu'à 45 % de dégâts en plus. (inooxx13)\n• Les pièces du vaisseau montent jusqu'au niveau 5. Les salles demandent de l'acier à partir du niveau 3. (inooxx13)\n• Contrats et livraisons réclament ces produits, seulement quand tu sais les fabriquer. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_21_maj.zip",
-    "sha256": "aefc455af45143bd79493ba78859d3dcc18b41c93f8de72043c59d1240f88529",
-    "taille": 16482098,
+    "fichier": "Aphelie_22_maj.zip",
+    "sha256": "ad87b1513331919c79b51995c82465d05a1e565c21d4d81d523055c35bf4d482",
+    "taille": 16510502,
     "socle": 13
   }
 }
