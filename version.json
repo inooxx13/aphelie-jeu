@@ -1,15 +1,15 @@
 {
-  "numero": 31,
-  "fichier": "Aphelie_31.zip",
-  "sha256": "5d773ae428b30e5fa322b37d53cf901e9c988875fdfb678328fa2656b4958451",
-  "taille": 213226812,
-  "sha256_exe": "3d55a8ed96981c5f84fe145a840fa14be1dbd0bdb80b02c47b9495071b0c471b",
-  "taille_exe": 453243304,
-  "notes": "• De vrais mouvements : pas de côté, marche arrière, sprint, et l'arme tenue à deux mains, pointée vers la cible. (inooxx13)\n• À pied : une roulade pour esquiver, et Ctrl pour s'accroupir. Accroupi, une balle fait moins mal. Les touches s'affichent à l'écran. (inooxx13)\n• La station vit : on mange assis, on jardine, on répare à genoux, on discute, on téléphone. (inooxx13)\n• Les pieds suivent les pentes, les têtes te regardent passer, et on soigne à genoux. (inooxx13)\n• En scaphandre, le corps flotte vraiment. (inooxx13)",
+  "numero": 32,
+  "fichier": "Aphelie_32.zip",
+  "sha256": "e172a86935b909f9228a9571963db736914a2552752d691f83b6ac9252755dac",
+  "taille": 213258070,
+  "sha256_exe": "da18dc131c10eb3eea47f89449e2d29416c9518d0114037370cce454b89189d2",
+  "taille_exe": 453275000,
+  "notes": "• À pied, touche B (Y à la manette) : aménage la station toi-même ! La salle ou l'objet apparaît en hologramme devant toi, et tu le poses où tu veux. (inooxx13)\n• Choisis la place de chaque salle, et change-la quand tu veux, gratuitement. Un petit plan t'aide à viser. (inooxx13)\n• 14 objets à poser : canapé, plante, aquarium, borne à musique, tapis… L'équipage s'en sert, et une station confortable remonte le moral chaque jour. (inooxx13)\n• Vue de haut : « Plan de la station » dans la page Construire. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_31_maj.zip",
-    "sha256": "2ff82730274c154feeadd2e550db5e3d5d240da72a52c856de19045bc78040ea",
-    "taille": 39744630,
+    "fichier": "Aphelie_32_maj.zip",
+    "sha256": "25d7e6609675fbc9218cad8386f233dc8aa9c3c3ef5ad007a07e4b21b757331a",
+    "taille": 39776041,
     "socle": 13
   }
 }
