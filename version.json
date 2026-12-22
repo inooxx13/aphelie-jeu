@@ -1,15 +1,15 @@
 {
-  "numero": 29,
-  "fichier": "Aphelie_29.zip",
-  "sha256": "c5ea268b560c1ecb762c9526adea822ab09c03138590eb81d92711ab6f09e715",
-  "taille": 212679565,
-  "sha256_exe": "4b5990394d663433a4fafdd2f7ee4d9decbceb24e1747ceb790e1a0531d1b16c",
-  "taille_exe": 452693080,
-  "notes": "• La flotte : construis jusqu'à quatre vaisseaux, choisis qui monte à bord et donne un ordre, comme « du titane jusqu'à 200 ». Ils travaillent seuls, même jeu fermé. Le premier est offert avec le centre de liaison. (inooxx13)\n• Glaneur, cargo, foreuse ou escorteur, sur un nouveau quai. Ils boivent du carburant et s'usent. (inooxx13)\n• Un vaisseau attaqué t'appelle : pars à son secours. Un escorteur peut aussi voler avec toi au combat. (inooxx13)\n• Dortoirs, réfectoire et raffinerie : jusqu'à seize personnes à la station, avec douze nouveaux visages. (inooxx13)",
+  "numero": 30,
+  "fichier": "Aphelie_30.zip",
+  "sha256": "9aff3044dc2842649aac6f6e2f72f0ae7e56d7be2145310e1210bb233aee1835",
+  "taille": 212721046,
+  "sha256_exe": "5cfd5c2ff216746bd69ec2df5e651c309a11a8bf4e4b3fc4e2fc876632fa6d31",
+  "taille_exe": 452735032,
+  "notes": "• Marche toi-même ! Touche C : tu prends la place de quelqu'un, à la station, au sol et dans les vaisseaux abordés. Par-dessus l'épaule ou par les yeux, avec V. (inooxx13)\n• Tu vises et tu tires avec la souris ou la manette. Bouge pour esquiver. Garde E appuyé pour miner, réparer ou relever quelqu'un. (inooxx13)\n• Ton équipe marche avec toi, ou part en vadrouille : touche F. Avec G, tu l'envoies où tu regardes. (inooxx13)\n• Vue de l'intérieur, la station a de vrais murs, des plafonds et des couloirs voûtés. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_29_maj.zip",
-    "sha256": "89ca53cdaafd732bf537f037904db579e8f91e9f1695748914bbb11b3764e858",
-    "taille": 39194130,
+    "fichier": "Aphelie_30_maj.zip",
+    "sha256": "ad6d357e6e7fb3c6726b612539dbd4a819b7bd13e920ef23577668af2066ab90",
+    "taille": 39236871,
     "socle": 13
   }
 }
