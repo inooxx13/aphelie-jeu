@@ -1,15 +1,15 @@
 {
-  "numero": 17,
-  "fichier": "Aphelie_17.zip",
-  "sha256": "6f6eb3733f6fcec229f98fba574b04cbb65fcc099044b215d31495f4a2427169",
-  "taille": 189977924,
-  "sha256_exe": "51b570b17de8720264d7b569e77a95f0650b14dff74adea93e056eb7bc7cf817",
-  "taille_exe": 429943232,
-  "notes": "• Ton vaisseau se construit comme une vraie maison : cloisons, portes, sols, meubles et pièces reconnues (cabine, cuisine, salle des machines…). (inooxx13)\n• Chaque pièce posée s'améliore sur 3 niveaux avec tes ressources : bouclier, soute, réservoirs, canons, air. (inooxx13)\n• Carburant et soute : fais le plein avant de partir, et agrandis la soute pour rapporter plus. (inooxx13)\n• Le confort à bord remonte le moral de l'équipage. (inooxx13)\n• Zones de récolte refaites : sols, roches, plantes, cristaux, brume et lumière propres à chaque secteur. (inooxx13)\n• Interface toute neuve : police, barre de ressources, carte radar, portraits, fenêtres et boutons. (inooxx13)\n• Des repères signalent le butin proche de l'équipe. (inooxx13)\n• Sensibilité et sens de la souris réglables dans « Commandes ». (inooxx13)\n• Bouton « Rafraîchir » dans le menu et la pause, pour chercher une mise à jour. (inooxx13)\n• Console d'essai (F10) : ressources, soins, combats et travaux instantanés, pour tester. (inooxx13)",
+  "numero": 18,
+  "fichier": "Aphelie_18.zip",
+  "sha256": "f5a9619771e0d91ec59567e6b8f899af519523b465a4f9a7e9fe77670c24e376",
+  "taille": 190004490,
+  "sha256_exe": "1c8311232a12de318123877ba5db94f742f40a567111395c0d7fca91474def13",
+  "taille_exe": 429967192,
+  "notes": "• Abordage pour de vrai : donne l'assaut et bats-toi à l'intérieur du vaisseau paralysé, pièce par pièce. (inooxx13)\n• Le plan change selon l'ennemi : chasseur, canonnière, transport ou croiseur, avec soute, armurerie, machines, couchettes et cabine. (inooxx13)\n• Les marins se défendent, donnent l'alerte et se mettent à l'abri. Certains se rendent : prime, rançon, et parfois une recrue. (inooxx13)\n• Les portes et les murs cachent la vue : chaque pièce se découvre en entrant. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_17_maj.zip",
-    "sha256": "6e812f70a167c3262355069685fe3683c42de6f0a97761f677f1749ea6385844",
-    "taille": 16372962,
+    "fichier": "Aphelie_18_maj.zip",
+    "sha256": "3dac7c834dbb1d42dd79227d5f4277feb1d5a1ba5ced7de4579523ea9599a395",
+    "taille": 16412828,
     "socle": 13
   }
 }
