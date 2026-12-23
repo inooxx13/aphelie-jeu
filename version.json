@@ -1,15 +1,15 @@
 {
-  "numero": 41,
-  "fichier": "Aphelie_41.zip",
-  "sha256": "b54ce1a871d534409cb1e830ac806fa5b68e13af0922f68665895fb3322bc9c6",
-  "taille": 219755309,
-  "sha256_exe": "7ab24490b89898afce1409193df19981a5cfa65e2a65ba4da998c642009de1dd",
-  "taille_exe": 459836656,
-  "notes": "• Une infirmerie : les blessés vont se coucher tout seuls et guérissent plus vite. (inooxx13)\n• Des trousses de secours : en sortie, elles relèvent quelqu'un resté à terre. (inooxx13)\n• Un bilan de santé par jour : plus de vie jusqu'au lendemain. (inooxx13)\n• Une salle de commandement, avec la carte de tes vaisseaux en vol. (inooxx13)\n• Une consigne pour toute la flotte : aller vite, remplir les soutes ou rester prudents. (inooxx13)\n• Des opérations nouvelles chaque jour : secours, épaves, convois, messages. (inooxx13)\n• Rappelle un vaisseau en vol : il rentre avec ce qu'il a trouvé. (inooxx13)",
+  "numero": 42,
+  "fichier": "Aphelie_42.zip",
+  "sha256": "91f9ff8869d4b0d7ac022366cbb2ce90bbb48a5298d62122efb7f6ddae83b209",
+  "taille": 219792765,
+  "sha256_exe": "accf4fbeb06f36ff000d3f90697c4c89d5f5222bd83d2eddc9273e2c12680034",
+  "taille_exe": 459874464,
+  "notes": "• Lève-toi en plein vol : la touche T te fait marcher dans ton propre vaisseau. (inooxx13)\n• Un équipier prend les commandes, et l'espace défile derrière les vitres. (inooxx13)\n• L'intérieur suit ton plan : tes pièces, tes cloisons, tes portes. (inooxx13)\n• Soude les brèches de l'intérieur, relance le bouclier, charge un missile. (inooxx13)\n• L'équipage vit à bord : parle-lui, mange un morceau, joue une partie. (inooxx13)\n• Seul aussi, tu peux prendre la tourelle. (inooxx13)\n• À deux, chacun voit l'autre marcher à bord. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_41_maj.zip",
-    "sha256": "5d1aae9f5643aa1bc7ea296050cd647af326acffab783641af64f28cce9199fc",
-    "taille": 46300042,
+    "fichier": "Aphelie_42_maj.zip",
+    "sha256": "334fdb26a66dc50ce6b937016827980b4841a246dd19bc13e727d7aa1d67a490",
+    "taille": 46337386,
     "socle": 13
   }
 }
