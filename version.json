@@ -1,15 +1,15 @@
 {
-  "numero": 42,
-  "fichier": "Aphelie_42.zip",
-  "sha256": "91f9ff8869d4b0d7ac022366cbb2ce90bbb48a5298d62122efb7f6ddae83b209",
-  "taille": 219792765,
-  "sha256_exe": "accf4fbeb06f36ff000d3f90697c4c89d5f5222bd83d2eddc9273e2c12680034",
-  "taille_exe": 459874464,
-  "notes": "• Lève-toi en plein vol : la touche T te fait marcher dans ton propre vaisseau. (inooxx13)\n• Un équipier prend les commandes, et l'espace défile derrière les vitres. (inooxx13)\n• L'intérieur suit ton plan : tes pièces, tes cloisons, tes portes. (inooxx13)\n• Soude les brèches de l'intérieur, relance le bouclier, charge un missile. (inooxx13)\n• L'équipage vit à bord : parle-lui, mange un morceau, joue une partie. (inooxx13)\n• Seul aussi, tu peux prendre la tourelle. (inooxx13)\n• À deux, chacun voit l'autre marcher à bord. (inooxx13)",
+  "numero": 43,
+  "fichier": "Aphelie_43.zip",
+  "sha256": "131a948395dd05a6ab6819d9ee985f166abb2288b0ca9783d5ad893f8fc75037",
+  "taille": 226803197,
+  "sha256_exe": "d1722cd446c3733255b5ba0c6d268ba32b84d86acd64be79f2d7ee711a3514de",
+  "taille_exe": 466956096,
+  "notes": "• Tout l'équipage a un vrai visage, qui ressemble à son portrait. (inooxx13)\n• Une nouvelle combinaison, à la couleur de chacun. (inooxx13)\n• Casque et sac à dos en sortie, tête nue à la station et dans le vaisseau. (inooxx13)\n• Visiteurs, captifs et ennemis changent aussi. Chaque camp a sa couleur. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_42_maj.zip",
-    "sha256": "334fdb26a66dc50ce6b937016827980b4841a246dd19bc13e727d7aa1d67a490",
-    "taille": 46337386,
+    "fichier": "Aphelie_43_maj.zip",
+    "sha256": "1a4614e05e67c0fbda0875629d78986ca4824a118835effdc1712a357bf86f22",
+    "taille": 53350801,
     "socle": 13
   }
 }
