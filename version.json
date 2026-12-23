@@ -1,15 +1,15 @@
 {
-  "numero": 47,
-  "fichier": "Aphelie_47.zip",
-  "sha256": "09f30543ffeaef1a6a64dd5409ce06683150713cb478fc93e651321c4adffdaa",
-  "taille": 227708264,
-  "sha256_exe": "36985b543f15d51fcbac5efd8a014b5be832ea17b1d2e4c237e00f27a74c1487",
-  "taille_exe": 467868088,
-  "notes": "• Les planètes ont un vrai ciel : grandes lunes, géantes à anneaux, plein jour, coucher de soleil ou nuit. (inooxx13)\n• Le temps se gâte : sable, blizzard, spores, orage, météores, braises. C'est annoncé avant de partir, et les filons sont plus riches. (inooxx13)\n• De petits animaux paisibles. Reste immobile, ils viendront te voir. (inooxx13)\n• Un grand lieu à explorer sur chaque planète. (inooxx13)\n• La nuit tombe sur la station, puis le jour se lève. Le bilan montre chacun. (inooxx13)\n• Fête, marché, panne, tempête solaire… certains matins réservent une surprise. (inooxx13)",
+  "numero": 48,
+  "fichier": "Aphelie_48.zip",
+  "sha256": "268c361e63bad20e6978b07041ce202a0b3ad314faed7e5b5c648c8e90064fef",
+  "taille": 227827311,
+  "sha256_exe": "d640069596367bbd3b3d38b21cd24ee197caf6707a92c32101c0b15efccc927d",
+  "taille_exe": 467986456,
+  "notes": "• Les planètes sont de plus en plus grandes : Les Débris sont tout petits, L'Autre Rive est immense. (inooxx13)\n• Plus la planète est grande, plus il y a de filons, de caisses et d'ennemis. (inooxx13)\n• Les trois plus grandes ont plusieurs grands lieux à explorer. (inooxx13)\n• Les petits animaux ont été redessinés, et ils sont plus nombreux sur les grandes planètes. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_47_maj.zip",
-    "sha256": "5d7d6cc028f4ef4d22da97826c3774eaf55579bd57ac3b884f72b87a7a302081",
-    "taille": 54261382,
+    "fichier": "Aphelie_48_maj.zip",
+    "sha256": "10b7878ac4c33bc2fa385eb547f2d0c5d157328d7486388bad55ab8c3c8ffb36",
+    "taille": 54379672,
     "socle": 13
   }
 }
