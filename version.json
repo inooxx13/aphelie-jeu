@@ -1,15 +1,15 @@
 {
-  "numero": 54,
-  "fichier": "Aphelie_54.zip",
-  "sha256": "add7d1679f97b8846076d5c2e0882cd63d1270b1f3d82997d653237386881657",
-  "taille": 277779348,
-  "sha256_exe": "1223d91f56844051593975f9c07f2eddec461b5d98a8ea4a4b1feeb6ff4b1725",
-  "taille_exe": 518884016,
-  "notes": "• Une introduction ouvre chaque nouvelle partie. Une touche la passe, et on la revoit dans « Comment jouer ». (inooxx13)\n• Quatorze nouveaux morceaux de musique : menu, station, vol, planètes, grottes et combats ont chacun les leurs. (inooxx13)",
+  "numero": 55,
+  "fichier": "Aphelie_55.zip",
+  "sha256": "170383f28ba7bc0e6b11cf57ac003b26902c28a262f7fa0b9cd2c2bd1f21b006",
+  "taille": 277797232,
+  "sha256_exe": "b21b045afca58ce51032114c753d4695e0dd3713dd9abf613f4f9a04aac59887",
+  "taille_exe": 518904352,
+  "notes": "• À la radio, le message s'écrit sous tes yeux : qui appelle, l'onde, les silences. Un clic l'affiche en entier, la vitesse se règle. (inooxx13)\n• Certains soirs, l'équipage se retrouve autour de la balise : sept petites scènes, avec un choix à faire. (inooxx13)\n• Un début plus calme : les pages et le guide arrivent peu à peu. (inooxx13)\n• Au retour, l'histoire a sa propre case et le texte est plus court. (inooxx13)\n• « Construire » est plus lisible : ce qui manque est en rouge, et six salles pour commencer. (inooxx13)\n• Dehors, une histoire déjà lue ne revient plus avant d'avoir vu les autres. (inooxx13)\n• Au sol, l'équipe ne reste plus coincée entre des rochers. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_54_maj.zip",
-    "sha256": "185bb8c4b5bc277ef546ac74cbc60d1d997903c91bb206099b6b56b24505d10f",
-    "taille": 107969714,
+    "fichier": "Aphelie_55_maj.zip",
+    "sha256": "dca245bf221f4d42cf73504f28ef28bef13b3d729acf705b97fecd162194e3a3",
+    "taille": 107989414,
     "socle": 13
   }
 }
