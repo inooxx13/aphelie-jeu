@@ -1,15 +1,15 @@
 {
-  "numero": 43,
-  "fichier": "Aphelie_43.zip",
-  "sha256": "131a948395dd05a6ab6819d9ee985f166abb2288b0ca9783d5ad893f8fc75037",
-  "taille": 226803197,
-  "sha256_exe": "d1722cd446c3733255b5ba0c6d268ba32b84d86acd64be79f2d7ee711a3514de",
-  "taille_exe": 466956096,
-  "notes": "• Tout l'équipage a un vrai visage, qui ressemble à son portrait. (inooxx13)\n• Une nouvelle combinaison, à la couleur de chacun. (inooxx13)\n• Casque et sac à dos en sortie, tête nue à la station et dans le vaisseau. (inooxx13)\n• Visiteurs, captifs et ennemis changent aussi. Chaque camp a sa couleur. (inooxx13)",
+  "numero": 44,
+  "fichier": "Aphelie_44.zip",
+  "sha256": "5e5151d7236af18adedf8b1573c01ada3bd86a9ed7eda18a641ead78b43ed99d",
+  "taille": 227196523,
+  "sha256_exe": "1cb04e022c0956ed27eb620ae33b11bff80ae58e2520502e1e17eae97b71a04e",
+  "taille_exe": 467349896,
+  "notes": "• Les premières salles sont moins chères et ne demandent que du métal et des données. (inooxx13)\n• Les grands niveaux demandent des pièces de la fonderie : lingots de fer, poutres, verre blindé, adamantium. (inooxx13)\n• Un bouton « Fabriquer ce qui manque » sur la fiche des salles. (inooxx13)\n• La difficulté change le prix des grands niveaux. (inooxx13)\n• Seize recherches de plus : harpon, tourelle, grottes, infirmerie, flotte. (inooxx13)\n• Tab ouvre aussi le menu : la dernière page à la station, la pause en vol. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_43_maj.zip",
-    "sha256": "1a4614e05e67c0fbda0875629d78986ca4824a118835effdc1712a357bf86f22",
-    "taille": 53350801,
+    "fichier": "Aphelie_44_maj.zip",
+    "sha256": "a84caf3d2a4f940cc12f78f44c7de55f7d1ff5f41ae7ebbe479cca151daeaf07",
+    "taille": 53744349,
     "socle": 13
   }
 }
