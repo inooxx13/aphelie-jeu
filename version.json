@@ -1,15 +1,15 @@
 {
-  "numero": 50,
-  "fichier": "Aphelie_50.zip",
-  "sha256": "5f4779611951df0ab2b966b1f46d0d2725e43f6655a7dbeed4bf0c2d5d492935",
-  "taille": 233037244,
-  "sha256_exe": "b1ef6beb36837d625d9a5b36c9d706d05eaa2796aa95f54e1627e82921101af5",
-  "taille_exe": 473206968,
-  "notes": "• Une nouvelle salle, le Berceau : ton équipage peut avoir une descendance. (mwarfou)\n• Trois façons : cloner quelqu'un, avoir un enfant, ou assembler un androïde. (mwarfou)\n• Un enfant ressemble à ses parents. Il grandit à bord et apprend ce que tu choisis. (mwarfou)\n• La page Lignées montre toutes les familles depuis le premier jour, avec une étoile sur ceux que tu as joués. (mwarfou)\n• À deux : quand chacun ajoutait quelque chose en même temps, un des deux pouvait se perdre. C'est corrigé. (mwarfou)",
+  "numero": 51,
+  "fichier": "Aphelie_51.zip",
+  "sha256": "6faed2520d5b1cf2e4790834b1f07e6e5b20f8d75f75f2aaeaa8cf58e35095b9",
+  "taille": 245393993,
+  "sha256_exe": "ad7e0f0939827fc2f8a0d476ec4d8097a9f40a0a1710021a8b88285aa9391713",
+  "taille_exe": 485612296,
+  "notes": "• La station est plus chaleureuse : lumière douce, vrais meubles, scanner à l'infirmerie. (inooxx13)\n• Dix-huit décorations à poser avec B : affiches, tapis, plantes, lanterne… (inooxx13)\n• Une vraie serre : tomates, salades, carottes, fraises, maïs et un citronnier. (inooxx13)\n• Quand on attaque la station, leur vaisseau arrive au-dessus du quai et ils descendent en rappel. (inooxx13)\n• Page Recherche : un bouton « Étudier » pour gagner du savoir, et plus rien n'est coupé en haut. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_50_maj.zip",
-    "sha256": "6acd678e28a2115f95d680416904b00d757daeeedcf91a2a033a3af42d32cdd2",
-    "taille": 59597573,
+    "fichier": "Aphelie_51_maj.zip",
+    "sha256": "39878e3439157a7e6d03de8715ccfabc68ad5230fe8e8999b597e747ead16d62",
+    "taille": 71965122,
     "socle": 13
   }
 }
