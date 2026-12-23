@@ -1,15 +1,15 @@
 {
-  "numero": 48,
-  "fichier": "Aphelie_48.zip",
-  "sha256": "268c361e63bad20e6978b07041ce202a0b3ad314faed7e5b5c648c8e90064fef",
-  "taille": 227827311,
-  "sha256_exe": "d640069596367bbd3b3d38b21cd24ee197caf6707a92c32101c0b15efccc927d",
-  "taille_exe": 467986456,
-  "notes": "• Les planètes sont de plus en plus grandes : Les Débris sont tout petits, L'Autre Rive est immense. (inooxx13)\n• Plus la planète est grande, plus il y a de filons, de caisses et d'ennemis. (inooxx13)\n• Les trois plus grandes ont plusieurs grands lieux à explorer. (inooxx13)\n• Les petits animaux ont été redessinés, et ils sont plus nombreux sur les grandes planètes. (inooxx13)",
+  "numero": 49,
+  "fichier": "Aphelie_49.zip",
+  "sha256": "bfb02698849aaeb711d1bae744f91c1231ce70a8ef76191136e65e20712dcb99",
+  "taille": 232856932,
+  "sha256_exe": "72896b407aaeef169a90da856c58854243e2b38d832919cc85880d749a74ebdf",
+  "taille_exe": 473026208,
+  "notes": "• Chacun a un sac à dos. Il se vide tout seul près du vaisseau, et l'équipage s'en occupe sans toi. (inooxx13)\n• Quelqu'un tombe ? Son sac reste au sol : va le reprendre. (inooxx13)\n• Sur les grandes planètes, pose une caisse de dépôt avec J. (inooxx13)\n• Agrandis les sacs à l'armurerie. (inooxx13)\n• Des roches à casser, à l'outil ou au tir : beaucoup cachent du minerai. (inooxx13)\n• Une nouvelle plante sur chaque planète, et des animaux bien plus beaux. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_48_maj.zip",
-    "sha256": "10b7878ac4c33bc2fa385eb547f2d0c5d157328d7486388bad55ab8c3c8ffb36",
-    "taille": 54379672,
+    "fichier": "Aphelie_49_maj.zip",
+    "sha256": "ab29260eb211b14a80996ab2c2339ace4d1d2fe6951eb81f2a8af2297dbf6655",
+    "taille": 59417210,
     "socle": 13
   }
 }
