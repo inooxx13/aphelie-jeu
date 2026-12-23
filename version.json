@@ -1,15 +1,15 @@
 {
-  "numero": 52,
-  "fichier": "Aphelie_52.zip",
-  "sha256": "cab20f9e5cf7957223147dc479d5a06d8798f3a9e2209d58dcfae5937489c1b9",
-  "taille": 252273947,
-  "sha256_exe": "756eea3c958b34869ebc74817c0365256468d4284049bb2e6eaea86018d41804",
-  "taille_exe": 492554880,
-  "notes": "• Un vrai port spatial, de niveau 1 à 5 : une place de vaisseau de plus à chaque niveau. (inooxx13)\n• Un sas à l'entrée : on met son casque avant de sortir. (inooxx13)\n• Les pirates se posent au quai libre et débarquent par leur rampe. (inooxx13)\n• Fonderie, infirmerie, cellules, réacteur, atelier et laboratoire refaits. (inooxx13)\n• À pied, Espace fait sauter. La pause passe sur P. (inooxx13)\n• Touche V : vue à la 1re ou à la 3e personne. (inooxx13)\n• L'Autre Rive a ses vrais dessins. (inooxx13)",
+  "numero": 53,
+  "fichier": "Aphelie_53.zip",
+  "sha256": "fa14302e50215f3b4a1ac08ddadcd1a2ff6c1e8d28529116b6baffe52b9e8f83",
+  "taille": 252277694,
+  "sha256_exe": "6290a813cb14ed287e562be33d458c7c2ab6a761f7b3d151ccf325f1d36846fc",
+  "taille_exe": 492557616,
+  "notes": "• Choix de faction plus simple : les camps à gauche, le détail à droite. La page ne s'ouvre plus toute seule au début. (inooxx13)\n• À pied, la liste des touches s'efface au bout d'un moment. H la remontre. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_52_maj.zip",
-    "sha256": "e3a382bdbfbe7e3430a3af0cb893a8e9d2471827f14f2ba66805146852e9d565",
-    "taille": 78853279,
+    "fichier": "Aphelie_53_maj.zip",
+    "sha256": "c7a087e46b3893e1a324ccd5567f5b73ab6bcf1b398c6db8bf24a9086bf5f706",
+    "taille": 78856087,
     "socle": 13
   }
 }
