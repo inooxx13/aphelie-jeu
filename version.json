@@ -1,15 +1,15 @@
 {
-  "numero": 39,
-  "fichier": "Aphelie_39.zip",
-  "sha256": "fd8089441ce55d6f022754999d7fbfad5e90783a703fd2c2eed9087c1cfd36b0",
-  "taille": 219672627,
-  "sha256_exe": "376e8cefd7a2ec927684bb417faf3ffc9f97da76003164850f15df3686932cdb",
-  "taille_exe": 459750696,
-  "notes": "• Cellules : une nouvelle salle pour ceux qui se rendent pendant un abordage. Échange-les, libère-les, partage un repas ou propose-leur de rester. (inooxx13)\n• Quarantaine : les malades y guérissent plus vite, et la porte tient. (inooxx13)\n• Ramène une bête vivante d'une sortie pour l'étudier : des données, de la résine, puis une dose de sérum. (inooxx13)\n• Attention aux pannes : une salle cassée la nuit laisse filer quelqu'un. (inooxx13)",
+  "numero": 40,
+  "fichier": "Aphelie_40.zip",
+  "sha256": "dbd41d0b20ae0381c73dc3f180ee02deaa60cd0d9105aa39043c2dc31147d5fc",
+  "taille": 219724467,
+  "sha256_exe": "1b257f10dedc71388e290252f302c8e74c69c159404a841a04c6f7b5a1c703b6",
+  "taille_exe": 459805176,
+  "notes": "• Des grottes sur les planètes, tirées au hasard : cherche la lampe violette. (inooxx13)\n• Un équipage perdu à ramener vers la lumière : quelqu'un voudra peut-être rester. (inooxx13)\n• Un nid, avec une énorme bête et ses cristaux rares. (inooxx13)\n• Une cache de contrebandiers : achète leur stock, négocie ou bats-toi. (inooxx13)\n• Une grotte noire, éclairée par vos lampes, avec un secret au fond. (inooxx13)\n• À deux : l'invité ouvre les pages, construit, commerce et propose les départs. (inooxx13)\n• Une nouvelle partie commence avec peu de menus : les autres arrivent au bon moment. (inooxx13)\n• Des coques plus belles : plaques, rivets et peinture vernie. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_39_maj.zip",
-    "sha256": "687525a4d51696aee51d9caf150a5d112c2be26d794c85833cd0e4cffd63d602",
-    "taille": 46214832,
+    "fichier": "Aphelie_40_maj.zip",
+    "sha256": "e2ee957b572bcc7d632f450f76f8442fafe2c127c00dea0c3d28d6c6ecae5d22",
+    "taille": 46266915,
     "socle": 13
   }
 }
