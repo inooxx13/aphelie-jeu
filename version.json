@@ -1,15 +1,15 @@
 {
-  "numero": 46,
-  "fichier": "Aphelie_46.zip",
-  "sha256": "afe4caa6efd2de8dd30f817913f0e8454271581eb19c35ec8ecc97cf2618a69e",
-  "taille": 227578602,
-  "sha256_exe": "9048057ada7f0b62d1ad4549672301bd3788c589fa305216aefe579a5fcda798",
-  "taille_exe": 467734008,
-  "notes": "• Des ennemis attaquent la station : ils descendent sur le quai et viennent se servir dans tes salles. Défends-la à pied ou vu de haut. (inooxx13)\n• Celui qui part avec ton métal le rend si tu l'arrêtes avant le quai. Les derniers se rendent parfois. (inooxx13)\n• Les ennemis se battent mieux : ils se mettent à couvert, contournent et reculent quand ils sont blessés. (inooxx13)\n• Les bêtes ne foncent plus en ligne : elles t'encerclent. (inooxx13)\n• De vrais dessins pour les lingots, les poutres, le verre blindé, l'adamantium, le treuil et les menottes. (inooxx13)",
+  "numero": 47,
+  "fichier": "Aphelie_47.zip",
+  "sha256": "09f30543ffeaef1a6a64dd5409ce06683150713cb478fc93e651321c4adffdaa",
+  "taille": 227708264,
+  "sha256_exe": "36985b543f15d51fcbac5efd8a014b5be832ea17b1d2e4c237e00f27a74c1487",
+  "taille_exe": 467868088,
+  "notes": "• Les planètes ont un vrai ciel : grandes lunes, géantes à anneaux, plein jour, coucher de soleil ou nuit. (inooxx13)\n• Le temps se gâte : sable, blizzard, spores, orage, météores, braises. C'est annoncé avant de partir, et les filons sont plus riches. (inooxx13)\n• De petits animaux paisibles. Reste immobile, ils viendront te voir. (inooxx13)\n• Un grand lieu à explorer sur chaque planète. (inooxx13)\n• La nuit tombe sur la station, puis le jour se lève. Le bilan montre chacun. (inooxx13)\n• Fête, marché, panne, tempête solaire… certains matins réservent une surprise. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_46_maj.zip",
-    "sha256": "b3d834925c8d014dd3e5df0ad4d25aea91e90f92f6bd2f5de960acc7e8fe9db9",
-    "taille": 54128444,
+    "fichier": "Aphelie_47_maj.zip",
+    "sha256": "5d7d6cc028f4ef4d22da97826c3774eaf55579bd57ac3b884f72b87a7a302081",
+    "taille": 54261382,
     "socle": 13
   }
 }
