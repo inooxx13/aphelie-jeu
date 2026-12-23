@@ -1,15 +1,15 @@
 {
-  "numero": 57,
-  "fichier": "Aphelie_57.zip",
-  "sha256": "da55876c81960fe0206c206c0f49713796896658e5a32f78846cff7f68635624",
-  "taille": 282979465,
-  "sha256_exe": "d72755ef9472f4fe692b4fee3f1fd32202b7b59e4233e813b7b103462b4353b8",
-  "taille_exe": 524146456,
-  "notes": "• Des combats plus nerveux : chaque arme a son recul, les tirs font des éclats, les ennemis touchés vacillent et s'écroulent. (inooxx13)\n• Un arc rouge montre d'où vient le coup, une croix rouge dit que l'ennemi est tombé. Les secousses se règlent. (inooxx13)\n• Plantes, pots, livres et lanternes sont de vrais objets : on en fait le tour. (inooxx13)\n• Les animaux aussi : ils marchent sur leurs pattes, broutent en troupe et fuient ensemble. (inooxx13)\n• Dans la station, consoles, trappes et hublots sortent vraiment du mur. (inooxx13)\n• Les cous des personnages sont à la bonne taille. (inooxx13)",
+  "numero": 58,
+  "fichier": "Aphelie_58.zip",
+  "sha256": "737ee144ca6135ed769e78e69e049a4223b2705389eaa6508d9eefb8686c0d07",
+  "taille": 283020217,
+  "sha256_exe": "9c7b4f38b221c5b25d67c96b0c8385d090b67859aefe6e7494a2f590dcddc49e",
+  "taille_exe": 524190240,
+  "notes": "• Au chantier, l'étape « Extérieur » : tu fais le tour de ton vaisseau, tu le peins, tu choisis un dessin et tu poses des pièces sur sa coque : ailes, phares, fanion… (inooxx13)\n• Huit peintures toutes prêtes, si tu veux aller vite. (inooxx13)\n• Une nouvelle partie commence par « Qui es-tu ? » : choisis ton camp, ou reste sans camp, avant l'introduction. (inooxx13)\n• Chaque camp raconte sa propre histoire. Tu la gardes, même si tu changes de camp ensuite. (inooxx13)\n• Les parties déjà commencées gardent la leur. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_57_maj.zip",
-    "sha256": "820447b391b982859456d47cab752af4d56c1eaefa762664bb0f30b12d69a14a",
-    "taille": 113183184,
+    "fichier": "Aphelie_58_maj.zip",
+    "sha256": "28280df88d5053d865603948bebfe3bc5d770abdb734d7381b7854f391f2fcca",
+    "taille": 113226023,
     "socle": 13
   }
 }
