@@ -1,15 +1,15 @@
 {
-  "numero": 45,
-  "fichier": "Aphelie_45.zip",
-  "sha256": "22de97781b258c985a792fcd0c5e41e13b8630e88d7b425528ebbd4ed1e3ff95",
-  "taille": 227211561,
-  "sha256_exe": "bdd2d1465fab097e047c48b4bec9f2014eafb7e55edcd0c0d409b2dcb80dc036",
-  "taille_exe": 467365296,
-  "notes": "• Placer une salle : les emplacements libres s'allument autour de la station, la salle suit la souris, un clic la pose. (inooxx13)\n• Déplacer une salle se fait de la même façon, depuis sa fiche ou « Plan de la station ». (inooxx13)\n• Une minicarte à pied dans la station, et une meilleure en sortie, dans les grottes et les vaisseaux : elle tourne avec ton regard et indique ton vaisseau, l'objectif et ton équipe. (inooxx13)\n• N agrandit la minicarte, puis la cache. (inooxx13)",
+  "numero": 46,
+  "fichier": "Aphelie_46.zip",
+  "sha256": "afe4caa6efd2de8dd30f817913f0e8454271581eb19c35ec8ecc97cf2618a69e",
+  "taille": 227578602,
+  "sha256_exe": "9048057ada7f0b62d1ad4549672301bd3788c589fa305216aefe579a5fcda798",
+  "taille_exe": 467734008,
+  "notes": "• Des ennemis attaquent la station : ils descendent sur le quai et viennent se servir dans tes salles. Défends-la à pied ou vu de haut. (inooxx13)\n• Celui qui part avec ton métal le rend si tu l'arrêtes avant le quai. Les derniers se rendent parfois. (inooxx13)\n• Les ennemis se battent mieux : ils se mettent à couvert, contournent et reculent quand ils sont blessés. (inooxx13)\n• Les bêtes ne foncent plus en ligne : elles t'encerclent. (inooxx13)\n• De vrais dessins pour les lingots, les poutres, le verre blindé, l'adamantium, le treuil et les menottes. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_45_maj.zip",
-    "sha256": "139ce3a424c29b09f14aabbed557270b7e97eb42eecd9a34e7924ba8d1366f23",
-    "taille": 53759757,
+    "fichier": "Aphelie_46_maj.zip",
+    "sha256": "b3d834925c8d014dd3e5df0ad4d25aea91e90f92f6bd2f5de960acc7e8fe9db9",
+    "taille": 54128444,
     "socle": 13
   }
 }
