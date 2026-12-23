@@ -1,15 +1,15 @@
 {
-  "numero": 49,
-  "fichier": "Aphelie_49.zip",
-  "sha256": "bfb02698849aaeb711d1bae744f91c1231ce70a8ef76191136e65e20712dcb99",
-  "taille": 232856932,
-  "sha256_exe": "72896b407aaeef169a90da856c58854243e2b38d832919cc85880d749a74ebdf",
-  "taille_exe": 473026208,
-  "notes": "• Chacun a un sac à dos. Il se vide tout seul près du vaisseau, et l'équipage s'en occupe sans toi. (inooxx13)\n• Quelqu'un tombe ? Son sac reste au sol : va le reprendre. (inooxx13)\n• Sur les grandes planètes, pose une caisse de dépôt avec J. (inooxx13)\n• Agrandis les sacs à l'armurerie. (inooxx13)\n• Des roches à casser, à l'outil ou au tir : beaucoup cachent du minerai. (inooxx13)\n• Une nouvelle plante sur chaque planète, et des animaux bien plus beaux. (inooxx13)",
+  "numero": 50,
+  "fichier": "Aphelie_50.zip",
+  "sha256": "5f4779611951df0ab2b966b1f46d0d2725e43f6655a7dbeed4bf0c2d5d492935",
+  "taille": 233037244,
+  "sha256_exe": "b1ef6beb36837d625d9a5b36c9d706d05eaa2796aa95f54e1627e82921101af5",
+  "taille_exe": 473206968,
+  "notes": "• Une nouvelle salle, le Berceau : ton équipage peut avoir une descendance. (mwarfou)\n• Trois façons : cloner quelqu'un, avoir un enfant, ou assembler un androïde. (mwarfou)\n• Un enfant ressemble à ses parents. Il grandit à bord et apprend ce que tu choisis. (mwarfou)\n• La page Lignées montre toutes les familles depuis le premier jour, avec une étoile sur ceux que tu as joués. (mwarfou)\n• À deux : quand chacun ajoutait quelque chose en même temps, un des deux pouvait se perdre. C'est corrigé. (mwarfou)",
   "maj": {
-    "fichier": "Aphelie_49_maj.zip",
-    "sha256": "ab29260eb211b14a80996ab2c2339ace4d1d2fe6951eb81f2a8af2297dbf6655",
-    "taille": 59417210,
+    "fichier": "Aphelie_50_maj.zip",
+    "sha256": "6acd678e28a2115f95d680416904b00d757daeeedcf91a2a033a3af42d32cdd2",
+    "taille": 59597573,
     "socle": 13
   }
 }
