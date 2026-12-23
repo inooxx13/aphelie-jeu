@@ -1,15 +1,15 @@
 {
-  "numero": 40,
-  "fichier": "Aphelie_40.zip",
-  "sha256": "dbd41d0b20ae0381c73dc3f180ee02deaa60cd0d9105aa39043c2dc31147d5fc",
-  "taille": 219724467,
-  "sha256_exe": "1b257f10dedc71388e290252f302c8e74c69c159404a841a04c6f7b5a1c703b6",
-  "taille_exe": 459805176,
-  "notes": "• Des grottes sur les planètes, tirées au hasard : cherche la lampe violette. (inooxx13)\n• Un équipage perdu à ramener vers la lumière : quelqu'un voudra peut-être rester. (inooxx13)\n• Un nid, avec une énorme bête et ses cristaux rares. (inooxx13)\n• Une cache de contrebandiers : achète leur stock, négocie ou bats-toi. (inooxx13)\n• Une grotte noire, éclairée par vos lampes, avec un secret au fond. (inooxx13)\n• À deux : l'invité ouvre les pages, construit, commerce et propose les départs. (inooxx13)\n• Une nouvelle partie commence avec peu de menus : les autres arrivent au bon moment. (inooxx13)\n• Des coques plus belles : plaques, rivets et peinture vernie. (inooxx13)",
+  "numero": 41,
+  "fichier": "Aphelie_41.zip",
+  "sha256": "b54ce1a871d534409cb1e830ac806fa5b68e13af0922f68665895fb3322bc9c6",
+  "taille": 219755309,
+  "sha256_exe": "7ab24490b89898afce1409193df19981a5cfa65e2a65ba4da998c642009de1dd",
+  "taille_exe": 459836656,
+  "notes": "• Une infirmerie : les blessés vont se coucher tout seuls et guérissent plus vite. (inooxx13)\n• Des trousses de secours : en sortie, elles relèvent quelqu'un resté à terre. (inooxx13)\n• Un bilan de santé par jour : plus de vie jusqu'au lendemain. (inooxx13)\n• Une salle de commandement, avec la carte de tes vaisseaux en vol. (inooxx13)\n• Une consigne pour toute la flotte : aller vite, remplir les soutes ou rester prudents. (inooxx13)\n• Des opérations nouvelles chaque jour : secours, épaves, convois, messages. (inooxx13)\n• Rappelle un vaisseau en vol : il rentre avec ce qu'il a trouvé. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_40_maj.zip",
-    "sha256": "e2ee957b572bcc7d632f450f76f8442fafe2c127c00dea0c3d28d6c6ecae5d22",
-    "taille": 46266915,
+    "fichier": "Aphelie_41_maj.zip",
+    "sha256": "5d1aae9f5643aa1bc7ea296050cd647af326acffab783641af64f28cce9199fc",
+    "taille": 46300042,
     "socle": 13
   }
 }
