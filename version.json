@@ -1,15 +1,15 @@
 {
-  "numero": 56,
-  "fichier": "Aphelie_56.zip",
-  "sha256": "dd06f3d4d9f82691439bbab98d552e28c06552d2e04d4897ec8c950f94be9f36",
-  "taille": 277833128,
-  "sha256_exe": "00970822d3825519784ddcd5276a555fa76978dcf46d6892609fb0e7fe8e6256",
-  "taille_exe": 518944072,
-  "notes": "• Quand ton personnage meurt, tu choisis avec qui continuer. Quelqu'un de sa descendance reçoit une part de ce qu'il savait faire. (mwarfou)\n• Le Berceau peut faire revenir un membre d'équipage mort, si son corps est au mémorial. (mwarfou)\n• Un enfant perdu attend parfois dans une grotte ou une épave. Ramène-le : quelqu'un de l'équipage peut l'adopter. (mwarfou)\n• L'enfant adopté suit sa famille dans toute la station, et tu peux lui parler. (mwarfou)",
+  "numero": 57,
+  "fichier": "Aphelie_57.zip",
+  "sha256": "da55876c81960fe0206c206c0f49713796896658e5a32f78846cff7f68635624",
+  "taille": 282979465,
+  "sha256_exe": "d72755ef9472f4fe692b4fee3f1fd32202b7b59e4233e813b7b103462b4353b8",
+  "taille_exe": 524146456,
+  "notes": "• Des combats plus nerveux : chaque arme a son recul, les tirs font des éclats, les ennemis touchés vacillent et s'écroulent. (inooxx13)\n• Un arc rouge montre d'où vient le coup, une croix rouge dit que l'ennemi est tombé. Les secousses se règlent. (inooxx13)\n• Plantes, pots, livres et lanternes sont de vrais objets : on en fait le tour. (inooxx13)\n• Les animaux aussi : ils marchent sur leurs pattes, broutent en troupe et fuient ensemble. (inooxx13)\n• Dans la station, consoles, trappes et hublots sortent vraiment du mur. (inooxx13)\n• Les cous des personnages sont à la bonne taille. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_56_maj.zip",
-    "sha256": "01fa0ad716249efcbac87bdb2434757182009691eeff362f03225119addfbc1e",
-    "taille": 108028909,
+    "fichier": "Aphelie_57_maj.zip",
+    "sha256": "820447b391b982859456d47cab752af4d56c1eaefa762664bb0f30b12d69a14a",
+    "taille": 113183184,
     "socle": 13
   }
 }
