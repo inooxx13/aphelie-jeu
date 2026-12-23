@@ -1,15 +1,15 @@
 {
-  "numero": 44,
-  "fichier": "Aphelie_44.zip",
-  "sha256": "5e5151d7236af18adedf8b1573c01ada3bd86a9ed7eda18a641ead78b43ed99d",
-  "taille": 227196523,
-  "sha256_exe": "1cb04e022c0956ed27eb620ae33b11bff80ae58e2520502e1e17eae97b71a04e",
-  "taille_exe": 467349896,
-  "notes": "• Les premières salles sont moins chères et ne demandent que du métal et des données. (inooxx13)\n• Les grands niveaux demandent des pièces de la fonderie : lingots de fer, poutres, verre blindé, adamantium. (inooxx13)\n• Un bouton « Fabriquer ce qui manque » sur la fiche des salles. (inooxx13)\n• La difficulté change le prix des grands niveaux. (inooxx13)\n• Seize recherches de plus : harpon, tourelle, grottes, infirmerie, flotte. (inooxx13)\n• Tab ouvre aussi le menu : la dernière page à la station, la pause en vol. (inooxx13)",
+  "numero": 45,
+  "fichier": "Aphelie_45.zip",
+  "sha256": "22de97781b258c985a792fcd0c5e41e13b8630e88d7b425528ebbd4ed1e3ff95",
+  "taille": 227211561,
+  "sha256_exe": "bdd2d1465fab097e047c48b4bec9f2014eafb7e55edcd0c0d409b2dcb80dc036",
+  "taille_exe": 467365296,
+  "notes": "• Placer une salle : les emplacements libres s'allument autour de la station, la salle suit la souris, un clic la pose. (inooxx13)\n• Déplacer une salle se fait de la même façon, depuis sa fiche ou « Plan de la station ». (inooxx13)\n• Une minicarte à pied dans la station, et une meilleure en sortie, dans les grottes et les vaisseaux : elle tourne avec ton regard et indique ton vaisseau, l'objectif et ton équipe. (inooxx13)\n• N agrandit la minicarte, puis la cache. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_44_maj.zip",
-    "sha256": "a84caf3d2a4f940cc12f78f44c7de55f7d1ff5f41ae7ebbe479cca151daeaf07",
-    "taille": 53744349,
+    "fichier": "Aphelie_45_maj.zip",
+    "sha256": "139ce3a424c29b09f14aabbed557270b7e97eb42eecd9a34e7924ba8d1366f23",
+    "taille": 53759757,
     "socle": 13
   }
 }
