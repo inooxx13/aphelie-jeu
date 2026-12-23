@@ -1,15 +1,15 @@
 {
-  "numero": 51,
-  "fichier": "Aphelie_51.zip",
-  "sha256": "6faed2520d5b1cf2e4790834b1f07e6e5b20f8d75f75f2aaeaa8cf58e35095b9",
-  "taille": 245393993,
-  "sha256_exe": "ad7e0f0939827fc2f8a0d476ec4d8097a9f40a0a1710021a8b88285aa9391713",
-  "taille_exe": 485612296,
-  "notes": "• La station est plus chaleureuse : lumière douce, vrais meubles, scanner à l'infirmerie. (inooxx13)\n• Dix-huit décorations à poser avec B : affiches, tapis, plantes, lanterne… (inooxx13)\n• Une vraie serre : tomates, salades, carottes, fraises, maïs et un citronnier. (inooxx13)\n• Quand on attaque la station, leur vaisseau arrive au-dessus du quai et ils descendent en rappel. (inooxx13)\n• Page Recherche : un bouton « Étudier » pour gagner du savoir, et plus rien n'est coupé en haut. (inooxx13)",
+  "numero": 52,
+  "fichier": "Aphelie_52.zip",
+  "sha256": "cab20f9e5cf7957223147dc479d5a06d8798f3a9e2209d58dcfae5937489c1b9",
+  "taille": 252273947,
+  "sha256_exe": "756eea3c958b34869ebc74817c0365256468d4284049bb2e6eaea86018d41804",
+  "taille_exe": 492554880,
+  "notes": "• Un vrai port spatial, de niveau 1 à 5 : une place de vaisseau de plus à chaque niveau. (inooxx13)\n• Un sas à l'entrée : on met son casque avant de sortir. (inooxx13)\n• Les pirates se posent au quai libre et débarquent par leur rampe. (inooxx13)\n• Fonderie, infirmerie, cellules, réacteur, atelier et laboratoire refaits. (inooxx13)\n• À pied, Espace fait sauter. La pause passe sur P. (inooxx13)\n• Touche V : vue à la 1re ou à la 3e personne. (inooxx13)\n• L'Autre Rive a ses vrais dessins. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_51_maj.zip",
-    "sha256": "39878e3439157a7e6d03de8715ccfabc68ad5230fe8e8999b597e747ead16d62",
-    "taille": 71965122,
+    "fichier": "Aphelie_52_maj.zip",
+    "sha256": "e3a382bdbfbe7e3430a3af0cb893a8e9d2471827f14f2ba66805146852e9d565",
+    "taille": 78853279,
     "socle": 13
   }
 }
