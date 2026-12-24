@@ -1,15 +1,15 @@
 {
-  "numero": 68,
-  "fichier": "Aphelie_68.zip",
-  "sha256": "1b3387bd01721cd3f71ae2952d8da13a203f03cd89a00a1183cca754e863dd91",
-  "taille": 287048301,
-  "sha256_exe": "ad7cc5d9585bd8835f2a465a5eb293672e4a61164313d52b3da405ba34a21779",
-  "taille_exe": 528305992,
-  "notes": "• Six planètes repeintes : ciels profonds, vraie jungle, désert de verre brisé. (inooxx13)\n• Le Comptoir de Vesper et le Relais Kéops sont de vraies stations, avec enseigne et hangar. La porte d'arrivée s'ouvre sur un tourbillon de lumière. (inooxx13)\n• À l'abordage, chaque camp a ses murs, sa lumière et ses objets. Ton vaisseau est plus chaleureux, et les grottes ont du lichen qui brille. (inooxx13)\n• Dans ta base : casiers, bureaux, caisses et barils ont de vraies couleurs, et les hublots montrent l'espace. (inooxx13)\n• Corrigé : un rocher pouvait boucher la porte d'arrivée. (inooxx13)",
+  "numero": 69,
+  "fichier": "Aphelie_69.zip",
+  "sha256": "578389ac428ac6bc14216bca08422993e1dc7c2442fa34bb3a9df83c17068c97",
+  "taille": 287060668,
+  "sha256_exe": "1a9b76edbd07bb5153d7dbc81a2032da4c2d77567e5e2cf7bfc4c742be5a4f3c",
+  "taille_exe": 528321752,
+  "notes": "• Ta base a changé de style : sol chaud, boiseries, bandes de couleur, socle en bois et laiton, cadrans et magnétophones aux murs. Les ombres sont plus douces. (inooxx13)\n• Les sanctuaires s'éclairent aux flambeaux : l'eau noire reflète le feu, avec des lianes aux arches et de la mousse sur les pierres. (inooxx13)\n• Les vaisseaux de tous les camps ont des cabines et des hublots allumés, une peinture patinée et des flammes orange. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_68_maj.zip",
-    "sha256": "b7b80277beb042c181c2af14ab1ec706f0f1b92d03b4e00b359e7c78489ba79d",
-    "taille": 117271943,
+    "fichier": "Aphelie_69_maj.zip",
+    "sha256": "eea0dd85953ce29e99c7b03d717084bb4f784cd655723df7cf9d0422b18ad772",
+    "taille": 117285273,
     "socle": 13
   }
 }
