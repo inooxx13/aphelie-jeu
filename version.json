@@ -1,15 +1,15 @@
 {
-  "numero": 69,
-  "fichier": "Aphelie_69.zip",
-  "sha256": "578389ac428ac6bc14216bca08422993e1dc7c2442fa34bb3a9df83c17068c97",
-  "taille": 287060668,
-  "sha256_exe": "1a9b76edbd07bb5153d7dbc81a2032da4c2d77567e5e2cf7bfc4c742be5a4f3c",
-  "taille_exe": 528321752,
-  "notes": "• Ta base a changé de style : sol chaud, boiseries, bandes de couleur, socle en bois et laiton, cadrans et magnétophones aux murs. Les ombres sont plus douces. (inooxx13)\n• Les sanctuaires s'éclairent aux flambeaux : l'eau noire reflète le feu, avec des lianes aux arches et de la mousse sur les pierres. (inooxx13)\n• Les vaisseaux de tous les camps ont des cabines et des hublots allumés, une peinture patinée et des flammes orange. (inooxx13)",
+  "numero": 70,
+  "fichier": "Aphelie_70.zip",
+  "sha256": "d5a4a45400e4bcd408d35e91aad3d25042c252bcd3d51e62c00fc796c19cb468",
+  "taille": 287064446,
+  "sha256_exe": "559c5e08f1e0b5b84e0648f93a499c2ad44b471ce7aa4196fc85aef775c7d736",
+  "taille_exe": 528327824,
+  "notes": "• Les vaisseaux orcs ont enfin l'air de vaisseaux orcs : tôles rapiécées, bois noirci, lanternes et conteneurs rouillés. (inooxx13)\n• Les grottes sont plus vraies : pointes de roche bien plantées, flaques au sol, nids pleins de glaire. (inooxx13)\n• Les lampes des serres ne flottent plus : elles ont des pieds. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_69_maj.zip",
-    "sha256": "eea0dd85953ce29e99c7b03d717084bb4f784cd655723df7cf9d0422b18ad772",
-    "taille": 117285273,
+    "fichier": "Aphelie_70_maj.zip",
+    "sha256": "d194181fc1db6fcf563d8e4b9850e5ff0d5913de8460028e98e1b46fa04582ff",
+    "taille": 117289831,
     "socle": 13
   }
 }
