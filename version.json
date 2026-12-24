@@ -1,15 +1,15 @@
 {
-  "numero": 59,
-  "fichier": "Aphelie_59.zip",
-  "sha256": "230fff6118534a93ef6401189429cae6076547c8342f460894b60f0fe310c2b7",
-  "taille": 283059735,
-  "sha256_exe": "12e1f95297d89c10f46d907ac57d54ea3ba86300018f0186a4dd489ab89fb37d",
-  "taille_exe": 524231424,
-  "notes": "• Des roches en vrai relief, que l'on casse à la pioche. (inooxx13)\n• Les animaux se chassent : le troupeau s'enfuit et laisse de la viande. (inooxx13)\n• Sacs à dos, touche I : glisse les objets d'un sac à l'autre, ou par terre. (inooxx13)\n• Quête suivie : la prochaine étape, un repère et la distance. Touche O pour en changer. (inooxx13)\n• « Bug ou idée » dans le menu, et un rapport si le jeu s'arrête d'un coup. (inooxx13)\n• Un salon où s'asseoir dans les quartiers d'équipage. (inooxx13)\n• « Rafraîchir » voit une nouvelle version plus vite. (inooxx13)",
+  "numero": 60,
+  "fichier": "Aphelie_60.zip",
+  "sha256": "3a3aa5f2ca57b597f64917b742855ffedbcb416519ec1a4b12ee42e5bc806994",
+  "taille": 283107100,
+  "sha256_exe": "5c05f7b4fdba84498b3c54fb09381e39862140cb28605cb000f6b86b776e1267",
+  "taille_exe": 524282528,
+  "notes": "• Des sanctuaires sur les planètes : saute de dalle en dalle jusqu'à l'autel, au-dessus de l'eau. (inooxx13)\n• Six sanctuaires, avec leurs pierres à lire, un coffre et une surprise cachée. Tomber ne blesse pas. (inooxx13)\n• La Terre perdue : 24 souvenirs à trouver, quatre par planète. (inooxx13)\n• Chaque peuple a sa version de la fin de la Terre. Gagne son respect pour l'entendre. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_59_maj.zip",
-    "sha256": "e9f10f0021dcefc3c4114a845e23669a2d1ee0b16f377368ea5a246f62bea3b4",
-    "taille": 113266898,
+    "fichier": "Aphelie_60_maj.zip",
+    "sha256": "32cc2fd3e8a93fa6929f90db9424fcee2b6f9971fcae2d9dff27b67f1e01250d",
+    "taille": 113315830,
     "socle": 13
   }
 }
