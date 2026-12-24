@@ -1,15 +1,15 @@
 {
-  "numero": 58,
-  "fichier": "Aphelie_58.zip",
-  "sha256": "737ee144ca6135ed769e78e69e049a4223b2705389eaa6508d9eefb8686c0d07",
-  "taille": 283020217,
-  "sha256_exe": "9c7b4f38b221c5b25d67c96b0c8385d090b67859aefe6e7494a2f590dcddc49e",
-  "taille_exe": 524190240,
-  "notes": "• Au chantier, l'étape « Extérieur » : tu fais le tour de ton vaisseau, tu le peins, tu choisis un dessin et tu poses des pièces sur sa coque : ailes, phares, fanion… (inooxx13)\n• Huit peintures toutes prêtes, si tu veux aller vite. (inooxx13)\n• Une nouvelle partie commence par « Qui es-tu ? » : choisis ton camp, ou reste sans camp, avant l'introduction. (inooxx13)\n• Chaque camp raconte sa propre histoire. Tu la gardes, même si tu changes de camp ensuite. (inooxx13)\n• Les parties déjà commencées gardent la leur. (inooxx13)",
+  "numero": 59,
+  "fichier": "Aphelie_59.zip",
+  "sha256": "230fff6118534a93ef6401189429cae6076547c8342f460894b60f0fe310c2b7",
+  "taille": 283059735,
+  "sha256_exe": "12e1f95297d89c10f46d907ac57d54ea3ba86300018f0186a4dd489ab89fb37d",
+  "taille_exe": 524231424,
+  "notes": "• Des roches en vrai relief, que l'on casse à la pioche. (inooxx13)\n• Les animaux se chassent : le troupeau s'enfuit et laisse de la viande. (inooxx13)\n• Sacs à dos, touche I : glisse les objets d'un sac à l'autre, ou par terre. (inooxx13)\n• Quête suivie : la prochaine étape, un repère et la distance. Touche O pour en changer. (inooxx13)\n• « Bug ou idée » dans le menu, et un rapport si le jeu s'arrête d'un coup. (inooxx13)\n• Un salon où s'asseoir dans les quartiers d'équipage. (inooxx13)\n• « Rafraîchir » voit une nouvelle version plus vite. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_58_maj.zip",
-    "sha256": "28280df88d5053d865603948bebfe3bc5d770abdb734d7381b7854f391f2fcca",
-    "taille": 113226023,
+    "fichier": "Aphelie_59_maj.zip",
+    "sha256": "e9f10f0021dcefc3c4114a845e23669a2d1ee0b16f377368ea5a246f62bea3b4",
+    "taille": 113266898,
     "socle": 13
   }
 }
