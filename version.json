@@ -1,15 +1,15 @@
 {
-  "numero": 70,
-  "fichier": "Aphelie_70.zip",
-  "sha256": "d5a4a45400e4bcd408d35e91aad3d25042c252bcd3d51e62c00fc796c19cb468",
-  "taille": 287064446,
-  "sha256_exe": "559c5e08f1e0b5b84e0648f93a499c2ad44b471ce7aa4196fc85aef775c7d736",
-  "taille_exe": 528327824,
-  "notes": "• Les vaisseaux orcs ont enfin l'air de vaisseaux orcs : tôles rapiécées, bois noirci, lanternes et conteneurs rouillés. (inooxx13)\n• Les grottes sont plus vraies : pointes de roche bien plantées, flaques au sol, nids pleins de glaire. (inooxx13)\n• Les lampes des serres ne flottent plus : elles ont des pieds. (inooxx13)",
+  "numero": 71,
+  "fichier": "Aphelie_71.zip",
+  "sha256": "2a20d0fc749b48689e8708e1c1ae52fea1f5317a35ef301d373ed11763b400a7",
+  "taille": 290868195,
+  "sha256_exe": "a77f5b7e040d2dd3da3f0b18ed783404b488d3793b8362acbf8482fef5288eda",
+  "taille_exe": 532144224,
+  "notes": "• Un géant t'attend sur chaque planète : réacteur tombé, robot de mine abandonné, pierre prise dans les racines, aiguilles noires… On les voit de loin, et ils font un bon abri. (inooxx13)\n• Sur Givre et au Nid, c'est une arche : on passe dessous. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_70_maj.zip",
-    "sha256": "d194181fc1db6fcf563d8e4b9850e5ff0d5913de8460028e98e1b46fa04582ff",
-    "taille": 117289831,
+    "fichier": "Aphelie_71_maj.zip",
+    "sha256": "e382a4cc9d359ed52702b674247363f92323b605dfc9fe087c0cfbddc202d7ea",
+    "taille": 121099218,
     "socle": 13
   }
 }
