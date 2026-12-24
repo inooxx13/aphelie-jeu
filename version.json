@@ -1,15 +1,15 @@
 {
-  "numero": 65,
-  "fichier": "Aphelie_65.zip",
-  "sha256": "244adaf5dbc5e352d35577277da1fde15ae78090687fec6c38c34c6a3bc96a92",
-  "taille": 285042461,
-  "sha256_exe": "2679a77db6b0aa46401641e1a8060287d7d81e4ba55f838da95323538059e097",
-  "taille_exe": 526249744,
-  "notes": "• Le mémorial devient un vrai jardin : pelouse, bassin, et un grand arbre qui grandit. Le Passeur t'y attend. (inooxx13)\n• Chaque matin, une navette dépose des capsules. Examine-les, signe le certificat, prélève du sang pour tes chercheurs. Attention aux faux certificats ! (inooxx13)\n• Quatre tombes au choix : plaque, stèle, arbre ou cristal. Ou un dernier voyage vers les étoiles, qui donne de l'espoir. (inooxx13)\n• Nouvelle page « Réserve », depuis Journée : tout ce que tu possèdes, en images. (inooxx13)\n• Corrigé : au matin, l'équipage ne fait plus parler quelqu'un qui est mort dans la nuit, ou en vol. (mwarfou)",
+  "numero": 66,
+  "fichier": "Aphelie_66.zip",
+  "sha256": "2ac22f854c90ed5746049668132fecc46503e0e4f219ccecf5804ae7b64786a8",
+  "taille": 285774147,
+  "sha256_exe": "918b82f4902a0e8fbb9ef2e792dcd76cf3fa831d4501744bb5b3cc3a4d7e4e73",
+  "taille_exe": 527015888,
+  "notes": "• Mission de sauvetage : quelqu'un reste seul sur une planète. Suis la fumée rouge et ramène-le avant quatre nuits, sinon l'air manque. (inooxx13)\n• Le Passeur du jardin a un nouveau visage et une vraie lanterne. (inooxx13)\n• Écran plus léger : trois quêtes au plus, moins de touches affichées (H les montre toutes), un seul cadre de jauges dans l'espace. (inooxx13)\n• Station plus vivante : huile, suie, usure et bandes de sécurité. Les minerais sortent vraiment de la roche. (inooxx13)\n• Corrigé : les quêtes n'ont plus leur texte coupé. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_65_maj.zip",
-    "sha256": "3eaec22145f367add544309bc3a69d5b8e8881369a27aaefb0ec9a5ac493e878",
-    "taille": 115258170,
+    "fichier": "Aphelie_66_maj.zip",
+    "sha256": "a6bcc5b221a0178f87fa756ff581b4cf4cbf55a2b2460248f5c43c4dc3966e10",
+    "taille": 115993602,
     "socle": 13
   }
 }
