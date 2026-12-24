@@ -1,15 +1,15 @@
 {
-  "numero": 66,
-  "fichier": "Aphelie_66.zip",
-  "sha256": "2ac22f854c90ed5746049668132fecc46503e0e4f219ccecf5804ae7b64786a8",
-  "taille": 285774147,
-  "sha256_exe": "918b82f4902a0e8fbb9ef2e792dcd76cf3fa831d4501744bb5b3cc3a4d7e4e73",
-  "taille_exe": 527015888,
-  "notes": "• Mission de sauvetage : quelqu'un reste seul sur une planète. Suis la fumée rouge et ramène-le avant quatre nuits, sinon l'air manque. (inooxx13)\n• Le Passeur du jardin a un nouveau visage et une vraie lanterne. (inooxx13)\n• Écran plus léger : trois quêtes au plus, moins de touches affichées (H les montre toutes), un seul cadre de jauges dans l'espace. (inooxx13)\n• Station plus vivante : huile, suie, usure et bandes de sécurité. Les minerais sortent vraiment de la roche. (inooxx13)\n• Corrigé : les quêtes n'ont plus leur texte coupé. (inooxx13)",
+  "numero": 67,
+  "fichier": "Aphelie_67.zip",
+  "sha256": "71cad2ed1909624a34cf070d9a756e41e8c67e8a79a12e7942da1eebbabc9849",
+  "taille": 287010198,
+  "sha256_exe": "339edef3d1aa44e3430f70e30f4aab8ee85215f79bbbe5bb2fb01f74baebd1bd",
+  "taille_exe": 528256040,
+  "notes": "• Le Passeur a un vrai vaisseau : une navette bleue pleine de capsules. Elle repart quand tu as fini de recevoir les corps. (inooxx13)\n• Le mémorial se voit sur la minicarte, et sa piste a des lumières plus douces. (inooxx13)\n• Sur L'Autre Rive vivent maintenant les Onyx, de grandes bêtes de verre noir. Elles sont paisibles : reste immobile, elles viendront. (inooxx13)\n• Deux nouveaux objets pour ta station : un coin à thé avec sa lampe, et une noctiflore à arroser. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_66_maj.zip",
-    "sha256": "a6bcc5b221a0178f87fa756ff581b4cf4cbf55a2b2460248f5c43c4dc3966e10",
-    "taille": 115993602,
+    "fichier": "Aphelie_67_maj.zip",
+    "sha256": "6328c032c8d9af908a640000453fbe9769a7a50472cd1e854ae0dbcc6c97c569",
+    "taille": 117229882,
     "socle": 13
   }
 }
