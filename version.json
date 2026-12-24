@@ -1,15 +1,15 @@
 {
-  "numero": 61,
-  "fichier": "Aphelie_61.zip",
-  "sha256": "8e609fdd3d63f04189a5b839ff5b746bc85171e423d697198b5dff852b9d1cd8",
-  "taille": 283296313,
-  "sha256_exe": "338367b865a923f0a3205f1154342eb243d5b5b997f190c48c7cbb11a71e0dae",
-  "taille_exe": 524489872,
-  "notes": "• Les planètes bougent : séismes, météorites, geysers et éclipses, à partir de la troisième sortie. (inooxx13)\n• Chaque danger laisse un trésor : un filon, un cœur de météorite, des fleurs qui ne s'ouvrent que dans le noir. (inooxx13)\n• Orage sec sur les trois dernières planètes : la foudre tombe et laisse du verre. (inooxx13)\n• Le tonnerre gronde au loin pendant les orages. (inooxx13)\n• Corrigé : une tache noire dans certaines fumées. (inooxx13)",
+  "numero": 62,
+  "fichier": "Aphelie_62.zip",
+  "sha256": "f9cf1b68344631d7843331691d2b2bdedf610b8d20e63976344f2a71ea4d8a40",
+  "taille": 283328421,
+  "sha256_exe": "9ea1ce4138a33cb73645b1733d40eda54c2e39c4b6fbcdfcd35f5e09723b355a",
+  "taille_exe": 524524464,
+  "notes": "• Trouvailles rares : six armes uniques, des coffres scellés, et six objets qui n'ont rien à faire là. (inooxx13)\n• Le jeu conseille la salle à construire au bon moment, et dit pourquoi. (inooxx13)\n• Chercheurs : choisis qui reste au laboratoire. Du savoir chaque matin, de plus en plus avec l'habitude. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_61_maj.zip",
-    "sha256": "5e396b15a1982c6f385f008b560470cd3b054bcd78073cf93cac2f1e674e9310",
-    "taille": 113505437,
+    "fichier": "Aphelie_62_maj.zip",
+    "sha256": "9fc8c02397becab73c2f2e9ce2a1f45cfc9f2da7d4d6de4a51a279c0adad9747",
+    "taille": 113539737,
     "socle": 13
   }
 }
