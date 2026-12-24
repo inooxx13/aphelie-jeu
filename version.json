@@ -1,15 +1,15 @@
 {
-  "numero": 62,
-  "fichier": "Aphelie_62.zip",
-  "sha256": "f9cf1b68344631d7843331691d2b2bdedf610b8d20e63976344f2a71ea4d8a40",
-  "taille": 283328421,
-  "sha256_exe": "9ea1ce4138a33cb73645b1733d40eda54c2e39c4b6fbcdfcd35f5e09723b355a",
-  "taille_exe": 524524464,
-  "notes": "• Trouvailles rares : six armes uniques, des coffres scellés, et six objets qui n'ont rien à faire là. (inooxx13)\n• Le jeu conseille la salle à construire au bon moment, et dit pourquoi. (inooxx13)\n• Chercheurs : choisis qui reste au laboratoire. Du savoir chaque matin, de plus en plus avec l'habitude. (inooxx13)",
+  "numero": 63,
+  "fichier": "Aphelie_63.zip",
+  "sha256": "569eecff3e1fb79e6a33592f007d2d4f0b5fea313145e49b85a0f4d73ca4fd62",
+  "taille": 283338337,
+  "sha256_exe": "a7803bd184cef61aabf4eb7310773de3646c88fc18d3d859ebed315a52f772d0",
+  "taille_exe": 524533704,
+  "notes": "• Ennemis plus rusés : ils contournent, bondissent, esquivent et se replient. Une bête se tasse juste avant de bondir : roule sur le côté ! (inooxx13)\n• La difficulté monte de planète en planète : plus douce au début, plus rude ensuite. (inooxx13)\n• À pied, les bruits viennent de leur côté, faiblissent au loin et s'étouffent derrière les murs. Les grottes résonnent. (inooxx13)\n• Corrigé : une fenêtre d'histoire se cassait si la personne venait de mourir ou de partir. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_62_maj.zip",
-    "sha256": "9fc8c02397becab73c2f2e9ce2a1f45cfc9f2da7d4d6de4a51a279c0adad9747",
-    "taille": 113539737,
+    "fichier": "Aphelie_63_maj.zip",
+    "sha256": "77e89ea5bdd0ed7092ec4023cd24bf44266574842ab8530b5655565d526667ae",
+    "taille": 113548611,
     "socle": 13
   }
 }
