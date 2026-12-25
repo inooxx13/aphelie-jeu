@@ -1,15 +1,15 @@
 {
-  "numero": 78,
-  "fichier": "Aphelie_78.zip",
-  "sha256": "6ad48c033e392dcbf35eedcd6cc784cc3c0173036a4e8bc3dc89353f4636a41b",
-  "taille": 377589107,
-  "sha256_exe": "1bb55d8443d8ae18c57f23798b6d7b775c852c33ce20b1545c82226687e40925",
-  "taille_exe": 619673640,
-  "notes": "• Tous les camps t'appellent maintenant, avec un personnage animé : il parle, rit, se fâche ou sursaute selon ce qu'il dit. (inooxx13)\n• Chacun a sa voix marmonnée et sa petite musique. (inooxx13)\n• Deux nouveaux au bout du fil : un matelot orc timide et le Renard. (inooxx13)\n• Plus de quarante dialogues, et jamais deux fois le même avant de les avoir tous entendus. Pour les couper : réglage « Appels en vidéo ». (inooxx13)",
+  "numero": 79,
+  "fichier": "Aphelie_79.zip",
+  "sha256": "28cf12486451e2129722e1f1a8a89dd78a61a8a4c5fe6da351e8f11d15a9f842",
+  "taille": 377595105,
+  "sha256_exe": "909c1592c28807d2ea3e2b2a156b6ce324ee65392a9ba78c8c281003353d863e",
+  "taille_exe": 619678720,
+  "notes": "• À bord d'un vaisseau ennemi, la caméra est plus loin et plus haute : on voit mieux où l'on va. (inooxx13)\n• Dos au mur, le mur s'efface au lieu de te coller à l'écran, et la caméra entre avec toi dans chaque salle. (inooxx13)\n• Au retour, une seule fenêtre : le bilan d'un côté, les choix du soir et leurs réponses de l'autre. (inooxx13)\n• Après un abordage, le butin et le prisonnier qui veut rester sont réunis. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_78_maj.zip",
-    "sha256": "f120985e070a2f770d0702b98f3af8f149bd318a6dbfd63a323ae4a60165b62d",
-    "taille": 207913954,
+    "fichier": "Aphelie_79_maj.zip",
+    "sha256": "4052e9aeea6616ba8cd04a9087f9e9bf9c0f1e667b10f4e41a24a3099894f274",
+    "taille": 207919102,
     "socle": 13
   }
 }
