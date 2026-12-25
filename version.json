@@ -1,15 +1,15 @@
 {
-  "numero": 80,
-  "fichier": "Aphelie_80.zip",
-  "sha256": "1b0c90e659b616944abee756cb259e975ef8e64d19a3f0ee889873c1cc080842",
-  "taille": 377603258,
-  "sha256_exe": "3b9d94dd34e21702c925ac5a6b2ef5bd8ce29f9f1304daea5e627373a49257e9",
-  "taille_exe": 619686104,
-  "notes": "• Les coffres, caisses, vivres et sacs brillent quand tu passes à côté, et la touche s'affiche juste au-dessus. (inooxx13)\n• Un seul bouton pour partir, toujours en bas à droite, même à pied : un appui, l'équipe rentre et on décolle quand tout le monde est là. Un second appui annule. (inooxx13)\n• Vu d'en haut, cliquer juste à côté d'une caisse suffit pour envoyer quelqu'un la ramasser. (inooxx13)\n• Quelqu'un de bloqué par un rocher reprend sa route vers le vaisseau. (inooxx13)",
+  "numero": 81,
+  "fichier": "Aphelie_81.zip",
+  "sha256": "cdfb2907c00619e85678e3d06d20295049b9b7d3f0c933d0fa62884049b378a4",
+  "taille": 378288028,
+  "sha256_exe": "0961df823572c03d5f491f04b725d36cbd22e4327e77dd65f8fdcb5a179065a4",
+  "taille_exe": 620397960,
+  "notes": "• On commence avec une toute petite capsule ronde et rafistolée. Les parties en cours gardent leur vaisseau. (inooxx13)\n• Les personnages qui appellent ont de vraies voix : ils rient, soupirent et grognent chacun à leur façon. (inooxx13)\n• Au chantier, chaque condition pour la frégate et le croiseur s'affiche en vert ou en rouge, avec ce qui te manque. (inooxx13)\n• Le menu principal ne montre plus que le numéro de version. Le détail se lit dans « Nouveautés ». (inooxx13)\n• Console d'essai (F10) : un bouton ouvre toutes les cartes. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_80_maj.zip",
-    "sha256": "85ea1900a5d8ceb22c725675fcaf90c6041db236f7b8014c3366f0736215eb7a",
-    "taille": 207926112,
+    "fichier": "Aphelie_81_maj.zip",
+    "sha256": "ce71494d08e3922e144fb0ad843ce081aa6b39720d5ab16c0e539e602c8995a9",
+    "taille": 208621881,
     "socle": 13
   }
 }
