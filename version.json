@@ -1,15 +1,15 @@
 {
-  "numero": 84,
-  "fichier": "Aphelie_84.zip",
-  "sha256": "d9197ce5e9a398118dc81f243d445bbd7be52f97a88c4c49532eca39fe99063f",
-  "taille": 377074454,
-  "sha256_exe": "c89eaf46158b573e8774359c9c8e240c09d3374e5e06afa33ece4210338a30e5",
-  "taille_exe": 619194616,
-  "notes": "• Abordage : la caméra garde du recul quand tu passes une porte, et le sas, enfin tout rond, ne te bouche plus la vue. (inooxx13)\n• Le corps d'un orc ne reste plus tout blanc. (inooxx13)\n• Une jauge montre où en est chaque fouille, vue de haut. (inooxx13)\n• Au départ, le bouton dit qui on attend et à combien de mètres. (inooxx13)\n• Sols avec du gravier, brume dans les creux, lave avec sa croûte, porte des sanctuaires et plafond du vaisseau refaits. (inooxx13)",
+  "numero": 85,
+  "fichier": "Aphelie_85.zip",
+  "sha256": "7f0049ee11b1fb7c3841129ba3e6b625e215f362a68f3a5e05cb470a28630400",
+  "taille": 377145553,
+  "sha256_exe": "d190e4a2cf122256ea24631177849a5decc84a4f2b36e202ef0cb8ffa66ba669",
+  "taille_exe": 619266504,
+  "notes": "• Les ennemis ont chacun leurs attaques : grenades, tirs visés, charges, bêtes qui creusent ou foncent. Un cercle prévient : écarte-toi. (inooxx13)\n• En vol : prises en tenaille, piqués, missiles et mines, que tu peux abattre. (inooxx13)\n• Le camp d'un prisonnier peut t'appeler et payer une rançon. Attention aux pièges. (inooxx13)\n• Après un abordage raté, l'ennemi peut garder quelqu'un : paie, échange, ou va ouvrir sa cage. (inooxx13)\n• À bord, au quai, pose tes meubles toi-même : touche B. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_84_maj.zip",
-    "sha256": "bd760a70790d630f6bbeefaf34878936c1c05a2546679b2d0b0775b6c9dcfcb3",
-    "taille": 207410809,
+    "fichier": "Aphelie_85_maj.zip",
+    "sha256": "1a05cdc8f6f74ef2dd3378fb8936d967aee6e9e52c9109030ee242cfd7dd3d1d",
+    "taille": 207482925,
     "socle": 13
   }
 }
