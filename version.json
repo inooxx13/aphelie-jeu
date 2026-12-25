@@ -1,15 +1,15 @@
 {
-  "numero": 74,
-  "fichier": "Aphelie_74.zip",
-  "sha256": "92f7354e4e7a6c31e1b015db150ca592953c381cb6718a048594bd282d77ca64",
-  "taille": 317675563,
-  "sha256_exe": "c10a64c71dbd48c742a442f4fe28cb53b28d1d29f8ba65d77a2eb3106b26c6c1",
-  "taille_exe": 559115608,
-  "notes": "• À bord d'un vaisseau, tes équipiers ne restent plus plantés dans les portes. (inooxx13)\n• Ils s'écartent sur ton passage et ne bouchent plus la vue. (inooxx13)\n• Sur les planètes, l'équipe ramasse d'elle-même ce qui est tout près. (inooxx13)\n• Une caisse vide s'assombrit : on voit ce qui reste à fouiller. (inooxx13)\n• Le guide ne parle plus d'un bouton qui n'est pas encore là. (inooxx13)",
+  "numero": 75,
+  "fichier": "Aphelie_75.zip",
+  "sha256": "9e89bce56f0c12b60b0125080325b2197f1a8364c1a2eb6e377701663594e54b",
+  "taille": 317693945,
+  "sha256_exe": "a7b04830713b8cffe02d5e95ef424c71056d25b2c178fcb97c8ed6f460fec8c8",
+  "taille_exe": 559135928,
+  "notes": "• À pied, garde E appuyé pour travailler toi-même : recherche, fonderie, atelier, chantiers… (inooxx13)\n• Serre : choisis tes légumes, arrose-les et récolte. (inooxx13)\n• Réfectoire : quatre plats à cuisiner avec tes légumes. (inooxx13)\n• Flotte : donne tes ordres directement au quai, même sans salle de commandement. (inooxx13)\n• Mémorial : un sas avant de sortir au jardin, et le casque se met tout seul. (inooxx13)\n• Les couloirs ont retrouvé leurs murs, avec des hublots. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_74_maj.zip",
-    "sha256": "eddf9a7353d3256248c969f534cf35013bc320b099d440aa909e4cd7f1d8210d",
-    "taille": 147903548,
+    "fichier": "Aphelie_75_maj.zip",
+    "sha256": "7a47189f30645528747b58927b0a24cb5f8b165a3f6abc3dd6aa918d5ef2b5a2",
+    "taille": 147923705,
     "socle": 13
   }
 }
