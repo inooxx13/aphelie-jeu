@@ -1,15 +1,15 @@
 {
-  "numero": 82,
-  "fichier": "Aphelie_82.zip",
-  "sha256": "38e93aacd04d67320e20233844233bb5a929438adcd6a7971ec3d62e439ed05e",
-  "taille": 377042902,
-  "sha256_exe": "b7f55ba6aab0a0413287d1ae21be421dc72452e3aceb8d316dab59d8e378d80b",
-  "taille_exe": 619159256,
-  "notes": "• La navette, la frégate et le croiseur ont chacun leur allure, avec une coque bombée. (inooxx13)\n• L'intérieur du vaisseau est refait : poste de pilotage, portes à hublot, boiseries, machines et meubles. (inooxx13)\n• On peut s'asseoir sur les sièges de la base et du vaisseau. Deux nouveaux sièges au chantier. (inooxx13)\n• À l'abordage, le vaisseau s'amarre du côté où se trouve son sas. (inooxx13)\n• En troisième personne, l'arme ne traverse plus l'épaule. (inooxx13)",
+  "numero": 83,
+  "fichier": "Aphelie_83.zip",
+  "sha256": "7b9bdfd19c890b18849d4b757eec56c538ea5e82f8d4a431e85ca90cd45d0327",
+  "taille": 377068331,
+  "sha256_exe": "4aed2483e24abdbd492c33f8647058de1c5db9987a8a12a324c35f5f3763f9e0",
+  "taille_exe": 619186440,
+  "notes": "• Passe le sas à pied : l'équipe t'attend devant, la porte s'ouvre chez l'ennemi, et les prisonniers rentrent avec toi. (inooxx13)\n• Monte dans ton vaisseau depuis la station : va devant, au quai, ou ouvre le chantier. (inooxx13)\n• En vol, un coup peut mettre une machine en panne. Lève-toi (T) et répare-la, ou laisse faire l'équipage. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_82_maj.zip",
-    "sha256": "ccf2b5dc2eae6513f9356947ae772105ec974295ae0205bb55696a4d9173d77a",
-    "taille": 207377309,
+    "fichier": "Aphelie_83_maj.zip",
+    "sha256": "b4cb33d0e1fa081c12df48607006072f856f8c72b225d70f500699e96da66d29",
+    "taille": 207404660,
     "socle": 13
   }
 }
