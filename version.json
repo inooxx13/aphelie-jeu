@@ -1,15 +1,15 @@
 {
-  "numero": 83,
-  "fichier": "Aphelie_83.zip",
-  "sha256": "7b9bdfd19c890b18849d4b757eec56c538ea5e82f8d4a431e85ca90cd45d0327",
-  "taille": 377068331,
-  "sha256_exe": "4aed2483e24abdbd492c33f8647058de1c5db9987a8a12a324c35f5f3763f9e0",
-  "taille_exe": 619186440,
-  "notes": "• Passe le sas à pied : l'équipe t'attend devant, la porte s'ouvre chez l'ennemi, et les prisonniers rentrent avec toi. (inooxx13)\n• Monte dans ton vaisseau depuis la station : va devant, au quai, ou ouvre le chantier. (inooxx13)\n• En vol, un coup peut mettre une machine en panne. Lève-toi (T) et répare-la, ou laisse faire l'équipage. (inooxx13)",
+  "numero": 84,
+  "fichier": "Aphelie_84.zip",
+  "sha256": "d9197ce5e9a398118dc81f243d445bbd7be52f97a88c4c49532eca39fe99063f",
+  "taille": 377074454,
+  "sha256_exe": "c89eaf46158b573e8774359c9c8e240c09d3374e5e06afa33ece4210338a30e5",
+  "taille_exe": 619194616,
+  "notes": "• Abordage : la caméra garde du recul quand tu passes une porte, et le sas, enfin tout rond, ne te bouche plus la vue. (inooxx13)\n• Le corps d'un orc ne reste plus tout blanc. (inooxx13)\n• Une jauge montre où en est chaque fouille, vue de haut. (inooxx13)\n• Au départ, le bouton dit qui on attend et à combien de mètres. (inooxx13)\n• Sols avec du gravier, brume dans les creux, lave avec sa croûte, porte des sanctuaires et plafond du vaisseau refaits. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_83_maj.zip",
-    "sha256": "b4cb33d0e1fa081c12df48607006072f856f8c72b225d70f500699e96da66d29",
-    "taille": 207404660,
+    "fichier": "Aphelie_84_maj.zip",
+    "sha256": "bd760a70790d630f6bbeefaf34878936c1c05a2546679b2d0b0775b6c9dcfcb3",
+    "taille": 207410809,
     "socle": 13
   }
 }
