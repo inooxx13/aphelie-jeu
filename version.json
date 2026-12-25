@@ -1,15 +1,15 @@
 {
-  "numero": 75,
-  "fichier": "Aphelie_75.zip",
-  "sha256": "9e89bce56f0c12b60b0125080325b2197f1a8364c1a2eb6e377701663594e54b",
-  "taille": 317693945,
-  "sha256_exe": "a7b04830713b8cffe02d5e95ef424c71056d25b2c178fcb97c8ed6f460fec8c8",
-  "taille_exe": 559135928,
-  "notes": "• À pied, garde E appuyé pour travailler toi-même : recherche, fonderie, atelier, chantiers… (inooxx13)\n• Serre : choisis tes légumes, arrose-les et récolte. (inooxx13)\n• Réfectoire : quatre plats à cuisiner avec tes légumes. (inooxx13)\n• Flotte : donne tes ordres directement au quai, même sans salle de commandement. (inooxx13)\n• Mémorial : un sas avant de sortir au jardin, et le casque se met tout seul. (inooxx13)\n• Les couloirs ont retrouvé leurs murs, avec des hublots. (inooxx13)",
+  "numero": 76,
+  "fichier": "Aphelie_76.zip",
+  "sha256": "f3611c7cedeac5ddb9a42dc9cf0e5d127c8d0e1ecbc9c6316b684e08bd91ca93",
+  "taille": 370669832,
+  "sha256_exe": "72759072aedfdc67de85d8d6325ce0a3b33e180066af20ccd919fc1361be9d1c",
+  "taille_exe": 612682440,
+  "notes": "• Les camps t'appellent en vidéo, dans une petite fenêtre, sans couper la partie. La capitaine pirate et les orcs commencent. (inooxx13)\n• Tu peux couper ces appels dans les réglages. (inooxx13)\n• Le film d'introduction est bien plus net. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_75_maj.zip",
-    "sha256": "7a47189f30645528747b58927b0a24cb5f8b165a3f6abc3dd6aa918d5ef2b5a2",
-    "taille": 147923705,
+    "fichier": "Aphelie_76_maj.zip",
+    "sha256": "21fe7558632b4c554fc7c4e018eb147dea746f9a18496d31fbf23ddc904e7e2c",
+    "taille": 200945045,
     "socle": 13
   }
 }
