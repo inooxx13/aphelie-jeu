@@ -1,15 +1,15 @@
 {
-  "numero": 76,
-  "fichier": "Aphelie_76.zip",
-  "sha256": "f3611c7cedeac5ddb9a42dc9cf0e5d127c8d0e1ecbc9c6316b684e08bd91ca93",
-  "taille": 370669832,
-  "sha256_exe": "72759072aedfdc67de85d8d6325ce0a3b33e180066af20ccd919fc1361be9d1c",
-  "taille_exe": 612682440,
-  "notes": "• Les camps t'appellent en vidéo, dans une petite fenêtre, sans couper la partie. La capitaine pirate et les orcs commencent. (inooxx13)\n• Tu peux couper ces appels dans les réglages. (inooxx13)\n• Le film d'introduction est bien plus net. (inooxx13)",
+  "numero": 77,
+  "fichier": "Aphelie_77.zip",
+  "sha256": "6fd8a299a970e39ae57e6afdaa7d5a714391528766735e65c873fd246ce68444",
+  "taille": 363192980,
+  "sha256_exe": "3bf364a4db401e3ad549c0c8dc6d85dfc633814e37a30e0a13a7bb8631b459e0",
+  "taille_exe": 605148560,
+  "notes": "• Le film d'introduction est corrigé : plus de valise en double, de satellite à quatre ailes ni de feu devant le vaisseau. (inooxx13)\n• Tes équipiers se répartissent mieux : ils ne se mettent plus à deux sur la même roche. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_76_maj.zip",
-    "sha256": "21fe7558632b4c554fc7c4e018eb147dea746f9a18496d31fbf23ddc904e7e2c",
-    "taille": 200945045,
+    "fichier": "Aphelie_77_maj.zip",
+    "sha256": "141296ac01b71d4fa73cd270c138839af8456a8fabbcf0bd877618e4745e41cc",
+    "taille": 193462999,
     "socle": 13
   }
 }
