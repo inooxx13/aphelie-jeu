@@ -1,15 +1,15 @@
 {
-  "numero": 77,
-  "fichier": "Aphelie_77.zip",
-  "sha256": "6fd8a299a970e39ae57e6afdaa7d5a714391528766735e65c873fd246ce68444",
-  "taille": 363192980,
-  "sha256_exe": "3bf364a4db401e3ad549c0c8dc6d85dfc633814e37a30e0a13a7bb8631b459e0",
-  "taille_exe": 605148560,
-  "notes": "• Le film d'introduction est corrigé : plus de valise en double, de satellite à quatre ailes ni de feu devant le vaisseau. (inooxx13)\n• Tes équipiers se répartissent mieux : ils ne se mettent plus à deux sur la même roche. (inooxx13)",
+  "numero": 78,
+  "fichier": "Aphelie_78.zip",
+  "sha256": "6ad48c033e392dcbf35eedcd6cc784cc3c0173036a4e8bc3dc89353f4636a41b",
+  "taille": 377589107,
+  "sha256_exe": "1bb55d8443d8ae18c57f23798b6d7b775c852c33ce20b1545c82226687e40925",
+  "taille_exe": 619673640,
+  "notes": "• Tous les camps t'appellent maintenant, avec un personnage animé : il parle, rit, se fâche ou sursaute selon ce qu'il dit. (inooxx13)\n• Chacun a sa voix marmonnée et sa petite musique. (inooxx13)\n• Deux nouveaux au bout du fil : un matelot orc timide et le Renard. (inooxx13)\n• Plus de quarante dialogues, et jamais deux fois le même avant de les avoir tous entendus. Pour les couper : réglage « Appels en vidéo ». (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_77_maj.zip",
-    "sha256": "141296ac01b71d4fa73cd270c138839af8456a8fabbcf0bd877618e4745e41cc",
-    "taille": 193462999,
+    "fichier": "Aphelie_78_maj.zip",
+    "sha256": "f120985e070a2f770d0702b98f3af8f149bd318a6dbfd63a323ae4a60165b62d",
+    "taille": 207913954,
     "socle": 13
   }
 }
