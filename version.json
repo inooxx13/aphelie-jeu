@@ -1,15 +1,15 @@
 {
-  "numero": 79,
-  "fichier": "Aphelie_79.zip",
-  "sha256": "28cf12486451e2129722e1f1a8a89dd78a61a8a4c5fe6da351e8f11d15a9f842",
-  "taille": 377595105,
-  "sha256_exe": "909c1592c28807d2ea3e2b2a156b6ce324ee65392a9ba78c8c281003353d863e",
-  "taille_exe": 619678720,
-  "notes": "• À bord d'un vaisseau ennemi, la caméra est plus loin et plus haute : on voit mieux où l'on va. (inooxx13)\n• Dos au mur, le mur s'efface au lieu de te coller à l'écran, et la caméra entre avec toi dans chaque salle. (inooxx13)\n• Au retour, une seule fenêtre : le bilan d'un côté, les choix du soir et leurs réponses de l'autre. (inooxx13)\n• Après un abordage, le butin et le prisonnier qui veut rester sont réunis. (inooxx13)",
+  "numero": 80,
+  "fichier": "Aphelie_80.zip",
+  "sha256": "1b0c90e659b616944abee756cb259e975ef8e64d19a3f0ee889873c1cc080842",
+  "taille": 377603258,
+  "sha256_exe": "3b9d94dd34e21702c925ac5a6b2ef5bd8ce29f9f1304daea5e627373a49257e9",
+  "taille_exe": 619686104,
+  "notes": "• Les coffres, caisses, vivres et sacs brillent quand tu passes à côté, et la touche s'affiche juste au-dessus. (inooxx13)\n• Un seul bouton pour partir, toujours en bas à droite, même à pied : un appui, l'équipe rentre et on décolle quand tout le monde est là. Un second appui annule. (inooxx13)\n• Vu d'en haut, cliquer juste à côté d'une caisse suffit pour envoyer quelqu'un la ramasser. (inooxx13)\n• Quelqu'un de bloqué par un rocher reprend sa route vers le vaisseau. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_79_maj.zip",
-    "sha256": "4052e9aeea6616ba8cd04a9087f9e9bf9c0f1e667b10f4e41a24a3099894f274",
-    "taille": 207919102,
+    "fichier": "Aphelie_80_maj.zip",
+    "sha256": "85ea1900a5d8ceb22c725675fcaf90c6041db236f7b8014c3366f0736215eb7a",
+    "taille": 207926112,
     "socle": 13
   }
 }
