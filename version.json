@@ -1,15 +1,15 @@
 {
-  "numero": 73,
-  "fichier": "Aphelie_73.zip",
-  "sha256": "b2ae306611fee89ead5a6144a27f17bd4f063c6aab3c0bc31b9353610cb6a983",
-  "taille": 316678705,
-  "sha256_exe": "3c5c910a3f08f484788560178c4f86523b4ca6f9f94a8ed0e1400a1ada445e49",
-  "taille_exe": 558118456,
-  "notes": "• Un film raconte l'histoire au lancement. Espace pour passer. (inooxx13)\n• Un titre tout neuf, dessiné à la main. (inooxx13)\n• Menu Échap : on peut revenir au menu principal pour changer de partie. (inooxx13)\n• Les orcs sont redessinés : six corps, cinq tenues chacun. (inooxx13)\n• On ne reste plus coincé contre un meuble. (inooxx13)\n• Des reliques qui flottent dans les sanctuaires, et le rayon des lampes dans la poussière. (inooxx13)\n• Les animaux ne se coincent plus contre les rochers quand ils fuient. (inooxx13)",
+  "numero": 74,
+  "fichier": "Aphelie_74.zip",
+  "sha256": "92f7354e4e7a6c31e1b015db150ca592953c381cb6718a048594bd282d77ca64",
+  "taille": 317675563,
+  "sha256_exe": "c10a64c71dbd48c742a442f4fe28cb53b28d1d29f8ba65d77a2eb3106b26c6c1",
+  "taille_exe": 559115608,
+  "notes": "• À bord d'un vaisseau, tes équipiers ne restent plus plantés dans les portes. (inooxx13)\n• Ils s'écartent sur ton passage et ne bouchent plus la vue. (inooxx13)\n• Sur les planètes, l'équipe ramasse d'elle-même ce qui est tout près. (inooxx13)\n• Une caisse vide s'assombrit : on voit ce qui reste à fouiller. (inooxx13)\n• Le guide ne parle plus d'un bouton qui n'est pas encore là. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_73_maj.zip",
-    "sha256": "05e951aa0540ee20b4d2cc6efb1fcd55beecd449b7cde472402c69223e52a829",
-    "taille": 146908676,
+    "fichier": "Aphelie_74_maj.zip",
+    "sha256": "eddf9a7353d3256248c969f534cf35013bc320b099d440aa909e4cd7f1d8210d",
+    "taille": 147903548,
     "socle": 13
   }
 }
