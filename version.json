@@ -1,15 +1,15 @@
 {
-  "numero": 114,
-  "fichier": "Aphelie_114.zip",
-  "sha256": "6551a725b3fd0565b2c63f01a5e178925b188833023ce83db8fd6e78563f577c",
-  "taille": 415598832,
-  "sha256_exe": "acfe11159f77b10ca13b004ee9149408afefba717047b4acb7b09cd4ad018523",
-  "taille_exe": 657933112,
-  "notes": "• Le décollage est filmé par une caméra posée au sol : on voit ton vaisseau en entier, avec fumée, braises et lumières. (inooxx13)\n• La frégate a sa propre coque dès l'achat, et les réacteurs et réservoirs ajoutés se voient. (inooxx13)\n• Un nouveau sac pour chaque métier : chalumeau, compresseur, mallette, étui ou marmite. (inooxx13)\n• Les personnages courent vraiment, au lieu de marcher en accéléré. (inooxx13)",
+  "numero": 115,
+  "fichier": "Aphelie_115.zip",
+  "sha256": "e33503514713e1743ca80d4b52c3015abc079e8e7c37cd66069896008847cc60",
+  "taille": 415601155,
+  "sha256_exe": "29a7d7fd4f66fa46c1361952da297e744b09e49d68fec9b21beb09381b961ba9",
+  "taille_exe": 657934952,
+  "notes": "• Au hangar, un onglet « Astéroïdes » explique comment les orcs changent un astéroïde en vaisseau. (inooxx13)\n• En vol, un message te le signale la première fois que tu passes près d'un gros astéroïde. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_114_maj.zip",
-    "sha256": "e288698b165bcf2b412da054941344905a1b0d0ed29b8743cd01bfeee7e1a653",
-    "taille": 245939322,
+    "fichier": "Aphelie_115_maj.zip",
+    "sha256": "98c2c94f944cbd73a2d30e34a77a40b127dcb562035ba90feb0bbbea674023d0",
+    "taille": 245941245,
     "socle": 13
   }
 }
