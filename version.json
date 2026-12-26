@@ -1,15 +1,15 @@
 {
-  "numero": 106,
-  "fichier": "Aphelie_106.zip",
-  "sha256": "eab5bc55b88dcd0fdfd48c09410b2e68ddfa0598da357a3014d8b149d645ea9b",
-  "taille": 416443230,
-  "sha256_exe": "b7d3eb6c69b558b1a308b7752cabc88b3f435a02a06a2dcfe1cf3cfdf10ba30b",
-  "taille_exe": 658781464,
-  "notes": "• Planètes deux fois plus grandes : des collines, et des lieux à trouver, marqués « ? » sur la minicarte. Le meilleur butin est loin. (inooxx13)\n• La lave brûle vraiment, et l'eau profonde ralentit. (inooxx13)\n• À la deuxième chute, porte ton équipier jusqu'au vaisseau avec E. Laissé au sol, il a quatre nuits d'air, puis c'est fini. (inooxx13)\n• Une touche pour s'asseoir, une autre pour s'allonger. (inooxx13)\n• La cuisine prend du temps : surveille la cuisson pour aller plus vite. (inooxx13)",
+  "numero": 107,
+  "fichier": "Aphelie_107.zip",
+  "sha256": "7441fe8cdb227deaeb65dd1e0a70cbf66c0e74e008ff875c17ff9e4ade246e34",
+  "taille": 415169523,
+  "sha256_exe": "996e5c71f4bd7a2fa37faba4df589c6f49f7253fdf4dd0636a324d38eece063f",
+  "taille_exe": 657500480,
+  "notes": "• Film du lancement : la petite capsule est maintenant posée sur la piste d'Aphélie dès le début, et le film finit sur elle, puis sur toute la station. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_106_maj.zip",
-    "sha256": "caf2ff0ded3ed47ba39c8eb3f35ef7656f5bdbfa03d40f9c23f343bfbde6d017",
-    "taille": 246782205,
+    "fichier": "Aphelie_107_maj.zip",
+    "sha256": "edc0d51b1f2682ace410b66e6df91bf44d919ea63708e367dc1632ad33793a6a",
+    "taille": 245510284,
     "socle": 13
   }
 }
