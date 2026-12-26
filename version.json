@@ -1,15 +1,15 @@
 {
-  "numero": 94,
-  "fichier": "Aphelie_94.zip",
-  "sha256": "e1b04efadac8183455308ea8d35d97cf79f5f4f1f385839bc8bd5992aef173bc",
-  "taille": 402399425,
-  "sha256_exe": "81b3a65f2d21d54b4c6fb5a5729c88c0e1f0cc519aefcf6750c247700ddc3085",
-  "taille_exe": 644615720,
-  "notes": "• Quatre nouvelles scènes en vidéo : la carte à l'envers, les poches du Renard, une réparation presque réussie, et deux capitaines pour un seul abordage. (inooxx13)\n• Dame Oriane s'anime : elle appelle à chaque nouveau rang chez les royalistes, elle réagit à ce que tu fais, et elle a sa voix et sa musique. (inooxx13)",
+  "numero": 95,
+  "fichier": "Aphelie_95.zip",
+  "sha256": "b13a18fff30760b90c4aa497038eb8213bc05fb336d2643291f4a269424c600f",
+  "taille": 419740972,
+  "sha256_exe": "3b72c085c33539db6b13d83eede7070385ea1200a2a84cd48ed22693b128dfd2",
+  "taille_exe": 662052496,
+  "notes": "• Quatre pirates tout neufs à l'abordage : la capitaine, le costaud et sa plante verte, la bricoleuse et le vieux guetteur. Chacun a sa force et cinq tenues. (inooxx13)\n• Six nouvelles scènes d'appel en vidéo : un prix d'ami, une caisse presque vide, une pause soupe, un orc et son canard, un contrôle royal, et Dame Oriane qui remercie. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_94_maj.zip",
-    "sha256": "a217b641ba83650505a9f8d0de0ee5220dfa7c3a197d8cfba4df2776be19c039",
-    "taille": 232741771,
+    "fichier": "Aphelie_95_maj.zip",
+    "sha256": "25a077b2c3a68fabc63fb8bf6f4d8b1c330c0bd884bb5f37c57afb69990d1037",
+    "taille": 250082015,
     "socle": 13
   }
 }
