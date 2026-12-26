@@ -1,15 +1,15 @@
 {
-  "numero": 95,
-  "fichier": "Aphelie_95.zip",
-  "sha256": "b13a18fff30760b90c4aa497038eb8213bc05fb336d2643291f4a269424c600f",
-  "taille": 419740972,
-  "sha256_exe": "3b72c085c33539db6b13d83eede7070385ea1200a2a84cd48ed22693b128dfd2",
-  "taille_exe": 662052496,
-  "notes": "• Quatre pirates tout neufs à l'abordage : la capitaine, le costaud et sa plante verte, la bricoleuse et le vieux guetteur. Chacun a sa force et cinq tenues. (inooxx13)\n• Six nouvelles scènes d'appel en vidéo : un prix d'ami, une caisse presque vide, une pause soupe, un orc et son canard, un contrôle royal, et Dame Oriane qui remercie. (inooxx13)",
+  "numero": 96,
+  "fichier": "Aphelie_96.zip",
+  "sha256": "b1eb098ad79fae6630e255265b9eb83d0f6cf586040244a1a2441949caf7afe7",
+  "taille": 419752557,
+  "sha256_exe": "26a6c4849e5e0708c83a66007a25c206d9e1b3be4175e94c3f90a2cdac21e5e7",
+  "taille_exe": 662065304,
+  "notes": "• La pioche en rythme, à pied : un cercle se ferme à chaque coup. Rappuie quand il devient vert, et tu arraches le double. Trois de suite : un morceau en prime. Rester appuyé marche comme avant. (inooxx13)\n• Pour essayer : F10, puis « Aller à un lieu ». Sanctuaire, grottes, vieilles cales, abordage ou séisme, tout de suite. (inooxx13)\n• À deux : quand l'invité est à terre, il peut prendre la seule personne encore debout. Avant, il restait bloqué. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_95_maj.zip",
-    "sha256": "25a077b2c3a68fabc63fb8bf6f4d8b1c330c0bd884bb5f37c57afb69990d1037",
-    "taille": 250082015,
+    "fichier": "Aphelie_96_maj.zip",
+    "sha256": "ccf815b84014647093792fe59ccc4d0446fdf37dd588ac148247524500207aed",
+    "taille": 250094669,
     "socle": 13
   }
 }
