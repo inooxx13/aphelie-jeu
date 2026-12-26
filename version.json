@@ -1,15 +1,15 @@
 {
-  "numero": 107,
-  "fichier": "Aphelie_107.zip",
-  "sha256": "7441fe8cdb227deaeb65dd1e0a70cbf66c0e74e008ff875c17ff9e4ade246e34",
-  "taille": 415169523,
-  "sha256_exe": "996e5c71f4bd7a2fa37faba4df589c6f49f7253fdf4dd0636a324d38eece063f",
-  "taille_exe": 657500480,
-  "notes": "• Film du lancement : la petite capsule est maintenant posée sur la piste d'Aphélie dès le début, et le film finit sur elle, puis sur toute la station. (inooxx13)",
+  "numero": 108,
+  "fichier": "Aphelie_108.zip",
+  "sha256": "8501ee064627c7e0b5d9b7c79d98b7842e6c83ba43f86b4bd4a773235eda28b1",
+  "taille": 415175481,
+  "sha256_exe": "5d9074574e73ee1397092295cdec7da560e582243dca754f3505cda3d07c356a",
+  "taille_exe": 657506472,
+  "notes": "• Planètes : une jauge de danger remplace le compte à rebours des vagues. Elle monte avec le temps, la distance et le bruit : tirs, pioche, caisses, explosions. Baissé, tu te fais moins remarquer. (inooxx13)\n• Orange, des éclaireurs arrivent. Pleine, c'est la vague. Toute l'équipe près du vaisseau, elle redescend. (inooxx13)\n• Les caisses les plus loin du vaisseau rapportent jusqu'au double. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_107_maj.zip",
-    "sha256": "edc0d51b1f2682ace410b66e6df91bf44d919ea63708e367dc1632ad33793a6a",
-    "taille": 245510284,
+    "fichier": "Aphelie_108_maj.zip",
+    "sha256": "e48f6c067397724e921947cffb351fc03bbbed362521b7a7d4a893d9ff04d0c0",
+    "taille": 245516297,
     "socle": 13
   }
 }
