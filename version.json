@@ -1,15 +1,15 @@
 {
-  "numero": 92,
-  "fichier": "Aphelie_92.zip",
-  "sha256": "26447de01896dcc71d8f246fb6b3ba2908aeaa53546de46439ea4ad3f630d60d",
-  "taille": 377234632,
-  "sha256_exe": "d63d9ad69f3442a87afebb909288ed0b1b2185cc22b56f000f2aef710ac4ba21",
-  "taille_exe": 619359256,
-  "notes": "• Les camps réagissent à ce que tu fais : rends-leur service, vexe-les, bats-les ou perds contre eux, et quelqu'un rit, râle ou se moque pendant trois secondes. (inooxx13)\n• 68 phrases pour neuf personnages. Pour ne plus les voir : Réglages, « Appels en vidéo ». (inooxx13)",
+  "numero": 93,
+  "fichier": "Aphelie_93.zip",
+  "sha256": "b518ef339437321887735113c876b84be2fc82993285aef2ad6f5846133b5d95",
+  "taille": 377235314,
+  "sha256_exe": "f7d9797160e2ff921ee5306447014274d8245f2da5aef472058b22a19d162e21",
+  "taille_exe": 619360256,
+  "notes": "• Une vraie jauge de fouille : vu de haut, un anneau se remplit au-dessus de l'objet, avec le pourcentage. À pied, une barre se remplit sous l'étiquette. (inooxx13)\n• À deux, l'invité voit aussi la jauge quand l'autre joueur fouille. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_92_maj.zip",
-    "sha256": "4664320d3438889649284d193f296d8146b46002bf655dacf9120998331ea93e",
-    "taille": 207574709,
+    "fichier": "Aphelie_93_maj.zip",
+    "sha256": "b269b933a9864139aa54157db1b83217ee2b2d352288bdd09c4b92e7d0511d9d",
+    "taille": 207575647,
     "socle": 13
   }
 }
