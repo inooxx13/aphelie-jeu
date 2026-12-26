@@ -1,15 +1,15 @@
 {
-  "numero": 102,
-  "fichier": "Aphelie_102.zip",
-  "sha256": "79682bc830dcceb91bb2b42a38aed7453198d9ae7423f87e530110ae9af335b9",
-  "taille": 421666390,
-  "sha256_exe": "380dbc03271c4dd344ce97fd5c97751cbd491e476f6b164292fbc05fe3c9949a",
-  "taille_exe": 663981984,
-  "notes": "• Rends tes prisonniers à leur camp : choisis qui monte à bord, puis pars « en ami » dans les territoires. (inooxx13)\n• Au quai, entre à pied dans la station : boutique, marché, contrats, repas et bureau des échanges. (inooxx13)\n• Contre un prisonnier, demande des crédits, des matières, quelqu'un de leurs cellules, ou ton otage. Ou rien : ils s'en souviendront. (inooxx13)\n• Sept stations à visiter, une par camp, avec leurs habitants. Va leur parler ! (inooxx13)",
+  "numero": 103,
+  "fichier": "Aphelie_103.zip",
+  "sha256": "0a581962566cc0cd92313db5c11dc02dd1cbe6eff1a6892d06eed2fc471074b8",
+  "taille": 421673305,
+  "sha256_exe": "b37a8cccc5b09b9b97d2e9333bfa575394a2d0ab07daf4697c5ed18cff90ebc8",
+  "taille_exe": 663991112,
+  "notes": "• Départs : à chaque départ de la station, regarde ton propre vaisseau s'allumer, se soulever et filer, avec sa forme, ses couleurs et ses pièces. Espace pour passer. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_102_maj.zip",
-    "sha256": "0b32a578bbe8c400f804913a2744656c27b5d45aa58f7de2c778bf7c89c4b7ed",
-    "taille": 252009721,
+    "fichier": "Aphelie_103_maj.zip",
+    "sha256": "f48b925c5b7280e285b0cf3ec026105cd560215e8a073454a1298f9812c24f35",
+    "taille": 252018991,
     "socle": 13
   }
 }
