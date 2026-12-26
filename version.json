@@ -1,15 +1,15 @@
 {
-  "numero": 99,
-  "fichier": "Aphelie_99.zip",
-  "sha256": "25475378b7a4a6dccb33d66fe278504d9455883f5b39420997cb2415979584dd",
-  "taille": 421615703,
-  "sha256_exe": "a0a7ae8b7cc589d42b6ae36719f699eaa36324c330c28de3d8d3348e32b2b05d",
-  "taille_exe": 663929080,
-  "notes": "• Sanctuaires : 11 épreuves de saut et 4 ambiances. La salle change à chaque visite. (inooxx13)\n• Grottes : 5 plans différents, de la longue galerie à l'immense salle à piliers. (inooxx13)\n• Sanctuaires : le coffre ouvert, un passage sort de l'eau pour rentrer à pied. Plus de fausses plateformes sur les côtés. (inooxx13)\n• Grottes : plus de mur invisible près des champignons. (inooxx13)",
+  "numero": 100,
+  "fichier": "Aphelie_100.zip",
+  "sha256": "7f8cc93556125a9df2fc6cce9a2a9c525bfce69c32f29de9218d1358bb5c721d",
+  "taille": 421636569,
+  "sha256_exe": "25cd11413cca2f9f03c4b9a2a0bc1ab8771d24df919935c25667361522651e7b",
+  "taille_exe": 663952184,
+  "notes": "• La guerre des stations : bats la flotte d'un camp trois fois de suite, puis prends sa station de l'intérieur. (inooxx13)\n• Une station prise rapporte 40 crédits par jour et répare gratuitement. Mais son camp revient : il faut la défendre. (inooxx13)\n• Des tourelles à bord des vaisseaux et des stations. Rayon rouge : écarte-toi ! Blindées devant, fragiles derrière. (inooxx13)\n• Pirate le boîtier d'une tourelle pour l'éteindre. Avec 2 en Mécanique, elle tire pour toi. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_99_maj.zip",
-    "sha256": "b15868ed1317aae1667aaf4288fdd74550b339ca950b8797c5a2802d0624ea94",
-    "taille": 251957988,
+    "fichier": "Aphelie_100_maj.zip",
+    "sha256": "d8d0e77a72a8318f2a5bc9556fc2a92eef59b8c0e2c79ae09d0784c229779c2b",
+    "taille": 251980904,
     "socle": 13
   }
 }
