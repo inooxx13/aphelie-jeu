@@ -1,15 +1,15 @@
 {
-  "numero": 103,
-  "fichier": "Aphelie_103.zip",
-  "sha256": "0a581962566cc0cd92313db5c11dc02dd1cbe6eff1a6892d06eed2fc471074b8",
-  "taille": 421673305,
-  "sha256_exe": "b37a8cccc5b09b9b97d2e9333bfa575394a2d0ab07daf4697c5ed18cff90ebc8",
-  "taille_exe": 663991112,
-  "notes": "• Départs : à chaque départ de la station, regarde ton propre vaisseau s'allumer, se soulever et filer, avec sa forme, ses couleurs et ses pièces. Espace pour passer. (inooxx13)",
+  "numero": 104,
+  "fichier": "Aphelie_104.zip",
+  "sha256": "63cf5c7ba656cc0d830e84f9a624d0fb337fa5fdaef066905ab03ddcf0a6c23b",
+  "taille": 421673356,
+  "sha256_exe": "53b0f75959f27baac064524668130d8f33a24f8b57c794a6760740c274caf37b",
+  "taille_exe": 663991440,
+  "notes": "• Quais : en te décrochant, le vaisseau ne tourne plus tout seul. Il s'écarte un peu, puis c'est toi qui choisis ta route. (inooxx13)\n• Équipage : les épaulières, ceintures et protections de chaque métier collent maintenant au corps. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_103_maj.zip",
-    "sha256": "f48b925c5b7280e285b0cf3ec026105cd560215e8a073454a1298f9812c24f35",
-    "taille": 252018991,
+    "fichier": "Aphelie_104_maj.zip",
+    "sha256": "0e07a9ed85165d1ae072655983440555a89f88054711cc289dcd3626c11f041c",
+    "taille": 252019198,
     "socle": 13
   }
 }
