@@ -1,15 +1,15 @@
 {
-  "numero": 110,
-  "fichier": "Aphelie_110.zip",
-  "sha256": "cb65551dec7929acd9fb7fa2076ff557bb0c281530275451cef307d0414deb56",
-  "taille": 415224048,
-  "sha256_exe": "3ed30309695805dc926e7d0fd181ab90c86981ff9219aa2ec9af63bb88fba5aa",
-  "taille_exe": 657556408,
-  "notes": "• Chaque planète a sa règle, écrite sur la carte. Débris : on saute très haut. Ceinture : trop piocher au même endroit fait tomber des pierres. Ruines : ne bouge plus quand l'Œil s'ouvre. (inooxx13)\n• Givre : la glace casse si tu restes sur place. Nid : le bruit compte double. Autre Rive : la lave se retire et découvre de l'ambre. (inooxx13)\n• Les meilleurs trésors de la glace et de la lave sont pour toi : l'équipe n'y va pas seule. (inooxx13)\n• Si la dernière personne de l'équipage s'en va, trois volontaires arrivent. (inooxx13)",
+  "numero": 111,
+  "fichier": "Aphelie_111.zip",
+  "sha256": "97e793530159ece257f79b349a51707f37cd2cdaf8833b404c5969a239e93a11",
+  "taille": 415236658,
+  "sha256_exe": "ae59123acbfe5bf336f81c044151e62a37678237bfb4ffd99d2f780bf7db59a2",
+  "taille_exe": 657568920,
+  "notes": "• Les Débris : découpe les coques fermées avec E. Plus le métal est chaud, plus ça va vite. Relâche avant qu'il devienne blanc, sinon tout saute. (inooxx13)\n• La Ceinture : de gros filons sont cachés sous le sable. Suis ta sonde : elle bipe plus vite quand tu approches. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_110_maj.zip",
-    "sha256": "fd843107e33a4ad902c4b6d7028157334845cd766604983b3ab048d0ed12c48b",
-    "taille": 245565450,
+    "fichier": "Aphelie_111_maj.zip",
+    "sha256": "092f61f7517029f0e5cb6093e442fa307ec5dafb95e3e4d446ef020ccd939ca4",
+    "taille": 245577666,
     "socle": 13
   }
 }
