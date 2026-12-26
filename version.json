@@ -1,15 +1,15 @@
 {
-  "numero": 115,
-  "fichier": "Aphelie_115.zip",
-  "sha256": "e33503514713e1743ca80d4b52c3015abc079e8e7c37cd66069896008847cc60",
-  "taille": 415601155,
-  "sha256_exe": "29a7d7fd4f66fa46c1361952da297e744b09e49d68fec9b21beb09381b961ba9",
-  "taille_exe": 657934952,
-  "notes": "• Au hangar, un onglet « Astéroïdes » explique comment les orcs changent un astéroïde en vaisseau. (inooxx13)\n• En vol, un message te le signale la première fois que tu passes près d'un gros astéroïde. (inooxx13)",
+  "numero": 116,
+  "fichier": "Aphelie_116.zip",
+  "sha256": "05e062f479438cc0d927dfcad56d5c7a81777108fd3e7bb8d38603a9ac1252be",
+  "taille": 415655678,
+  "sha256_exe": "e478246f0fd9668f66e8cd7fa5fce2a14410001409e1dc10ced2182d43b34792",
+  "taille_exe": 657995936,
+  "notes": "• Rang Bras droit, chez les pirates : garde un gros vaisseau abordé, remets-le en état au hangar et repeins-le. Ses anciens maîtres veulent le reprendre. (inooxx13)\n• Rang Bras droit, chez les explorateurs : sauve une bête géante. Pose-toi sur son dos et retire ses harpons, sous les étoiles. (inooxx13)\n• Adulte, elle donne des fruits et te montre l'entrée d'une grotte ou d'un sanctuaire à chaque sortie. (inooxx13)\n• À deux, la balade sur son dos se fait ensemble. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_115_maj.zip",
-    "sha256": "98c2c94f944cbd73a2d30e34a77a40b127dcb562035ba90feb0bbbea674023d0",
-    "taille": 245941245,
+    "fichier": "Aphelie_116_maj.zip",
+    "sha256": "a334a07b354d6186c21c335bdee4935052f3d0757e6632a9eadaaf2e98af3a30",
+    "taille": 245998293,
     "socle": 13
   }
 }
