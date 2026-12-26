@@ -1,15 +1,15 @@
 {
-  "numero": 104,
-  "fichier": "Aphelie_104.zip",
-  "sha256": "63cf5c7ba656cc0d830e84f9a624d0fb337fa5fdaef066905ab03ddcf0a6c23b",
-  "taille": 421673356,
-  "sha256_exe": "53b0f75959f27baac064524668130d8f33a24f8b57c794a6760740c274caf37b",
-  "taille_exe": 663991440,
-  "notes": "• Quais : en te décrochant, le vaisseau ne tourne plus tout seul. Il s'écarte un peu, puis c'est toi qui choisis ta route. (inooxx13)\n• Équipage : les épaulières, ceintures et protections de chaque métier collent maintenant au corps. (inooxx13)",
+  "numero": 105,
+  "fichier": "Aphelie_105.zip",
+  "sha256": "efb57bbee411600500d7ba74a55ce475d51a811164c297f72f32ff7fbe423c68",
+  "taille": 416422777,
+  "sha256_exe": "afd0841e616580d90761040432cafb1c7dd2f340b996f78b503bfc7253513cab",
+  "taille_exe": 658759376,
+  "notes": "• Film du lancement : deux scènes refaites. La petite capsule décolle de la station, puis l'équipage découvre le robot géant dans la brume. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_104_maj.zip",
-    "sha256": "0e07a9ed85165d1ae072655983440555a89f88054711cc289dcd3626c11f041c",
-    "taille": 252019198,
+    "fichier": "Aphelie_105_maj.zip",
+    "sha256": "242814ebee30b9cd36a69014f57915aae78ddac78a9079960df50562306b5ef8",
+    "taille": 246760337,
     "socle": 13
   }
 }
