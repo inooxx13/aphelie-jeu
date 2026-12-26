@@ -1,15 +1,15 @@
 {
-  "numero": 101,
-  "fichier": "Aphelie_101.zip",
-  "sha256": "90c4b3f5286fae315ad22280efdc3567bb6ad0b77707160c037f86d68e23d73e",
-  "taille": 421638199,
-  "sha256_exe": "97b4589679f0cb5da48aed47713a032778d6270a9c0b471ee9db7ab057d1f3f2",
-  "taille_exe": 663954088,
-  "notes": "• Planètes : en plein jour, il fait enfin jour ! Chaque planète a son ciel de couleur et ses nuages. (inooxx13)\n• À pied, le viseur a un contour noir : il se voit aussi sur un ciel clair. (inooxx13)",
+  "numero": 102,
+  "fichier": "Aphelie_102.zip",
+  "sha256": "79682bc830dcceb91bb2b42a38aed7453198d9ae7423f87e530110ae9af335b9",
+  "taille": 421666390,
+  "sha256_exe": "380dbc03271c4dd344ce97fd5c97751cbd491e476f6b164292fbc05fe3c9949a",
+  "taille_exe": 663981984,
+  "notes": "• Rends tes prisonniers à leur camp : choisis qui monte à bord, puis pars « en ami » dans les territoires. (inooxx13)\n• Au quai, entre à pied dans la station : boutique, marché, contrats, repas et bureau des échanges. (inooxx13)\n• Contre un prisonnier, demande des crédits, des matières, quelqu'un de leurs cellules, ou ton otage. Ou rien : ils s'en souviendront. (inooxx13)\n• Sept stations à visiter, une par camp, avec leurs habitants. Va leur parler ! (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_101_maj.zip",
-    "sha256": "60c462c9788796b705dc72bad8e5b449ed56ae42774ee93060ecf3e3f99c3c82",
-    "taille": 251982161,
+    "fichier": "Aphelie_102_maj.zip",
+    "sha256": "0b32a578bbe8c400f804913a2744656c27b5d45aa58f7de2c778bf7c89c4b7ed",
+    "taille": 252009721,
     "socle": 13
   }
 }
