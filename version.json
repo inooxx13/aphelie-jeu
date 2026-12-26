@@ -1,15 +1,15 @@
 {
-  "numero": 91,
-  "fichier": "Aphelie_91.zip",
-  "sha256": "810c003c4d1c748d2c12add1896895ad0bb9fcf6576669fd1df9b80c2cac2ef1",
-  "taille": 377228874,
-  "sha256_exe": "df44c380c96fd20129598296e59f3f0255a0253f1d23e30d8093dfadaa2fe75e",
-  "taille_exe": 619352776,
-  "notes": "• De vrais gestes pour fouiller : on range l'arme, on soulève le couvercle, on plonge les mains et on met quelque chose dans son sac. (inooxx13)\n• On s'accroupit pour ce qui est au sol. Devant une balise, on tape sur un petit clavier de lumière. (inooxx13)",
+  "numero": 92,
+  "fichier": "Aphelie_92.zip",
+  "sha256": "26447de01896dcc71d8f246fb6b3ba2908aeaa53546de46439ea4ad3f630d60d",
+  "taille": 377234632,
+  "sha256_exe": "d63d9ad69f3442a87afebb909288ed0b1b2185cc22b56f000f2aef710ac4ba21",
+  "taille_exe": 619359256,
+  "notes": "• Les camps réagissent à ce que tu fais : rends-leur service, vexe-les, bats-les ou perds contre eux, et quelqu'un rit, râle ou se moque pendant trois secondes. (inooxx13)\n• 68 phrases pour neuf personnages. Pour ne plus les voir : Réglages, « Appels en vidéo ». (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_91_maj.zip",
-    "sha256": "094acfe1361d42ba502809fac5fb2d0aba0523cb76dcde71bb3389fee7a2287f",
-    "taille": 207568487,
+    "fichier": "Aphelie_92_maj.zip",
+    "sha256": "4664320d3438889649284d193f296d8146b46002bf655dacf9120998331ea93e",
+    "taille": 207574709,
     "socle": 13
   }
 }
