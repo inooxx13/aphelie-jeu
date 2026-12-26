@@ -1,15 +1,15 @@
 {
-  "numero": 98,
-  "fichier": "Aphelie_98.zip",
-  "sha256": "926a0f9812f18acbada04335d2239120a55f54e363143d8da31cc83be9d4554f",
-  "taille": 421611651,
-  "sha256_exe": "73c93db19e6759da1c3a0ff043c9eda3785f104fb4aaf594f73ebad6613bfc83",
-  "taille_exe": 663925616,
-  "notes": "• Abordage : quand tu te lèves à bord, le treuil du harpon, le tunnel et l'autre vaisseau ne traversent plus tes pièces. Le tunnel part maintenant du mur de ton sas. (inooxx13)\n• « Choisir une destination » : avec de l'hélium en réserve, les boutons ne débordent plus de l'écran. (inooxx13)",
+  "numero": 99,
+  "fichier": "Aphelie_99.zip",
+  "sha256": "25475378b7a4a6dccb33d66fe278504d9455883f5b39420997cb2415979584dd",
+  "taille": 421615703,
+  "sha256_exe": "a0a7ae8b7cc589d42b6ae36719f699eaa36324c330c28de3d8d3348e32b2b05d",
+  "taille_exe": 663929080,
+  "notes": "• Sanctuaires : 11 épreuves de saut et 4 ambiances. La salle change à chaque visite. (inooxx13)\n• Grottes : 5 plans différents, de la longue galerie à l'immense salle à piliers. (inooxx13)\n• Sanctuaires : le coffre ouvert, un passage sort de l'eau pour rentrer à pied. Plus de fausses plateformes sur les côtés. (inooxx13)\n• Grottes : plus de mur invisible près des champignons. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_98_maj.zip",
-    "sha256": "5b09b2a2d8c5fb662d08cd984fbad2e28279b00db14d17772032a502a14939c3",
-    "taille": 251954365,
+    "fichier": "Aphelie_99_maj.zip",
+    "sha256": "b15868ed1317aae1667aaf4288fdd74550b339ca950b8797c5a2802d0624ea94",
+    "taille": 251957988,
     "socle": 13
   }
 }
