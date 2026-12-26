@@ -1,15 +1,15 @@
 {
-  "numero": 97,
-  "fichier": "Aphelie_97.zip",
-  "sha256": "0431b6fb31e3c242670df70d56a3ff75c1e48cf5db058f443149985c3df8a59d",
-  "taille": 421610172,
-  "sha256_exe": "de26838c64430359e0cd945a388437641739702293ebc307dd58705ab5855dfb",
-  "taille_exe": 663922720,
-  "notes": "• Les territoires : chaque camp a son coin de l'espace, avec son ciel et sa grande station. Bouton « Les territoires » dans « Choisir une destination », dès la frégate. (inooxx13)\n• En ami : amarre-toi pour la boutique, le marché, les contrats, ou un repas à leur table. (inooxx13)\n• En ennemi : bats leur flotte, puis vide les réserves du quai. (inooxx13)\n• Les orcs n'attaquent plus que chez eux, sauf si tu les as vraiment fâchés. (inooxx13)",
+  "numero": 98,
+  "fichier": "Aphelie_98.zip",
+  "sha256": "926a0f9812f18acbada04335d2239120a55f54e363143d8da31cc83be9d4554f",
+  "taille": 421611651,
+  "sha256_exe": "73c93db19e6759da1c3a0ff043c9eda3785f104fb4aaf594f73ebad6613bfc83",
+  "taille_exe": 663925616,
+  "notes": "• Abordage : quand tu te lèves à bord, le treuil du harpon, le tunnel et l'autre vaisseau ne traversent plus tes pièces. Le tunnel part maintenant du mur de ton sas. (inooxx13)\n• « Choisir une destination » : avec de l'hélium en réserve, les boutons ne débordent plus de l'écran. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_97_maj.zip",
-    "sha256": "b09f1d10e8508304cee87451adfa2696660b15536fcac31abebc377dec9b92a1",
-    "taille": 251951704,
+    "fichier": "Aphelie_98_maj.zip",
+    "sha256": "5b09b2a2d8c5fb662d08cd984fbad2e28279b00db14d17772032a502a14939c3",
+    "taille": 251954365,
     "socle": 13
   }
 }
