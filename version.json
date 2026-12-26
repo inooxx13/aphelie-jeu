@@ -1,15 +1,15 @@
 {
-  "numero": 85,
-  "fichier": "Aphelie_85.zip",
-  "sha256": "7f0049ee11b1fb7c3841129ba3e6b625e215f362a68f3a5e05cb470a28630400",
-  "taille": 377145553,
-  "sha256_exe": "d190e4a2cf122256ea24631177849a5decc84a4f2b36e202ef0cb8ffa66ba669",
-  "taille_exe": 619266504,
-  "notes": "• Les ennemis ont chacun leurs attaques : grenades, tirs visés, charges, bêtes qui creusent ou foncent. Un cercle prévient : écarte-toi. (inooxx13)\n• En vol : prises en tenaille, piqués, missiles et mines, que tu peux abattre. (inooxx13)\n• Le camp d'un prisonnier peut t'appeler et payer une rançon. Attention aux pièges. (inooxx13)\n• Après un abordage raté, l'ennemi peut garder quelqu'un : paie, échange, ou va ouvrir sa cage. (inooxx13)\n• À bord, au quai, pose tes meubles toi-même : touche B. (inooxx13)",
+  "numero": 86,
+  "fichier": "Aphelie_86.zip",
+  "sha256": "e90fca4ded10b0292f7583963823723c9611aabaf1120212f19dfe40bc8e1faf",
+  "taille": 377156444,
+  "sha256_exe": "05962aa6b7e7b45f5e697cad7478285bbf48c65eb80ca38bdf68879aa4cc3e4c",
+  "taille_exe": 619277960,
+  "notes": "• Tomber en sortie peut laisser une blessure : cheville, bras, côtes ou tête. Elle gêne un peu, elle ne tue jamais. (inooxx13)\n• À pied, approche-toi et reste appuyé sur la touche d'action pour poser un bandage. Ton équipage le fait aussi. (inooxx13)\n• À l'infirmerie, soigne tout de suite, ou laisse dormir : un lit guérit deux fois plus vite. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_85_maj.zip",
-    "sha256": "1a05cdc8f6f74ef2dd3378fb8936d967aee6e9e52c9109030ee242cfd7dd3d1d",
-    "taille": 207482925,
+    "fichier": "Aphelie_86_maj.zip",
+    "sha256": "1225a0fcaa2032ee88df475b548736016a63c2a0b02e1e2945997aaf2418b874",
+    "taille": 207494242,
     "socle": 13
   }
 }
