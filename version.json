@@ -1,15 +1,15 @@
 {
-  "numero": 108,
-  "fichier": "Aphelie_108.zip",
-  "sha256": "8501ee064627c7e0b5d9b7c79d98b7842e6c83ba43f86b4bd4a773235eda28b1",
-  "taille": 415175481,
-  "sha256_exe": "5d9074574e73ee1397092295cdec7da560e582243dca754f3505cda3d07c356a",
-  "taille_exe": 657506472,
-  "notes": "• Planètes : une jauge de danger remplace le compte à rebours des vagues. Elle monte avec le temps, la distance et le bruit : tirs, pioche, caisses, explosions. Baissé, tu te fais moins remarquer. (inooxx13)\n• Orange, des éclaireurs arrivent. Pleine, c'est la vague. Toute l'équipe près du vaisseau, elle redescend. (inooxx13)\n• Les caisses les plus loin du vaisseau rapportent jusqu'au double. (inooxx13)",
+  "numero": 109,
+  "fichier": "Aphelie_109.zip",
+  "sha256": "4f40bd1ac3b09f76415a71469ef4caa095f8983cf46e1d29e2bb80584ccf2359",
+  "taille": 415205412,
+  "sha256_exe": "3d68cd8c8eaeb9b28f43a75b554b99a1f920f6a8016c4486714b176fb285130b",
+  "taille_exe": 657536944,
+  "notes": "• Des pistes à suivre sur les planètes : des traces au sol mènent d'un indice à l'autre. (inooxx13)\n• Au troisième indice, un choix. La fin en dépend : quelqu'un à ramener, un trésor, une bête qui le garde… (inooxx13)\n• Huit histoires différentes, selon la planète. (inooxx13)\n• Pour essayer tout de suite : F10, « Aller à un lieu », « Piste à suivre ». (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_108_maj.zip",
-    "sha256": "e48f6c067397724e921947cffb351fc03bbbed362521b7a7d4a893d9ff04d0c0",
-    "taille": 245516297,
+    "fichier": "Aphelie_109_maj.zip",
+    "sha256": "5a665c5af5a24c4e7110c08ca34c6f56c8cfdd9508457df09858fd9468a8696f",
+    "taille": 245546404,
     "socle": 13
   }
 }
