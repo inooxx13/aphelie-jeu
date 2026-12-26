@@ -1,15 +1,15 @@
 {
-  "numero": 87,
-  "fichier": "Aphelie_87.zip",
-  "sha256": "cf5a79ebc88cd5d16bca4604d1f8ef61cacfdbcc9d0ec98ccae6f9e47b302c5c",
-  "taille": 377163502,
-  "sha256_exe": "62132d1413876ff6400169dda6d4f783feb8fb6b173bdeb242f4733a1a8b5f6e",
-  "taille_exe": 619284144,
-  "notes": "• Une salle à l'arrêt où personne ne va le dit en haut de l'écran : un clic envoie quelqu'un. (inooxx13)\n• Le laboratoire prévient quand il n'a aucun chercheur, et sa fiche permet d'en choisir. (inooxx13)\n• La page des lignées s'ouvre aussi pour quelqu'un de perdu ou pris en otage. (inooxx13)",
+  "numero": 88,
+  "fichier": "Aphelie_88.zip",
+  "sha256": "f7bd23011f514da9f5efc8b3c59cc582706ba5ae9a2d5ca0fd2e201efc9853b6",
+  "taille": 377172462,
+  "sha256_exe": "5af850fda4d05fbfc6604aed61b67ec3eafe879dfdb84941fc62bfb516a169b8",
+  "taille_exe": 619294064,
+  "notes": "• Le mur des noms : au fond du jardin du souvenir, grave les plus anciens noms pour libérer des places. Le mémorial garde la moitié de leurs points. (inooxx13)\n• Ceux qui repartent vers les étoiles y ont leur nom en bleu. (inooxx13)\n• Une bougie par jour au pied du mur remonte un peu le moral. À pied, approche-toi pour lire les noms. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_87_maj.zip",
-    "sha256": "fed09b12027e68215edb406b66feee3373b644c4d31fddd1e4724e3570a8ffbd",
-    "taille": 207500402,
+    "fichier": "Aphelie_88_maj.zip",
+    "sha256": "ebef8db78a704ba1f09b65cc164625a26a8745bff697f0ac62d762ec06a69476",
+    "taille": 207510367,
     "socle": 13
   }
 }
