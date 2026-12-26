@@ -1,15 +1,15 @@
 {
-  "numero": 105,
-  "fichier": "Aphelie_105.zip",
-  "sha256": "efb57bbee411600500d7ba74a55ce475d51a811164c297f72f32ff7fbe423c68",
-  "taille": 416422777,
-  "sha256_exe": "afd0841e616580d90761040432cafb1c7dd2f340b996f78b503bfc7253513cab",
-  "taille_exe": 658759376,
-  "notes": "• Film du lancement : deux scènes refaites. La petite capsule décolle de la station, puis l'équipage découvre le robot géant dans la brume. (inooxx13)",
+  "numero": 106,
+  "fichier": "Aphelie_106.zip",
+  "sha256": "eab5bc55b88dcd0fdfd48c09410b2e68ddfa0598da357a3014d8b149d645ea9b",
+  "taille": 416443230,
+  "sha256_exe": "b7d3eb6c69b558b1a308b7752cabc88b3f435a02a06a2dcfe1cf3cfdf10ba30b",
+  "taille_exe": 658781464,
+  "notes": "• Planètes deux fois plus grandes : des collines, et des lieux à trouver, marqués « ? » sur la minicarte. Le meilleur butin est loin. (inooxx13)\n• La lave brûle vraiment, et l'eau profonde ralentit. (inooxx13)\n• À la deuxième chute, porte ton équipier jusqu'au vaisseau avec E. Laissé au sol, il a quatre nuits d'air, puis c'est fini. (inooxx13)\n• Une touche pour s'asseoir, une autre pour s'allonger. (inooxx13)\n• La cuisine prend du temps : surveille la cuisson pour aller plus vite. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_105_maj.zip",
-    "sha256": "242814ebee30b9cd36a69014f57915aae78ddac78a9079960df50562306b5ef8",
-    "taille": 246760337,
+    "fichier": "Aphelie_106_maj.zip",
+    "sha256": "caf2ff0ded3ed47ba39c8eb3f35ef7656f5bdbfa03d40f9c23f343bfbde6d017",
+    "taille": 246782205,
     "socle": 13
   }
 }
