@@ -1,15 +1,15 @@
 {
-  "numero": 112,
-  "fichier": "Aphelie_112.zip",
-  "sha256": "3a29c2f9d5aa630ec0cd360c2e332cc3271af4d9ce8b171a52721ecf130aaff9",
-  "taille": 415583571,
-  "sha256_exe": "0cff815ca8f82c4cabba8a41d4ed3370230ee0d4120eea8e6f3842521f6d0479",
-  "taille_exe": 657915328,
-  "notes": "• Le Passeur est un vrai personnage : il tient sa lanterne et te salue quand tu approches. (inooxx13)\n• De plus beaux sauts, et une petite lampe frontale sur le casque. (inooxx13)\n• Assis ou couché, on tient bien dans son siège ou son lit. (inooxx13)\n• Les meubles sont rangés contre les murs, et un incendie fait de vraies flammes. (inooxx13)\n• Les orcs et les pirates à terre ne s'enfoncent plus dans le sol. (inooxx13)\n• Sur la glace, les grands cristaux sont plantés dans la pente. (inooxx13)",
+  "numero": 113,
+  "fichier": "Aphelie_113.zip",
+  "sha256": "b19207ca2f89666bdd48bd61c69c29a8564e721037289b005c8f49161a6d2caa",
+  "taille": 415587263,
+  "sha256_exe": "8faf16443647ca25c1a4f959cd44b9fb21d2f4f2147909d13adb206612660b70",
+  "taille_exe": 657919952,
+  "notes": "• Un écran plus léger : tes matériaux tiennent dans une seule étiquette. Seuls les gains et les dépenses s'affichent, quelques secondes. (inooxx13)\n• Appuie sur L pour voir la liste complète des matériaux. (inooxx13)\n• La carte est plus petite. N l'agrandit toujours. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_112_maj.zip",
-    "sha256": "a3b7aeebcb8622341974fdb550223ee41eae1e13e9dea7cb5ecdadbb4b906367",
-    "taille": 245921762,
+    "fichier": "Aphelie_113_maj.zip",
+    "sha256": "e2290fa06bc2355147fd57ccc3643ccf0c06bf3d8043ae77e3ddbedd42a5521d",
+    "taille": 245926575,
     "socle": 13
   }
 }
