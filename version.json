@@ -1,15 +1,15 @@
 {
-  "numero": 93,
-  "fichier": "Aphelie_93.zip",
-  "sha256": "b518ef339437321887735113c876b84be2fc82993285aef2ad6f5846133b5d95",
-  "taille": 377235314,
-  "sha256_exe": "f7d9797160e2ff921ee5306447014274d8245f2da5aef472058b22a19d162e21",
-  "taille_exe": 619360256,
-  "notes": "• Une vraie jauge de fouille : vu de haut, un anneau se remplit au-dessus de l'objet, avec le pourcentage. À pied, une barre se remplit sous l'étiquette. (inooxx13)\n• À deux, l'invité voit aussi la jauge quand l'autre joueur fouille. (inooxx13)",
+  "numero": 94,
+  "fichier": "Aphelie_94.zip",
+  "sha256": "e1b04efadac8183455308ea8d35d97cf79f5f4f1f385839bc8bd5992aef173bc",
+  "taille": 402399425,
+  "sha256_exe": "81b3a65f2d21d54b4c6fb5a5729c88c0e1f0cc519aefcf6750c247700ddc3085",
+  "taille_exe": 644615720,
+  "notes": "• Quatre nouvelles scènes en vidéo : la carte à l'envers, les poches du Renard, une réparation presque réussie, et deux capitaines pour un seul abordage. (inooxx13)\n• Dame Oriane s'anime : elle appelle à chaque nouveau rang chez les royalistes, elle réagit à ce que tu fais, et elle a sa voix et sa musique. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_93_maj.zip",
-    "sha256": "b269b933a9864139aa54157db1b83217ee2b2d352288bdd09c4b92e7d0511d9d",
-    "taille": 207575647,
+    "fichier": "Aphelie_94_maj.zip",
+    "sha256": "a217b641ba83650505a9f8d0de0ee5220dfa7c3a197d8cfba4df2776be19c039",
+    "taille": 232741771,
     "socle": 13
   }
 }
