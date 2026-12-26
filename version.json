@@ -1,15 +1,15 @@
 {
-  "numero": 89,
-  "fichier": "Aphelie_89.zip",
-  "sha256": "81d0fa09f90224157c1c2f627dcd58660bc29b436c8858e6eb51f91b3f6fc3b4",
-  "taille": 377187476,
-  "sha256_exe": "6f1b26f559833d25e5e76f7f61f958e4cbdbe00158b887567bc058faed1c1893",
-  "taille_exe": 619309064,
-  "notes": "• On reconnaît chaque métier à sa silhouette : tireur, mécano, soignant, mineur, cuisinier et costaud ont chacun leur équipement. (inooxx13)\n• Une partie se porte en sortie, une autre à la station : le cuisinier y met sa toque. (inooxx13)",
+  "numero": 90,
+  "fichier": "Aphelie_90.zip",
+  "sha256": "da62ac8f5b687eef7c73262ed37602bc16b2c017070b294e70a41151412709b0",
+  "taille": 377221961,
+  "sha256_exe": "aa3f3459696cae8639dbec59cb4032688563146d84feb8ac92346c41e048b9ab",
+  "taille_exe": 619344720,
+  "notes": "• La télé : un vieux poste au salon raconte tes exploits de la veille et donne la météo des planètes. Approche-toi pour la regarder en grand. (inooxx13)\n• Des pubs idiotes, jouées par les personnages des appels. Mais une offre par jour est vraie : si tu la vois, un article coûte 15 % de moins ce jour-là. (inooxx13)\n• Tu peux poser d'autres télés dans la station, à côté des meubles. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_89_maj.zip",
-    "sha256": "309a3ab38e75282e9c9668b556c347b6533d65c051590b02bd5c76755b364c2f",
-    "taille": 207525062,
+    "fichier": "Aphelie_90_maj.zip",
+    "sha256": "29658666e74099d9c5820f35993af89b49841e35d1c1855d1dd4223c0971cb09",
+    "taille": 207560414,
     "socle": 13
   }
 }
