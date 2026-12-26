@@ -1,15 +1,15 @@
 {
-  "numero": 88,
-  "fichier": "Aphelie_88.zip",
-  "sha256": "f7bd23011f514da9f5efc8b3c59cc582706ba5ae9a2d5ca0fd2e201efc9853b6",
-  "taille": 377172462,
-  "sha256_exe": "5af850fda4d05fbfc6604aed61b67ec3eafe879dfdb84941fc62bfb516a169b8",
-  "taille_exe": 619294064,
-  "notes": "• Le mur des noms : au fond du jardin du souvenir, grave les plus anciens noms pour libérer des places. Le mémorial garde la moitié de leurs points. (inooxx13)\n• Ceux qui repartent vers les étoiles y ont leur nom en bleu. (inooxx13)\n• Une bougie par jour au pied du mur remonte un peu le moral. À pied, approche-toi pour lire les noms. (inooxx13)",
+  "numero": 89,
+  "fichier": "Aphelie_89.zip",
+  "sha256": "81d0fa09f90224157c1c2f627dcd58660bc29b436c8858e6eb51f91b3f6fc3b4",
+  "taille": 377187476,
+  "sha256_exe": "6f1b26f559833d25e5e76f7f61f958e4cbdbe00158b887567bc058faed1c1893",
+  "taille_exe": 619309064,
+  "notes": "• On reconnaît chaque métier à sa silhouette : tireur, mécano, soignant, mineur, cuisinier et costaud ont chacun leur équipement. (inooxx13)\n• Une partie se porte en sortie, une autre à la station : le cuisinier y met sa toque. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_88_maj.zip",
-    "sha256": "ebef8db78a704ba1f09b65cc164625a26a8745bff697f0ac62d762ec06a69476",
-    "taille": 207510367,
+    "fichier": "Aphelie_89_maj.zip",
+    "sha256": "309a3ab38e75282e9c9668b556c347b6533d65c051590b02bd5c76755b364c2f",
+    "taille": 207525062,
     "socle": 13
   }
 }
