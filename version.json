@@ -1,15 +1,15 @@
 {
-  "numero": 111,
-  "fichier": "Aphelie_111.zip",
-  "sha256": "97e793530159ece257f79b349a51707f37cd2cdaf8833b404c5969a239e93a11",
-  "taille": 415236658,
-  "sha256_exe": "ae59123acbfe5bf336f81c044151e62a37678237bfb4ffd99d2f780bf7db59a2",
-  "taille_exe": 657568920,
-  "notes": "• Les Débris : découpe les coques fermées avec E. Plus le métal est chaud, plus ça va vite. Relâche avant qu'il devienne blanc, sinon tout saute. (inooxx13)\n• La Ceinture : de gros filons sont cachés sous le sable. Suis ta sonde : elle bipe plus vite quand tu approches. (inooxx13)",
+  "numero": 112,
+  "fichier": "Aphelie_112.zip",
+  "sha256": "3a29c2f9d5aa630ec0cd360c2e332cc3271af4d9ce8b171a52721ecf130aaff9",
+  "taille": 415583571,
+  "sha256_exe": "0cff815ca8f82c4cabba8a41d4ed3370230ee0d4120eea8e6f3842521f6d0479",
+  "taille_exe": 657915328,
+  "notes": "• Le Passeur est un vrai personnage : il tient sa lanterne et te salue quand tu approches. (inooxx13)\n• De plus beaux sauts, et une petite lampe frontale sur le casque. (inooxx13)\n• Assis ou couché, on tient bien dans son siège ou son lit. (inooxx13)\n• Les meubles sont rangés contre les murs, et un incendie fait de vraies flammes. (inooxx13)\n• Les orcs et les pirates à terre ne s'enfoncent plus dans le sol. (inooxx13)\n• Sur la glace, les grands cristaux sont plantés dans la pente. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_111_maj.zip",
-    "sha256": "092f61f7517029f0e5cb6093e442fa307ec5dafb95e3e4d446ef020ccd939ca4",
-    "taille": 245577666,
+    "fichier": "Aphelie_112_maj.zip",
+    "sha256": "a3b7aeebcb8622341974fdb550223ee41eae1e13e9dea7cb5ecdadbb4b906367",
+    "taille": 245921762,
     "socle": 13
   }
 }
