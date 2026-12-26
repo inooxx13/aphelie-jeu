@@ -1,15 +1,15 @@
 {
-  "numero": 90,
-  "fichier": "Aphelie_90.zip",
-  "sha256": "da62ac8f5b687eef7c73262ed37602bc16b2c017070b294e70a41151412709b0",
-  "taille": 377221961,
-  "sha256_exe": "aa3f3459696cae8639dbec59cb4032688563146d84feb8ac92346c41e048b9ab",
-  "taille_exe": 619344720,
-  "notes": "• La télé : un vieux poste au salon raconte tes exploits de la veille et donne la météo des planètes. Approche-toi pour la regarder en grand. (inooxx13)\n• Des pubs idiotes, jouées par les personnages des appels. Mais une offre par jour est vraie : si tu la vois, un article coûte 15 % de moins ce jour-là. (inooxx13)\n• Tu peux poser d'autres télés dans la station, à côté des meubles. (inooxx13)",
+  "numero": 91,
+  "fichier": "Aphelie_91.zip",
+  "sha256": "810c003c4d1c748d2c12add1896895ad0bb9fcf6576669fd1df9b80c2cac2ef1",
+  "taille": 377228874,
+  "sha256_exe": "df44c380c96fd20129598296e59f3f0255a0253f1d23e30d8093dfadaa2fe75e",
+  "taille_exe": 619352776,
+  "notes": "• De vrais gestes pour fouiller : on range l'arme, on soulève le couvercle, on plonge les mains et on met quelque chose dans son sac. (inooxx13)\n• On s'accroupit pour ce qui est au sol. Devant une balise, on tape sur un petit clavier de lumière. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_90_maj.zip",
-    "sha256": "29658666e74099d9c5820f35993af89b49841e35d1c1855d1dd4223c0971cb09",
-    "taille": 207560414,
+    "fichier": "Aphelie_91_maj.zip",
+    "sha256": "094acfe1361d42ba502809fac5fb2d0aba0523cb76dcde71bb3389fee7a2287f",
+    "taille": 207568487,
     "socle": 13
   }
 }
