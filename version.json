@@ -1,15 +1,15 @@
 {
-  "numero": 100,
-  "fichier": "Aphelie_100.zip",
-  "sha256": "7f8cc93556125a9df2fc6cce9a2a9c525bfce69c32f29de9218d1358bb5c721d",
-  "taille": 421636569,
-  "sha256_exe": "25cd11413cca2f9f03c4b9a2a0bc1ab8771d24df919935c25667361522651e7b",
-  "taille_exe": 663952184,
-  "notes": "• La guerre des stations : bats la flotte d'un camp trois fois de suite, puis prends sa station de l'intérieur. (inooxx13)\n• Une station prise rapporte 40 crédits par jour et répare gratuitement. Mais son camp revient : il faut la défendre. (inooxx13)\n• Des tourelles à bord des vaisseaux et des stations. Rayon rouge : écarte-toi ! Blindées devant, fragiles derrière. (inooxx13)\n• Pirate le boîtier d'une tourelle pour l'éteindre. Avec 2 en Mécanique, elle tire pour toi. (inooxx13)",
+  "numero": 101,
+  "fichier": "Aphelie_101.zip",
+  "sha256": "90c4b3f5286fae315ad22280efdc3567bb6ad0b77707160c037f86d68e23d73e",
+  "taille": 421638199,
+  "sha256_exe": "97b4589679f0cb5da48aed47713a032778d6270a9c0b471ee9db7ab057d1f3f2",
+  "taille_exe": 663954088,
+  "notes": "• Planètes : en plein jour, il fait enfin jour ! Chaque planète a son ciel de couleur et ses nuages. (inooxx13)\n• À pied, le viseur a un contour noir : il se voit aussi sur un ciel clair. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_100_maj.zip",
-    "sha256": "d8d0e77a72a8318f2a5bc9556fc2a92eef59b8c0e2c79ae09d0784c229779c2b",
-    "taille": 251980904,
+    "fichier": "Aphelie_101_maj.zip",
+    "sha256": "60c462c9788796b705dc72bad8e5b449ed56ae42774ee93060ecf3e3f99c3c82",
+    "taille": 251982161,
     "socle": 13
   }
 }
