@@ -1,15 +1,15 @@
 {
-  "numero": 96,
-  "fichier": "Aphelie_96.zip",
-  "sha256": "b1eb098ad79fae6630e255265b9eb83d0f6cf586040244a1a2441949caf7afe7",
-  "taille": 419752557,
-  "sha256_exe": "26a6c4849e5e0708c83a66007a25c206d9e1b3be4175e94c3f90a2cdac21e5e7",
-  "taille_exe": 662065304,
-  "notes": "• La pioche en rythme, à pied : un cercle se ferme à chaque coup. Rappuie quand il devient vert, et tu arraches le double. Trois de suite : un morceau en prime. Rester appuyé marche comme avant. (inooxx13)\n• Pour essayer : F10, puis « Aller à un lieu ». Sanctuaire, grottes, vieilles cales, abordage ou séisme, tout de suite. (inooxx13)\n• À deux : quand l'invité est à terre, il peut prendre la seule personne encore debout. Avant, il restait bloqué. (inooxx13)",
+  "numero": 97,
+  "fichier": "Aphelie_97.zip",
+  "sha256": "0431b6fb31e3c242670df70d56a3ff75c1e48cf5db058f443149985c3df8a59d",
+  "taille": 421610172,
+  "sha256_exe": "de26838c64430359e0cd945a388437641739702293ebc307dd58705ab5855dfb",
+  "taille_exe": 663922720,
+  "notes": "• Les territoires : chaque camp a son coin de l'espace, avec son ciel et sa grande station. Bouton « Les territoires » dans « Choisir une destination », dès la frégate. (inooxx13)\n• En ami : amarre-toi pour la boutique, le marché, les contrats, ou un repas à leur table. (inooxx13)\n• En ennemi : bats leur flotte, puis vide les réserves du quai. (inooxx13)\n• Les orcs n'attaquent plus que chez eux, sauf si tu les as vraiment fâchés. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_96_maj.zip",
-    "sha256": "ccf815b84014647093792fe59ccc4d0446fdf37dd588ac148247524500207aed",
-    "taille": 250094669,
+    "fichier": "Aphelie_97_maj.zip",
+    "sha256": "b09f1d10e8508304cee87451adfa2696660b15536fcac31abebc377dec9b92a1",
+    "taille": 251951704,
     "socle": 13
   }
 }
