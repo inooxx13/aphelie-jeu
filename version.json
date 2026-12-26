@@ -1,15 +1,15 @@
 {
-  "numero": 86,
-  "fichier": "Aphelie_86.zip",
-  "sha256": "e90fca4ded10b0292f7583963823723c9611aabaf1120212f19dfe40bc8e1faf",
-  "taille": 377156444,
-  "sha256_exe": "05962aa6b7e7b45f5e697cad7478285bbf48c65eb80ca38bdf68879aa4cc3e4c",
-  "taille_exe": 619277960,
-  "notes": "• Tomber en sortie peut laisser une blessure : cheville, bras, côtes ou tête. Elle gêne un peu, elle ne tue jamais. (inooxx13)\n• À pied, approche-toi et reste appuyé sur la touche d'action pour poser un bandage. Ton équipage le fait aussi. (inooxx13)\n• À l'infirmerie, soigne tout de suite, ou laisse dormir : un lit guérit deux fois plus vite. (inooxx13)",
+  "numero": 87,
+  "fichier": "Aphelie_87.zip",
+  "sha256": "cf5a79ebc88cd5d16bca4604d1f8ef61cacfdbcc9d0ec98ccae6f9e47b302c5c",
+  "taille": 377163502,
+  "sha256_exe": "62132d1413876ff6400169dda6d4f783feb8fb6b173bdeb242f4733a1a8b5f6e",
+  "taille_exe": 619284144,
+  "notes": "• Une salle à l'arrêt où personne ne va le dit en haut de l'écran : un clic envoie quelqu'un. (inooxx13)\n• Le laboratoire prévient quand il n'a aucun chercheur, et sa fiche permet d'en choisir. (inooxx13)\n• La page des lignées s'ouvre aussi pour quelqu'un de perdu ou pris en otage. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_86_maj.zip",
-    "sha256": "1225a0fcaa2032ee88df475b548736016a63c2a0b02e1e2945997aaf2418b874",
-    "taille": 207494242,
+    "fichier": "Aphelie_87_maj.zip",
+    "sha256": "fed09b12027e68215edb406b66feee3373b644c4d31fddd1e4724e3570a8ffbd",
+    "taille": 207500402,
     "socle": 13
   }
 }
