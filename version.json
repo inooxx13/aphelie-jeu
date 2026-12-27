@@ -1,15 +1,15 @@
 {
-  "numero": 126,
-  "fichier": "Aphelie_126.zip",
-  "sha256": "4e4bfb99b86a5648d13533e818d77b5e6bd86e3149a89013152be6d4a02fa66c",
-  "taille": 429480781,
-  "sha256_exe": "a200ec5d01baf3333b49508cf8b313d0615457737c9ddf90b47ab4214ab39fdb",
-  "taille_exe": 671879480,
-  "notes": "• Chaque vaisseau a de vraies pattes, à ses couleurs et bien prises dans sa coque. (inooxx13)\n• Le vaisseau se pose sur la piste et plus dedans, avec une marque peinte sous chaque pied. (inooxx13)\n• Débrancher un robot abattu : le jeu dit à quoi ça sert. Les autres ne pourront plus le réparer. (inooxx13)",
+  "numero": 127,
+  "fichier": "Aphelie_127.zip",
+  "sha256": "a7697479280cfeea074efb104492836d52f2fac525b1857b1bd067e23004ea83",
+  "taille": 429506606,
+  "sha256_exe": "2b9d783b553e83e151a479f3d573f570febce12569f4cdf6d948234c34f3f6bb",
+  "taille_exe": 671904928,
+  "notes": "• La suite de l'histoire : une fois le Phare construit, il faut le tenir allumé cinq nuits. Alba t'attend au pupitre, sur le quai. (inooxx13)\n• Le Phare prend le courant de deux salles : choisis lesquelles, et qui veille chaque soir. (inooxx13)\n• Puis deux fins, rester ou partir. La partie continue après les deux. (inooxx13)\n• Le rayon du Phare est une vraie lumière. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_126_maj.zip",
-    "sha256": "a85fff88fe8b23110a58ba75c961ff04511b7d71541eac24ec5980076d472197",
-    "taille": 259830298,
+    "fichier": "Aphelie_127_maj.zip",
+    "sha256": "1f2ebd14d8e7d731802c79db0ea871f72f6ab6a7a6226f1b5716635a1bc3f665",
+    "taille": 259855570,
     "socle": 13
   }
 }
