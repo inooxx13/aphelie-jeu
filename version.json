@@ -1,15 +1,15 @@
 {
-  "numero": 118,
-  "fichier": "Aphelie_118.zip",
-  "sha256": "3ad4c543bd66fbb2f2f97b2a3de488bb065c968b18581c8f85b6701088f43f70",
-  "taille": 415692064,
-  "sha256_exe": "901ffba8bd9ac2345f96cdcc69e850680e8e1f543652bb73f96e8dabb5ccf94d",
-  "taille_exe": 658038128,
-  "notes": "• Des salles plus belles : lumière chaude, sols usés, métal qui reflète la pièce et lampes au plafond. Le vaisseau en profite aussi. (inooxx13)\n• Le nom de chaque salle est écrit au-dessus de sa porte. (inooxx13)\n• De nouvelles tenues pour l'équipage : une toile de couleur, des plaques crème, du cuir et du laiton. (inooxx13)\n• Chaque métier se reconnaît à sa marque : chevrons, croix, damier… (inooxx13)",
+  "numero": 119,
+  "fichier": "Aphelie_119.zip",
+  "sha256": "c7d119b44a46c4da69f40d3d231c4fae41c9e9a746215cc15ffd5a8a64112ca5",
+  "taille": 418591656,
+  "sha256_exe": "7ae726e6582ce518dc17b2286024d4a1adab30f8fbf6e7688ee9618e68dc7ee0",
+  "taille_exe": 660951088,
+  "notes": "• Les ennemis ont de vrais médecins : un vieil orc et une doctoresse pirate, avec leur mallette à croix verte. On les repère de loin. (inooxx13)\n• Les orcs et les pirates marchent droit : leurs pieds ne partent plus de travers et leurs bottes restent entières. (inooxx13)\n• Quand la moitié d'un équipage tombe, les autres se replient à chaque fois. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_118_maj.zip",
-    "sha256": "58b440d20e8d3a21b39854eee0bb2064ad589ae5b34dcc393699099660051add",
-    "taille": 246036565,
+    "fichier": "Aphelie_119_maj.zip",
+    "sha256": "9a1314dc0cce8327e7a15d81f4f08f14ee594a4e41e845255739a9980f462082",
+    "taille": 248936711,
     "socle": 13
   }
 }
