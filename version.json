@@ -1,15 +1,15 @@
 {
-  "numero": 122,
-  "fichier": "Aphelie_122.zip",
-  "sha256": "ad75b34db70c63453127feecd1b9d1e5f57ee29398a0fda3343a3c0bfec05baa",
-  "taille": 429422575,
-  "sha256_exe": "e75496eb80b1b53452a96092371b1fd05e837d3177a07634a6558f8777fb6e94",
-  "taille_exe": 671817768,
-  "notes": "• Réglages, Image : choisis la qualité, légère, moyenne ou belle. La légère soulage beaucoup la carte graphique. (inooxx13)\n• Tu peux limiter les images par seconde. Le jeu est à 60 au départ, au lieu de tourner sans limite. (inooxx13)\n• Après un plantage, le jeu garde le journal pour qu'on puisse comprendre. Rien n'est envoyé sans ton accord. (inooxx13)",
+  "numero": 123,
+  "fichier": "Aphelie_123.zip",
+  "sha256": "7145f99b9e97b3a111cbabdef7993d1b6e1ebaa75637ba5417b488106b67fdef",
+  "taille": 429431112,
+  "sha256_exe": "22006a7a84c225f83fd14f508d4905538fb786e5dedc65755a6730abac3a3808",
+  "taille_exe": 671826888,
+  "notes": "• Rencontre Alba, la vieille mécano du Comptoir de Vesper. Elle lit la balise avec un couteau à beurre, puis elle a un mot à dire à chaque chapitre. (inooxx13)\n• Quand quelqu'un meurt, sa place reste mise au réfectoire. À toi de choisir quand débarrasser la table. (inooxx13)\n• Les textes de l'histoire et les scènes du soir sont plus courts. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_122_maj.zip",
-    "sha256": "c322b890f93b0347a392f2b9171953076c90f60447ca3b6ae20fc09d44ee4634",
-    "taille": 259770246,
+    "fichier": "Aphelie_123_maj.zip",
+    "sha256": "9b5beec3b3eb2eb7120a741cf02cf23d4ea2a3dfcb22892e8efa0e9c6e63f8de",
+    "taille": 259779477,
     "socle": 13
   }
 }
