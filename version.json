@@ -1,15 +1,15 @@
 {
-  "numero": 117,
-  "fichier": "Aphelie_117.zip",
-  "sha256": "2ee0b4e0d9036c344206ce9b64c9ca08283166f802333412800e090daf979120",
-  "taille": 415685722,
-  "sha256_exe": "4a5f98dc9819afe99ca4e6c50176a1f0da5c4477e1127b56c3d3cdb94813dd94",
-  "taille_exe": 658028120,
-  "notes": "• Jusqu'à quatre joueurs avec un seul code. En vol : un pilote, deux tourelles, un réparateur. À pied, chacun mène une personne. (inooxx13)\n• Les ennemis abattus peuvent être relevés par les leurs, une seule fois. Tire sur celui qui est accroupi, ou va ligoter celui qui est à terre. (inooxx13)\n• Le médecin ennemi se reconnaît à sa croix verte. Il relève deux fois plus vite. (inooxx13)\n• Ils te contournent si tu ne bouges plus, et se replient quand la moitié est tombée. (inooxx13)",
+  "numero": 118,
+  "fichier": "Aphelie_118.zip",
+  "sha256": "3ad4c543bd66fbb2f2f97b2a3de488bb065c968b18581c8f85b6701088f43f70",
+  "taille": 415692064,
+  "sha256_exe": "901ffba8bd9ac2345f96cdcc69e850680e8e1f543652bb73f96e8dabb5ccf94d",
+  "taille_exe": 658038128,
+  "notes": "• Des salles plus belles : lumière chaude, sols usés, métal qui reflète la pièce et lampes au plafond. Le vaisseau en profite aussi. (inooxx13)\n• Le nom de chaque salle est écrit au-dessus de sa porte. (inooxx13)\n• De nouvelles tenues pour l'équipage : une toile de couleur, des plaques crème, du cuir et du laiton. (inooxx13)\n• Chaque métier se reconnaît à sa marque : chevrons, croix, damier… (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_117_maj.zip",
-    "sha256": "9d93e160686c4cf120a81886254794a9a23aea371b5d135d33b1c48074f0cb9a",
-    "taille": 246030174,
+    "fichier": "Aphelie_118_maj.zip",
+    "sha256": "58b440d20e8d3a21b39854eee0bb2064ad589ae5b34dcc393699099660051add",
+    "taille": 246036565,
     "socle": 13
   }
 }
