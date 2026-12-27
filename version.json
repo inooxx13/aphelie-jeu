@@ -1,15 +1,15 @@
 {
-  "numero": 127,
-  "fichier": "Aphelie_127.zip",
-  "sha256": "a7697479280cfeea074efb104492836d52f2fac525b1857b1bd067e23004ea83",
-  "taille": 429506606,
-  "sha256_exe": "2b9d783b553e83e151a479f3d573f570febce12569f4cdf6d948234c34f3f6bb",
-  "taille_exe": 671904928,
-  "notes": "• La suite de l'histoire : une fois le Phare construit, il faut le tenir allumé cinq nuits. Alba t'attend au pupitre, sur le quai. (inooxx13)\n• Le Phare prend le courant de deux salles : choisis lesquelles, et qui veille chaque soir. (inooxx13)\n• Puis deux fins, rester ou partir. La partie continue après les deux. (inooxx13)\n• Le rayon du Phare est une vraie lumière. (inooxx13)",
+  "numero": 128,
+  "fichier": "Aphelie_128.zip",
+  "sha256": "f6a6bcda75ac763d631083de0384f1864362e0dd152eb85f0932ed0c239e0c68",
+  "taille": 429570346,
+  "sha256_exe": "1691c013032bc0bbcd8d0ef2a9a883ef8315885e2eb80c6caa45c21944ec9640",
+  "taille_exe": 671970968,
+  "notes": "• Tous les camps commencent pareil pendant quatre sorties : même vaisseau, mêmes prix, mêmes premiers contrats. (mwarfou)\n• Chaque camp raconte d'où il vient. Au quatrième retour, il ouvre ses portes et offre un vaisseau. (mwarfou)\n• Quatre nouvelles façons de fouiller : des dalles qui chantent, la glace à fendre, des gueules à vider et la lumière à conduire. (mwarfou)",
   "maj": {
-    "fichier": "Aphelie_127_maj.zip",
-    "sha256": "1f2ebd14d8e7d731802c79db0ea871f72f6ab6a7a6226f1b5716635a1bc3f665",
-    "taille": 259855570,
+    "fichier": "Aphelie_128_maj.zip",
+    "sha256": "ac7ff157679427a6ed7eee62085a8e567ea21c0370762bd7c0be2c9dd7314f7d",
+    "taille": 259920572,
     "socle": 13
   }
 }
