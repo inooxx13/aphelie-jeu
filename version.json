@@ -1,15 +1,15 @@
 {
-  "numero": 129,
-  "fichier": "Aphelie_129.zip",
-  "sha256": "8e5dd154361fba1cb78499cddf23335600a54575e5a987883883b53e750a1050",
-  "taille": 429573813,
-  "sha256_exe": "3eba1d487426b59dd89635ae8fbf82c8176d212bbee87d3b9c3831088fb8054f",
-  "taille_exe": 671982688,
-  "notes": "• Les sanctuaires sont refaits : de grandes pierres en relief, des astres et des frises à l'or usé, et un ciel gravé derrière l'autel. (inooxx13)\n• Leurs flammes gardent leur couleur, mais on voit enfin la pierre. (inooxx13)\n• Chez les pirates, fini les taches rouges : des tôles rivetées où la rouille coule, et des jours comptés au couteau. (inooxx13)",
+  "numero": 130,
+  "fichier": "Aphelie_130.zip",
+  "sha256": "12ce5fc618476da32a7920f89987c18f6742dd034e20fb45637cee7aeffd2f09",
+  "taille": 429627053,
+  "sha256_exe": "cf0942807ab3e348d527e08053bc9a319e4702d56fd2ff4b0bc75cf0afdc6c6f",
+  "taille_exe": 672037360,
+  "notes": "• Donne un poste à chacun : ils cuisinent, récoltent, réparent. Les robots aussi. (inooxx13)\n• L'humeur se voit sur les visages, avec ses raisons. Passe un moment avec ceux qui vont mal. (inooxx13)\n• Nouveau carnet, à gauche : tout ce qu'on peut faire, et « Montre-moi ». Le guide est plus long. (inooxx13)\n• Rester sans camp a ses avantages : contrats mieux payés, amis partout, et des gens qui demandent asile. (inooxx13)\n• La raffinerie est redessinée. La Marée verte peut enfin s'amarrer. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_129_maj.zip",
-    "sha256": "f8f34a071d1ddfa8d73abbfe7cdad8ca3ae0dc9008c32db9c0edd32b7270b2fc",
-    "taille": 259926202,
+    "fichier": "Aphelie_130_maj.zip",
+    "sha256": "58dc44ec7513f4e51b07bea825645d84455dec82e09b62745c8957a24890e38d",
+    "taille": 259980140,
     "socle": 13
   }
 }
