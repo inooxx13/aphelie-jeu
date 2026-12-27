@@ -1,15 +1,15 @@
 {
-  "numero": 120,
-  "fichier": "Aphelie_120.zip",
-  "sha256": "b634b10beb63bf7d5ecf478605aa558c3f7f4cb164d02866508a4daf9c40f320",
-  "taille": 429387943,
-  "sha256_exe": "c39a0ad00ca29e8e7ab080bc7fa95226544ac41f7731615742641005cd02a2b3",
-  "taille_exe": 671779096,
-  "notes": "• Le sol des planètes est refait : poussière et cailloux, argile craquelée, coussins de mousse, neige et glace, dalles de verre noir. (inooxx13)\n• La roche perce dans les pentes, et les grottes ont de vraies parois. (inooxx13)\n• De vraies tuyères à l'arrière du vaisseau : on voit dedans, elles rougeoient quand on accélère, et la flamme part du fond. (inooxx13)\n• La frégate et le croiseur gagnent des grilles, des tuyaux de cuivre et une trappe entre leurs moteurs. (inooxx13)",
+  "numero": 121,
+  "fichier": "Aphelie_121.zip",
+  "sha256": "2f392914e240e35ed8928d0735cace22a6ea87945b9b8423c3247a8f8e284167",
+  "taille": 429418274,
+  "sha256_exe": "533f4ec45d192bd2cb8ca02cb16f7160f21bf44480b0cc324dec37d7f134cd35",
+  "taille_exe": 671813104,
+  "notes": "• L'histoire se joue autrement : dans Les Débris, trois épaves, et une seule émet. Tends l'oreille pour la trouver. (inooxx13)\n• Dans La Ceinture, une caisse scellée à porter jusqu'au vaisseau avant que des ferrailleurs l'emportent. (inooxx13)\n• Le croiseur du quatrième chapitre s'aborde : abîme-le sans le détruire, et lis ses cartes à bord. (inooxx13)\n• Une mission ratée se retente à la sortie suivante. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_120_maj.zip",
-    "sha256": "e25aafa660c9f47dad0598b1e9acb02260c65703655d35f37e36a684f0b5f099",
-    "taille": 259734007,
+    "fichier": "Aphelie_121_maj.zip",
+    "sha256": "f0f1f4403f16acc62823bf9350b5b67691e1cd9fd09179534b103527f1f74eae",
+    "taille": 259765747,
     "socle": 13
   }
 }
