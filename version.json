@@ -1,15 +1,15 @@
 {
-  "numero": 130,
-  "fichier": "Aphelie_130.zip",
-  "sha256": "12ce5fc618476da32a7920f89987c18f6742dd034e20fb45637cee7aeffd2f09",
-  "taille": 429627053,
-  "sha256_exe": "cf0942807ab3e348d527e08053bc9a319e4702d56fd2ff4b0bc75cf0afdc6c6f",
-  "taille_exe": 672037360,
-  "notes": "• Donne un poste à chacun : ils cuisinent, récoltent, réparent. Les robots aussi. (inooxx13)\n• L'humeur se voit sur les visages, avec ses raisons. Passe un moment avec ceux qui vont mal. (inooxx13)\n• Nouveau carnet, à gauche : tout ce qu'on peut faire, et « Montre-moi ». Le guide est plus long. (inooxx13)\n• Rester sans camp a ses avantages : contrats mieux payés, amis partout, et des gens qui demandent asile. (inooxx13)\n• La raffinerie est redessinée. La Marée verte peut enfin s'amarrer. (inooxx13)",
+  "numero": 131,
+  "fichier": "Aphelie_131.zip",
+  "sha256": "4548d82336090e21e08b657047ff966569e419c9e49a88a4addb03d7a5b99d41",
+  "taille": 429628573,
+  "sha256_exe": "af9fd40381653ac5fd43b402d3d86cbe3da14d7f050c3e05cd681ded6d9fd787",
+  "taille_exe": 672038864,
+  "notes": "• Vu de haut, garde le clic droit enfoncé et glisse : la vue tourne, comme avec A et E. (inooxx13)\n• Un simple clic droit donne toujours un ordre. Il part quand tu relâches le bouton. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_130_maj.zip",
-    "sha256": "58dc44ec7513f4e51b07bea825645d84455dec82e09b62745c8957a24890e38d",
-    "taille": 259980140,
+    "fichier": "Aphelie_131_maj.zip",
+    "sha256": "2576127bb8c76c8a5c762406176979bf238b949229e12223f94c42bc7dad7ca3",
+    "taille": 259981642,
     "socle": 13
   }
 }
