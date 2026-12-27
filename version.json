@@ -1,15 +1,15 @@
 {
-  "numero": 131,
-  "fichier": "Aphelie_131.zip",
-  "sha256": "4548d82336090e21e08b657047ff966569e419c9e49a88a4addb03d7a5b99d41",
-  "taille": 429628573,
-  "sha256_exe": "af9fd40381653ac5fd43b402d3d86cbe3da14d7f050c3e05cd681ded6d9fd787",
-  "taille_exe": 672038864,
-  "notes": "• Vu de haut, garde le clic droit enfoncé et glisse : la vue tourne, comme avec A et E. (inooxx13)\n• Un simple clic droit donne toujours un ordre. Il part quand tu relâches le bouton. (inooxx13)",
+  "numero": 132,
+  "fichier": "Aphelie_132.zip",
+  "sha256": "8a858e06820aa5e42104e24a0efac083ebf261dee48a658568540995f922f01a",
+  "taille": 430001608,
+  "sha256_exe": "df211abdacab911b8d2408c5546065f71d3ccac9214665fcddb65197f0f79504",
+  "taille_exe": 672415800,
+  "notes": "• Icône « Planètes », à gauche : quinze mondes. Ceux d'un camp entourent sa station : mines d'or, forges, marchés, repaires. (mwarfou)\n• Les camps se font la guerre sans toi, ou t'appellent au secours : défends, attaque ou regarde. (mwarfou)\n• Pirate : arrête deux ou trois transports, ramasse les caisses et file. (mwarfou)\n• Conquête : bats la flotte, prends la place, monte ton drapeau. La planète te paie chaque jour, et leur station s'affaiblit. (mwarfou)\n• Visite les villages : chaque camp a ses maisons, ses habits, ses visages. Trois planètes sauvages attendent des colons. (mwarfou)\n• À plusieurs : l'équipage ne reste plus figé après un chargement. (mwarfou)",
   "maj": {
-    "fichier": "Aphelie_131_maj.zip",
-    "sha256": "2576127bb8c76c8a5c762406176979bf238b949229e12223f94c42bc7dad7ca3",
-    "taille": 259981642,
+    "fichier": "Aphelie_132_maj.zip",
+    "sha256": "8b956bc42172d3c27aa4ca910f88258149120aeb4fbf7cf86bf842c4cd841daf",
+    "taille": 260356372,
     "socle": 13
   }
 }
