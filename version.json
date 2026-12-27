@@ -1,15 +1,15 @@
 {
-  "numero": 124,
-  "fichier": "Aphelie_124.zip",
-  "sha256": "366c206512e9450ef20b8ce2c208dc2437a43552a5b34eaf6a6227e6dd703e20",
-  "taille": 429472823,
-  "sha256_exe": "968761c4c2e1b5f563016ecec4284c08ec2254dd0aa1a530aa3c8a9d792f6b14",
-  "taille_exe": 671870976,
-  "notes": "• Au milieu du Nid, il y a ta station, en plus vieille. Relance la chaudière, retrouve ton badge, écoute le journal, et cours. (inooxx13)\n• Il manque des pièces à la Porte ? Démonte le chauffe-eau, le café ou le frigo : on s'en passe trois nuits. Puis Alba vient souder. (inooxx13)\n• Sous le verre de L'Autre Rive, il y a une rue entière. Essuie la poussière et suis les lampes jusqu'au bout. (inooxx13)",
+  "numero": 125,
+  "fichier": "Aphelie_125.zip",
+  "sha256": "61b9509b6f47ca6f7134d11de19c611f4e1adcbe7c6d049b1943fe2f07b8b640",
+  "taille": 429477702,
+  "sha256_exe": "d14f4a707972ff7d6a10ae74703ecce8984c4c6f8cf6649a646dbba84c0efdb7",
+  "taille_exe": 671876424,
+  "notes": "• Choisis ton pseudo dans « Jouer ensemble » : les autres le lisent au-dessus de ta tête. (inooxx13)\n• Le jeu montre ta version, et dit qui doit se mettre à jour si vous n'avez pas la même. (inooxx13)\n• « Finir la journée » demande confirmation, et rappelle les heures qui seraient perdues. (inooxx13)\n• Les orcs et les pirates courent droit : épaules entières, pieds écartés. (inooxx13)\n• Le haut des portes de la station ne clignote plus. (inooxx13)\n• Cellules et quarantaine : plus de fausse porte ni d'objet coincé derrière les cages. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_124_maj.zip",
-    "sha256": "2cfc57a9d0eb15fe5f0e13b8cbd238d989badeca668d5c5222c9c3346b339a83",
-    "taille": 259822181,
+    "fichier": "Aphelie_125_maj.zip",
+    "sha256": "4e2091a199a77bbeed39bf55358105f6d0445e345d435518f2be443d4d9214b4",
+    "taille": 259827479,
     "socle": 13
   }
 }
