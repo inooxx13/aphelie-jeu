@@ -1,15 +1,15 @@
 {
-  "numero": 123,
-  "fichier": "Aphelie_123.zip",
-  "sha256": "7145f99b9e97b3a111cbabdef7993d1b6e1ebaa75637ba5417b488106b67fdef",
-  "taille": 429431112,
-  "sha256_exe": "22006a7a84c225f83fd14f508d4905538fb786e5dedc65755a6730abac3a3808",
-  "taille_exe": 671826888,
-  "notes": "• Rencontre Alba, la vieille mécano du Comptoir de Vesper. Elle lit la balise avec un couteau à beurre, puis elle a un mot à dire à chaque chapitre. (inooxx13)\n• Quand quelqu'un meurt, sa place reste mise au réfectoire. À toi de choisir quand débarrasser la table. (inooxx13)\n• Les textes de l'histoire et les scènes du soir sont plus courts. (inooxx13)",
+  "numero": 124,
+  "fichier": "Aphelie_124.zip",
+  "sha256": "366c206512e9450ef20b8ce2c208dc2437a43552a5b34eaf6a6227e6dd703e20",
+  "taille": 429472823,
+  "sha256_exe": "968761c4c2e1b5f563016ecec4284c08ec2254dd0aa1a530aa3c8a9d792f6b14",
+  "taille_exe": 671870976,
+  "notes": "• Au milieu du Nid, il y a ta station, en plus vieille. Relance la chaudière, retrouve ton badge, écoute le journal, et cours. (inooxx13)\n• Il manque des pièces à la Porte ? Démonte le chauffe-eau, le café ou le frigo : on s'en passe trois nuits. Puis Alba vient souder. (inooxx13)\n• Sous le verre de L'Autre Rive, il y a une rue entière. Essuie la poussière et suis les lampes jusqu'au bout. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_123_maj.zip",
-    "sha256": "9b5beec3b3eb2eb7120a741cf02cf23d4ea2a3dfcb22892e8efa0e9c6e63f8de",
-    "taille": 259779477,
+    "fichier": "Aphelie_124_maj.zip",
+    "sha256": "2cfc57a9d0eb15fe5f0e13b8cbd238d989badeca668d5c5222c9c3346b339a83",
+    "taille": 259822181,
     "socle": 13
   }
 }
