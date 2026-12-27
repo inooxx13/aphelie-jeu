@@ -1,15 +1,15 @@
 {
-  "numero": 116,
-  "fichier": "Aphelie_116.zip",
-  "sha256": "05e062f479438cc0d927dfcad56d5c7a81777108fd3e7bb8d38603a9ac1252be",
-  "taille": 415655678,
-  "sha256_exe": "e478246f0fd9668f66e8cd7fa5fce2a14410001409e1dc10ced2182d43b34792",
-  "taille_exe": 657995936,
-  "notes": "• Rang Bras droit, chez les pirates : garde un gros vaisseau abordé, remets-le en état au hangar et repeins-le. Ses anciens maîtres veulent le reprendre. (inooxx13)\n• Rang Bras droit, chez les explorateurs : sauve une bête géante. Pose-toi sur son dos et retire ses harpons, sous les étoiles. (inooxx13)\n• Adulte, elle donne des fruits et te montre l'entrée d'une grotte ou d'un sanctuaire à chaque sortie. (inooxx13)\n• À deux, la balade sur son dos se fait ensemble. (inooxx13)",
+  "numero": 117,
+  "fichier": "Aphelie_117.zip",
+  "sha256": "2ee0b4e0d9036c344206ce9b64c9ca08283166f802333412800e090daf979120",
+  "taille": 415685722,
+  "sha256_exe": "4a5f98dc9819afe99ca4e6c50176a1f0da5c4477e1127b56c3d3cdb94813dd94",
+  "taille_exe": 658028120,
+  "notes": "• Jusqu'à quatre joueurs avec un seul code. En vol : un pilote, deux tourelles, un réparateur. À pied, chacun mène une personne. (inooxx13)\n• Les ennemis abattus peuvent être relevés par les leurs, une seule fois. Tire sur celui qui est accroupi, ou va ligoter celui qui est à terre. (inooxx13)\n• Le médecin ennemi se reconnaît à sa croix verte. Il relève deux fois plus vite. (inooxx13)\n• Ils te contournent si tu ne bouges plus, et se replient quand la moitié est tombée. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_116_maj.zip",
-    "sha256": "a334a07b354d6186c21c335bdee4935052f3d0757e6632a9eadaaf2e98af3a30",
-    "taille": 245998293,
+    "fichier": "Aphelie_117_maj.zip",
+    "sha256": "9d93e160686c4cf120a81886254794a9a23aea371b5d135d33b1c48074f0cb9a",
+    "taille": 246030174,
     "socle": 13
   }
 }
