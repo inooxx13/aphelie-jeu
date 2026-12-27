@@ -1,15 +1,15 @@
 {
-  "numero": 119,
-  "fichier": "Aphelie_119.zip",
-  "sha256": "c7d119b44a46c4da69f40d3d231c4fae41c9e9a746215cc15ffd5a8a64112ca5",
-  "taille": 418591656,
-  "sha256_exe": "7ae726e6582ce518dc17b2286024d4a1adab30f8fbf6e7688ee9618e68dc7ee0",
-  "taille_exe": 660951088,
-  "notes": "• Les ennemis ont de vrais médecins : un vieil orc et une doctoresse pirate, avec leur mallette à croix verte. On les repère de loin. (inooxx13)\n• Les orcs et les pirates marchent droit : leurs pieds ne partent plus de travers et leurs bottes restent entières. (inooxx13)\n• Quand la moitié d'un équipage tombe, les autres se replient à chaque fois. (inooxx13)",
+  "numero": 120,
+  "fichier": "Aphelie_120.zip",
+  "sha256": "b634b10beb63bf7d5ecf478605aa558c3f7f4cb164d02866508a4daf9c40f320",
+  "taille": 429387943,
+  "sha256_exe": "c39a0ad00ca29e8e7ab080bc7fa95226544ac41f7731615742641005cd02a2b3",
+  "taille_exe": 671779096,
+  "notes": "• Le sol des planètes est refait : poussière et cailloux, argile craquelée, coussins de mousse, neige et glace, dalles de verre noir. (inooxx13)\n• La roche perce dans les pentes, et les grottes ont de vraies parois. (inooxx13)\n• De vraies tuyères à l'arrière du vaisseau : on voit dedans, elles rougeoient quand on accélère, et la flamme part du fond. (inooxx13)\n• La frégate et le croiseur gagnent des grilles, des tuyaux de cuivre et une trappe entre leurs moteurs. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_119_maj.zip",
-    "sha256": "9a1314dc0cce8327e7a15d81f4f08f14ee594a4e41e845255739a9980f462082",
-    "taille": 248936711,
+    "fichier": "Aphelie_120_maj.zip",
+    "sha256": "e25aafa660c9f47dad0598b1e9acb02260c65703655d35f37e36a684f0b5f099",
+    "taille": 259734007,
     "socle": 13
   }
 }
