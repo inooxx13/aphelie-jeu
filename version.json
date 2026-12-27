@@ -1,15 +1,15 @@
 {
-  "numero": 128,
-  "fichier": "Aphelie_128.zip",
-  "sha256": "f6a6bcda75ac763d631083de0384f1864362e0dd152eb85f0932ed0c239e0c68",
-  "taille": 429570346,
-  "sha256_exe": "1691c013032bc0bbcd8d0ef2a9a883ef8315885e2eb80c6caa45c21944ec9640",
-  "taille_exe": 671970968,
-  "notes": "• Tous les camps commencent pareil pendant quatre sorties : même vaisseau, mêmes prix, mêmes premiers contrats. (mwarfou)\n• Chaque camp raconte d'où il vient. Au quatrième retour, il ouvre ses portes et offre un vaisseau. (mwarfou)\n• Quatre nouvelles façons de fouiller : des dalles qui chantent, la glace à fendre, des gueules à vider et la lumière à conduire. (mwarfou)",
+  "numero": 129,
+  "fichier": "Aphelie_129.zip",
+  "sha256": "8e5dd154361fba1cb78499cddf23335600a54575e5a987883883b53e750a1050",
+  "taille": 429573813,
+  "sha256_exe": "3eba1d487426b59dd89635ae8fbf82c8176d212bbee87d3b9c3831088fb8054f",
+  "taille_exe": 671982688,
+  "notes": "• Les sanctuaires sont refaits : de grandes pierres en relief, des astres et des frises à l'or usé, et un ciel gravé derrière l'autel. (inooxx13)\n• Leurs flammes gardent leur couleur, mais on voit enfin la pierre. (inooxx13)\n• Chez les pirates, fini les taches rouges : des tôles rivetées où la rouille coule, et des jours comptés au couteau. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_128_maj.zip",
-    "sha256": "ac7ff157679427a6ed7eee62085a8e567ea21c0370762bd7c0be2c9dd7314f7d",
-    "taille": 259920572,
+    "fichier": "Aphelie_129_maj.zip",
+    "sha256": "f8f34a071d1ddfa8d73abbfe7cdad8ca3ae0dc9008c32db9c0edd32b7270b2fc",
+    "taille": 259926202,
     "socle": 13
   }
 }
