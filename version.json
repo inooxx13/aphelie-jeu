@@ -1,15 +1,15 @@
 {
-  "numero": 125,
-  "fichier": "Aphelie_125.zip",
-  "sha256": "61b9509b6f47ca6f7134d11de19c611f4e1adcbe7c6d049b1943fe2f07b8b640",
-  "taille": 429477702,
-  "sha256_exe": "d14f4a707972ff7d6a10ae74703ecce8984c4c6f8cf6649a646dbba84c0efdb7",
-  "taille_exe": 671876424,
-  "notes": "• Choisis ton pseudo dans « Jouer ensemble » : les autres le lisent au-dessus de ta tête. (inooxx13)\n• Le jeu montre ta version, et dit qui doit se mettre à jour si vous n'avez pas la même. (inooxx13)\n• « Finir la journée » demande confirmation, et rappelle les heures qui seraient perdues. (inooxx13)\n• Les orcs et les pirates courent droit : épaules entières, pieds écartés. (inooxx13)\n• Le haut des portes de la station ne clignote plus. (inooxx13)\n• Cellules et quarantaine : plus de fausse porte ni d'objet coincé derrière les cages. (inooxx13)",
+  "numero": 126,
+  "fichier": "Aphelie_126.zip",
+  "sha256": "4e4bfb99b86a5648d13533e818d77b5e6bd86e3149a89013152be6d4a02fa66c",
+  "taille": 429480781,
+  "sha256_exe": "a200ec5d01baf3333b49508cf8b313d0615457737c9ddf90b47ab4214ab39fdb",
+  "taille_exe": 671879480,
+  "notes": "• Chaque vaisseau a de vraies pattes, à ses couleurs et bien prises dans sa coque. (inooxx13)\n• Le vaisseau se pose sur la piste et plus dedans, avec une marque peinte sous chaque pied. (inooxx13)\n• Débrancher un robot abattu : le jeu dit à quoi ça sert. Les autres ne pourront plus le réparer. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_125_maj.zip",
-    "sha256": "4e2091a199a77bbeed39bf55358105f6d0445e345d435518f2be443d4d9214b4",
-    "taille": 259827479,
+    "fichier": "Aphelie_126_maj.zip",
+    "sha256": "a85fff88fe8b23110a58ba75c961ff04511b7d71541eac24ec5980076d472197",
+    "taille": 259830298,
     "socle": 13
   }
 }
