@@ -1,15 +1,15 @@
 {
-  "numero": 132,
-  "fichier": "Aphelie_132.zip",
-  "sha256": "8a858e06820aa5e42104e24a0efac083ebf261dee48a658568540995f922f01a",
-  "taille": 430001608,
-  "sha256_exe": "df211abdacab911b8d2408c5546065f71d3ccac9214665fcddb65197f0f79504",
-  "taille_exe": 672415800,
-  "notes": "• Icône « Planètes », à gauche : quinze mondes. Ceux d'un camp entourent sa station : mines d'or, forges, marchés, repaires. (mwarfou)\n• Les camps se font la guerre sans toi, ou t'appellent au secours : défends, attaque ou regarde. (mwarfou)\n• Pirate : arrête deux ou trois transports, ramasse les caisses et file. (mwarfou)\n• Conquête : bats la flotte, prends la place, monte ton drapeau. La planète te paie chaque jour, et leur station s'affaiblit. (mwarfou)\n• Visite les villages : chaque camp a ses maisons, ses habits, ses visages. Trois planètes sauvages attendent des colons. (mwarfou)\n• À plusieurs : l'équipage ne reste plus figé après un chargement. (mwarfou)",
+  "numero": 133,
+  "fichier": "Aphelie_133.zip",
+  "sha256": "a6d0e3c87e208dcba08a8f251b6db3c2f528232422ab221b21b92645c4b5c858",
+  "taille": 430003462,
+  "sha256_exe": "76592172b9051f019d2ca2d0b03e20a9abfb9b5ea8ab9341298989389636bbe6",
+  "taille_exe": 672418816,
+  "notes": "• À l'abordage, on ne tire plus à travers les portes ni les murs, même le nez dessus. Les explosions non plus. (inooxx13)\n• Équipage : les onglets restent à la même place d'une page à l'autre. Postes, robots, recrutement et lignées sont à un clic. (inooxx13)\n• Pour revenir au vaisseau, à pied : regarde-le, ou la porte du sas, et reste appuyé sur E. Entrée rappelle toujours l'équipe de loin. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_132_maj.zip",
-    "sha256": "8b956bc42172d3c27aa4ca910f88258149120aeb4fbf7cf86bf842c4cd841daf",
-    "taille": 260356372,
+    "fichier": "Aphelie_133_maj.zip",
+    "sha256": "19226a4316180641857f4146643996de7d51dd5153021b8fb43f650a270115e6",
+    "taille": 260359485,
     "socle": 13
   }
 }
