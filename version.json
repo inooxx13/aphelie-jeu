@@ -1,15 +1,15 @@
 {
-  "numero": 137,
-  "fichier": "Aphelie_137.zip",
-  "sha256": "06c457a7675e2c09326b19fc4871199db3533356b6f12b9e4ba37398d73173a9",
-  "taille": 430067125,
-  "sha256_exe": "2535edc19e973b4132753237e2cbf8ad3068abe5ad845dbb6ca940ef7caca22e",
-  "taille_exe": 672483968,
-  "notes": "• Signaler un bug ou une idée se fait sans compte : le rapport part directement du jeu. (inooxx13)\n• Une image de l'endroit part avec le bug. Tu la vois avant l'envoi, et tu peux la retirer. (inooxx13)",
+  "numero": 138,
+  "fichier": "Aphelie_138.zip",
+  "sha256": "93f42bd0ad4a622e8ed0a6bfbd9880a1da6134a45b0fad7cc879a845b10d6dee",
+  "taille": 420612765,
+  "sha256_exe": "780b3508ed7e753a75522ecef412e1dc43483a2bb25c0a17e9ee4db645d10605",
+  "taille_exe": 663062448,
+  "notes": "• Style bande dessinée : personnages, vaisseaux et appels ont des couleurs nettes et un gros trait noir. Plus de rouille ni de saleté. (mwarfou)\n• Un vaisseau à niveaux : jusqu'à trois en plus du rez-de-chaussée, étages ou sous-sols. Renforce la plateforme, puis monte par l'échelle. (mwarfou)\n• Chantier : garde le clic enfoncé et glisse pour poser ou enlever le sol, au pinceau ou en rectangle. (mwarfou)\n• Chantier : objet, cloison, porte ou poste de pilotage se tirent ailleurs sans changer d'onglet. (mwarfou)",
   "maj": {
-    "fichier": "Aphelie_137_maj.zip",
-    "sha256": "eead685856499caecf7c1976cd3cf2c9a9de887169566e5a63f85a9a0d572ffc",
-    "taille": 260424313,
+    "fichier": "Aphelie_138_maj.zip",
+    "sha256": "b2efa3ad47dce73786e9d981afc815cf784bdfd393f5658be023b7957041ae5e",
+    "taille": 250973609,
     "socle": 13
   }
 }
