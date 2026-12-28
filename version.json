@@ -1,15 +1,15 @@
 {
-  "numero": 136,
-  "fichier": "Aphelie_136.zip",
-  "sha256": "9c7d2b6ad1028cbb674c944ee5f9d09be0f48752ee2f94d12f0bba276e2eb6aa",
-  "taille": 430063934,
-  "sha256_exe": "bb91c7eb5fec4a469f4f28022a77c204f1a0f7ccfd3788ce45f064bfaaf04f8a",
-  "taille_exe": 672479528,
-  "notes": "• La morgue : au bout du jardin du souvenir, un escalier descend dans une salle. À pied, pousse les capsules jusqu'à la table et pose toi-même la pierre. (inooxx13)\n• Le marché noir : quand tu connais Renard, allume la lanterne rouge. On marchande des bocaux sur sa caisse, il passe des commandes et vend des choses rares. (inooxx13)\n• Tout se paie : l'équipage a honte, un inspecteur passe, les familles regardent sous le drap. (inooxx13)\n• Ou reste honnête : rends les affaires aux familles, reçois des dons, soigne quelqu'un avec une greffe. (inooxx13)",
+  "numero": 137,
+  "fichier": "Aphelie_137.zip",
+  "sha256": "06c457a7675e2c09326b19fc4871199db3533356b6f12b9e4ba37398d73173a9",
+  "taille": 430067125,
+  "sha256_exe": "2535edc19e973b4132753237e2cbf8ad3068abe5ad845dbb6ca940ef7caca22e",
+  "taille_exe": 672483968,
+  "notes": "• Signaler un bug ou une idée se fait sans compte : le rapport part directement du jeu. (inooxx13)\n• Une image de l'endroit part avec le bug. Tu la vois avant l'envoi, et tu peux la retirer. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_136_maj.zip",
-    "sha256": "8b5fe9adaa577380d0b5beb44d6d59c4f182bb0f994ce95e1571f09da255bbf3",
-    "taille": 260419906,
+    "fichier": "Aphelie_137_maj.zip",
+    "sha256": "eead685856499caecf7c1976cd3cf2c9a9de887169566e5a63f85a9a0d572ffc",
+    "taille": 260424313,
     "socle": 13
   }
 }
