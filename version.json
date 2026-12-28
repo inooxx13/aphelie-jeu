@@ -1,15 +1,15 @@
 {
-  "numero": 133,
-  "fichier": "Aphelie_133.zip",
-  "sha256": "a6d0e3c87e208dcba08a8f251b6db3c2f528232422ab221b21b92645c4b5c858",
-  "taille": 430003462,
-  "sha256_exe": "76592172b9051f019d2ca2d0b03e20a9abfb9b5ea8ab9341298989389636bbe6",
-  "taille_exe": 672418816,
-  "notes": "• À l'abordage, on ne tire plus à travers les portes ni les murs, même le nez dessus. Les explosions non plus. (inooxx13)\n• Équipage : les onglets restent à la même place d'une page à l'autre. Postes, robots, recrutement et lignées sont à un clic. (inooxx13)\n• Pour revenir au vaisseau, à pied : regarde-le, ou la porte du sas, et reste appuyé sur E. Entrée rappelle toujours l'équipe de loin. (inooxx13)",
+  "numero": 134,
+  "fichier": "Aphelie_134.zip",
+  "sha256": "e72844e9af20e2d4cf2b19196095ad428fe64282f2e4d28bf26ab7e2c5e98a86",
+  "taille": 430004990,
+  "sha256_exe": "6946e4f3d99f9998b85f1bc2d8181b769e704f1e2bf890678ca901c4e7c7cb80",
+  "taille_exe": 672419520,
+  "notes": "• À pied, Tab ouvre le menu même quand le jeu est en pause, ou pendant que tu aménages la station. (inooxx13)\n• P met en pause partout : à pied, vu de haut et en vol. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_133_maj.zip",
-    "sha256": "19226a4316180641857f4146643996de7d51dd5153021b8fb43f650a270115e6",
-    "taille": 260359485,
+    "fichier": "Aphelie_134_maj.zip",
+    "sha256": "59540ca0e20db3764e43ab767da9c271c9e33344089ec138419de34c9d7fcef1",
+    "taille": 260360349,
     "socle": 13
   }
 }
