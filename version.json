@@ -1,15 +1,15 @@
 {
-  "numero": 135,
-  "fichier": "Aphelie_135.zip",
-  "sha256": "484eaca9ec6b6fdd3d9a9c4737e9f218fbd9f55a3df4dcf941b3b5c3875d89b9",
-  "taille": 430006666,
-  "sha256_exe": "50370cecac75edfa51592c2193fea2b5491001b0694cabaf43f82c26295ce166",
-  "taille_exe": 672422040,
-  "notes": "• Au chantier, le poste de pilotage se déplace : clique dessus, puis sur sa nouvelle place. (inooxx13)\n• La verrière suit dehors, et le siège suit à bord. (inooxx13)",
+  "numero": 136,
+  "fichier": "Aphelie_136.zip",
+  "sha256": "9c7d2b6ad1028cbb674c944ee5f9d09be0f48752ee2f94d12f0bba276e2eb6aa",
+  "taille": 430063934,
+  "sha256_exe": "bb91c7eb5fec4a469f4f28022a77c204f1a0f7ccfd3788ce45f064bfaaf04f8a",
+  "taille_exe": 672479528,
+  "notes": "• La morgue : au bout du jardin du souvenir, un escalier descend dans une salle. À pied, pousse les capsules jusqu'à la table et pose toi-même la pierre. (inooxx13)\n• Le marché noir : quand tu connais Renard, allume la lanterne rouge. On marchande des bocaux sur sa caisse, il passe des commandes et vend des choses rares. (inooxx13)\n• Tout se paie : l'équipage a honte, un inspecteur passe, les familles regardent sous le drap. (inooxx13)\n• Ou reste honnête : rends les affaires aux familles, reçois des dons, soigne quelqu'un avec une greffe. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_135_maj.zip",
-    "sha256": "7a833ed770df440197cde7486a1236d05928c9f61c74a151fcb5afa3c17a1509",
-    "taille": 260363033,
+    "fichier": "Aphelie_136_maj.zip",
+    "sha256": "8b5fe9adaa577380d0b5beb44d6d59c4f182bb0f994ce95e1571f09da255bbf3",
+    "taille": 260419906,
     "socle": 13
   }
 }
