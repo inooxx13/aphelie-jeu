@@ -1,15 +1,15 @@
 {
-  "numero": 134,
-  "fichier": "Aphelie_134.zip",
-  "sha256": "e72844e9af20e2d4cf2b19196095ad428fe64282f2e4d28bf26ab7e2c5e98a86",
-  "taille": 430004990,
-  "sha256_exe": "6946e4f3d99f9998b85f1bc2d8181b769e704f1e2bf890678ca901c4e7c7cb80",
-  "taille_exe": 672419520,
-  "notes": "• À pied, Tab ouvre le menu même quand le jeu est en pause, ou pendant que tu aménages la station. (inooxx13)\n• P met en pause partout : à pied, vu de haut et en vol. (inooxx13)",
+  "numero": 135,
+  "fichier": "Aphelie_135.zip",
+  "sha256": "484eaca9ec6b6fdd3d9a9c4737e9f218fbd9f55a3df4dcf941b3b5c3875d89b9",
+  "taille": 430006666,
+  "sha256_exe": "50370cecac75edfa51592c2193fea2b5491001b0694cabaf43f82c26295ce166",
+  "taille_exe": 672422040,
+  "notes": "• Au chantier, le poste de pilotage se déplace : clique dessus, puis sur sa nouvelle place. (inooxx13)\n• La verrière suit dehors, et le siège suit à bord. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_134_maj.zip",
-    "sha256": "59540ca0e20db3764e43ab767da9c271c9e33344089ec138419de34c9d7fcef1",
-    "taille": 260360349,
+    "fichier": "Aphelie_135_maj.zip",
+    "sha256": "7a833ed770df440197cde7486a1236d05928c9f61c74a151fcb5afa3c17a1509",
+    "taille": 260363033,
     "socle": 13
   }
 }
