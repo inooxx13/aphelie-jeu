@@ -1,15 +1,15 @@
 {
-  "numero": 146,
-  "fichier": "Aphelie_146.zip",
-  "sha256": "198051fccba180cd6d79d355ba3ade8c73d156d0b6f0949d4a079d5bd3ae44c7",
-  "taille": 421147292,
-  "sha256_exe": "6295bea0275b1776c87f0344c97221eceede7550e9804dbc1264013c674890c4",
-  "taille_exe": 663601112,
-  "notes": "• Petits ordinateurs : une nouvelle qualité « Minimale », dans Réglages > Image. (inooxx13)\n• Si le jeu rame, il allège l'image tout seul et te le dit. Si tu as choisi ta qualité, il te donne seulement un conseil. (inooxx13)",
+  "numero": 147,
+  "fichier": "Aphelie_147.zip",
+  "sha256": "52c229189521f0f492308e9de855ce785daeec0a2057b207674554dd449c8832",
+  "taille": 421149773,
+  "sha256_exe": "1968109e24857cc1682572fcc3f2e70149a43dc3ad63c7451750ac45f38c03fd",
+  "taille_exe": 663606888,
+  "notes": "• Vaisseaux au trait fin : contours bien plus minces, tôles et rivets sur la coque, lumière plus douce. (mwarfou)\n• Planètes : sol plus détaillé, rochers mieux taillés, cristaux et herbes plus fins. (mwarfou)\n• Corrigé : en reculant la vue, le trait noir ne recouvre plus les vaisseaux. (mwarfou)",
   "maj": {
-    "fichier": "Aphelie_146_maj.zip",
-    "sha256": "16eb58df4726a7249c237b8cd56386afdf052f8ac734346f5b107715c7372ae9",
-    "taille": 251509949,
+    "fichier": "Aphelie_147_maj.zip",
+    "sha256": "27d9a6f9949cc914f958c254352d9aae0b6d993437486a7f26848e43b3ba5938",
+    "taille": 251512709,
     "socle": 13
   }
 }
