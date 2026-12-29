@@ -1,15 +1,15 @@
 {
-  "numero": 147,
-  "fichier": "Aphelie_147.zip",
-  "sha256": "52c229189521f0f492308e9de855ce785daeec0a2057b207674554dd449c8832",
-  "taille": 421149773,
-  "sha256_exe": "1968109e24857cc1682572fcc3f2e70149a43dc3ad63c7451750ac45f38c03fd",
-  "taille_exe": 663606888,
-  "notes": "• Vaisseaux au trait fin : contours bien plus minces, tôles et rivets sur la coque, lumière plus douce. (mwarfou)\n• Planètes : sol plus détaillé, rochers mieux taillés, cristaux et herbes plus fins. (mwarfou)\n• Corrigé : en reculant la vue, le trait noir ne recouvre plus les vaisseaux. (mwarfou)",
+  "numero": 149,
+  "fichier": "Aphelie_149.zip",
+  "sha256": "8b042ff5a35b58fb98da3ecb01fc0821f54b0c3883fb4c21830ba06331c3fa87",
+  "taille": 421149581,
+  "sha256_exe": "e3db9748b235133cce8721052b7bb94cdea5de5eacaf59db5b7daed7e13e19f2",
+  "taille_exe": 663607696,
+  "notes": "• L'Héritage de Papy : le passage discret ne se manque plus. Un grand titre l'annonce devant chaque patrouille, et l'équipage ralentit un instant. (mwarfou)\n• Si on te voit, une seule patrouille vient. Une fois battue, tu peux encore passer sans bruit devant l'autre. (mwarfou)\n• Contrebande : la zone où une patrouille t'entend se voit mieux. Tirer sur elle la réveille, au troisième coup. (mwarfou)",
   "maj": {
-    "fichier": "Aphelie_147_maj.zip",
-    "sha256": "27d9a6f9949cc914f958c254352d9aae0b6d993437486a7f26848e43b3ba5938",
-    "taille": 251512709,
+    "fichier": "Aphelie_149_maj.zip",
+    "sha256": "65409d92b481b559a0f0e9a3e3375fd18d09cc9efedaa9a62dbdeadd20bf6c09",
+    "taille": 251513552,
     "socle": 13
   }
 }
