@@ -1,15 +1,15 @@
 {
-  "numero": 151,
-  "fichier": "Aphelie_151.zip",
-  "sha256": "3d9682839c8aee19de06cc96904a4485b3dc847205b0654fc49f565d437dc028",
-  "taille": 408588175,
-  "sha256_exe": "2a067d3789a84423363c9b1696cad538835493a944d9ebe37f44e1587e3f8ce5",
-  "taille_exe": 618857856,
-  "notes": "• Attaque de la station : une porte de sas fermée arrête enfin les tirs, les tiens comme ceux des ennemis. (inooxx13)\n• Quand la porte s'ouvre, les tirs passent entre les battants dès qu'ils sont assez écartés. (inooxx13)",
+  "numero": 152,
+  "fichier": "Aphelie_152.zip",
+  "sha256": "151a0bb99d3244518e9373e228d9d2b074dace2ca9e411651c2ba08e2e1e99aa",
+  "taille": 408590118,
+  "sha256_exe": "0f365e4a542fa7a0451883a792306b65365ace19b1a524554791cc58c5d31950",
+  "taille_exe": 618862592,
+  "notes": "• Chantier : chaque arme du vaisseau montre ses dégâts sur la coque et sur un bouclier, sa portée et la vitesse de son tir, avec des jauges pour comparer. (inooxx13)\n• Explosion, dispersion, munitions par tir : les effets de chaque arme sont écrits. Les mines, kamikazes et drones ont aussi leurs chiffres. (inooxx13)\n• Corrigé : la portée affichée du canon électrique était fausse. Il porte à 1200 m. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_151_maj.zip",
-    "sha256": "24e785b1d2e7f510e5c4a5b45622206ce9b9a23814a196598cac431672bb1076",
-    "taille": 251511112,
+    "fichier": "Aphelie_152_maj.zip",
+    "sha256": "34b88f07be85c85a52b6b0645c060c1ec60ffc80be118c53126784c894007cc5",
+    "taille": 251515830,
     "socle": 13
   }
 }
