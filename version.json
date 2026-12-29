@@ -1,15 +1,15 @@
 {
-  "numero": 150,
-  "fichier": "Aphelie_150.zip",
-  "sha256": "5a83b43c191640e9c16559f555686f44564494f188a4a5bb6f7e19fdc37954e6",
-  "taille": 408584919,
-  "sha256_exe": "9d00e36068f7bedee2919a901a06fe777139d0e36f9bf3b5931f00ab139d5c7f",
-  "taille_exe": 618856408,
-  "notes": "• Commerce : on peut commander 100 d'un coup, au même prix l'unité. De quoi changer ses crédits en métal pour construire. (inooxx13)\n• Fonderie : les lingots de fer se vendent un peu plus cher. Ils faisaient perdre des crédits. (inooxx13)\n• Jeu un peu plus léger : des images en double ont été retirées. (inooxx13)\n• Givre : les blocs de glace se cassent de n'importe quel côté, en quelques coups de pioche. La fente qui brille compte double. (inooxx13)",
+  "numero": 151,
+  "fichier": "Aphelie_151.zip",
+  "sha256": "3d9682839c8aee19de06cc96904a4485b3dc847205b0654fc49f565d437dc028",
+  "taille": 408588175,
+  "sha256_exe": "2a067d3789a84423363c9b1696cad538835493a944d9ebe37f44e1587e3f8ce5",
+  "taille_exe": 618857856,
+  "notes": "• Attaque de la station : une porte de sas fermée arrête enfin les tirs, les tiens comme ceux des ennemis. (inooxx13)\n• Quand la porte s'ouvre, les tirs passent entre les battants dès qu'ils sont assez écartés. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_150_maj.zip",
-    "sha256": "7ca6fc4d45d48a7454fa025893f3c8341ce3805cd6ad27f0701cf7431d2b3c69",
-    "taille": 251509820,
+    "fichier": "Aphelie_151_maj.zip",
+    "sha256": "24e785b1d2e7f510e5c4a5b45622206ce9b9a23814a196598cac431672bb1076",
+    "taille": 251511112,
     "socle": 13
   }
 }
