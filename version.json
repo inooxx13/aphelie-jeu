@@ -1,15 +1,15 @@
 {
-  "numero": 153,
-  "fichier": "Aphelie_153.zip",
-  "sha256": "bacf81512b07d3b9e898341238334d66ef08dc9b06f136c5c5d7fbefff6d9160",
-  "taille": 408586134,
-  "sha256_exe": "8728c75d11017d5ed7ad4592ca0e9f926cad2ef6e86eca1f9ae92cfa1026467a",
-  "taille_exe": 618859064,
-  "notes": "• Corrigé : au marché, vendre un gros stock puis le racheter aussitôt ne rapporte plus de crédits. (mwarfou)",
+  "numero": 154,
+  "fichier": "Aphelie_154.zip",
+  "sha256": "1f115cf0b746daffb1df3392f3732a713178dfa4733c18d4704589bdd586b50e",
+  "taille": 408587859,
+  "sha256_exe": "6517ab8b1f3f7bf5f018cb5bf06630a77aef76be0540108c7d42a28492fdcb4a",
+  "taille_exe": 618860136,
+  "notes": "• Menu principal : le bouton « Wiki du jeu » ouvre le wiki dans le navigateur. (inooxx13)\n• Le wiki est complété : chiffres des armes du vaisseau, tâches, robots, compétences, pannes, événements des planètes, territoires. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_153_maj.zip",
-    "sha256": "d458ce201bad3fe9aedff1b6b0f33983aec28f63ddc4efa12499c8fcfd5591aa",
-    "taille": 251512545,
+    "fichier": "Aphelie_154_maj.zip",
+    "sha256": "2640754b089b4c14fa832c2dc27585d548cbb7e079c1fcae038b133db5898f39",
+    "taille": 251513864,
     "socle": 13
   }
 }
