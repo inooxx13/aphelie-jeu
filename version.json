@@ -1,15 +1,15 @@
 {
-  "numero": 141,
-  "fichier": "Aphelie_141.zip",
-  "sha256": "9a128815cc42f977acbbbdee4320c5292f48e1fc4d0bed35dc55cb5b7cdfd438",
-  "taille": 420994367,
-  "sha256_exe": "ff619e20e41ac4315e6eb6da4ac00db5214a3c3891ef0183bfe37491359f7be6",
-  "taille_exe": 663444800,
-  "notes": "• Vaisseau : la mitrailleuse, la rafale, le canon électrique et les missiles groupés prennent des munitions. On les fabrique à la fonderie, et elles se chargent au départ. Les lasers tirent toujours. (inooxx13)\n• Réserve vide : ces armes tirent encore, à moitié force. Un chargeur porte 100 munitions de plus. (inooxx13)\n• Armes à pied : le Canon à résine fait plus mal, le Disperseur un peu moins. (inooxx13)\n• Abordage : plus de coffre coincé hors d'atteinte. (inooxx13)",
+  "numero": 145,
+  "fichier": "Aphelie_145.zip",
+  "sha256": "c9bfddbc3428ed982cd9b690fe88c94ab8c6694f433fe445536f541fa6d8ac00",
+  "taille": 421146098,
+  "sha256_exe": "50938189b720518a82ddcc36f69b031c923e4c2a8a7642e38f0cd983d46155e0",
+  "taille_exe": 663599024,
+  "notes": "• Nouvelle partie chez les contrebandiers : une introduction à jouer, « L'Héritage de Papy ». Huit étapes, 25 minutes environ. On peut la passer sans rien perdre. (mwarfou)\n• Cache-toi du douanier, sors La Berlue du hangar, passe sans être vu et répare la fuite. À plusieurs, les invités jouent l'équipage. (mwarfou)\n• En vol : [C] coupe les moteurs, et les patrouilles te voient moins. (mwarfou)\n• En vol : un tir peut percer le réservoir. Le carburant s'en va et ta trace se voit : répare vite. (mwarfou)",
   "maj": {
-    "fichier": "Aphelie_141_maj.zip",
-    "sha256": "6486fb6b30b22617016ba5810b4e746ad7ef2016da3fd48c56dc47af4435903f",
-    "taille": 251354794,
+    "fichier": "Aphelie_145_maj.zip",
+    "sha256": "10b341c7f425e4902d9fe2d24a5ed34fea335754435e930745d5afe5f1fcedd6",
+    "taille": 251507968,
     "socle": 13
   }
 }
