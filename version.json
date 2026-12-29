@@ -1,15 +1,15 @@
 {
-  "numero": 152,
-  "fichier": "Aphelie_152.zip",
-  "sha256": "151a0bb99d3244518e9373e228d9d2b074dace2ca9e411651c2ba08e2e1e99aa",
-  "taille": 408590118,
-  "sha256_exe": "0f365e4a542fa7a0451883a792306b65365ace19b1a524554791cc58c5d31950",
-  "taille_exe": 618862592,
-  "notes": "• Chantier : chaque arme du vaisseau montre ses dégâts sur la coque et sur un bouclier, sa portée et la vitesse de son tir, avec des jauges pour comparer. (inooxx13)\n• Explosion, dispersion, munitions par tir : les effets de chaque arme sont écrits. Les mines, kamikazes et drones ont aussi leurs chiffres. (inooxx13)\n• Corrigé : la portée affichée du canon électrique était fausse. Il porte à 1200 m. (inooxx13)",
+  "numero": 153,
+  "fichier": "Aphelie_153.zip",
+  "sha256": "bacf81512b07d3b9e898341238334d66ef08dc9b06f136c5c5d7fbefff6d9160",
+  "taille": 408586134,
+  "sha256_exe": "8728c75d11017d5ed7ad4592ca0e9f926cad2ef6e86eca1f9ae92cfa1026467a",
+  "taille_exe": 618859064,
+  "notes": "• Corrigé : au marché, vendre un gros stock puis le racheter aussitôt ne rapporte plus de crédits. (mwarfou)",
   "maj": {
-    "fichier": "Aphelie_152_maj.zip",
-    "sha256": "34b88f07be85c85a52b6b0645c060c1ec60ffc80be118c53126784c894007cc5",
-    "taille": 251515830,
+    "fichier": "Aphelie_153_maj.zip",
+    "sha256": "d458ce201bad3fe9aedff1b6b0f33983aec28f63ddc4efa12499c8fcfd5591aa",
+    "taille": 251512545,
     "socle": 13
   }
 }
