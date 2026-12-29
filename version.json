@@ -1,15 +1,15 @@
 {
-  "numero": 145,
-  "fichier": "Aphelie_145.zip",
-  "sha256": "c9bfddbc3428ed982cd9b690fe88c94ab8c6694f433fe445536f541fa6d8ac00",
-  "taille": 421146098,
-  "sha256_exe": "50938189b720518a82ddcc36f69b031c923e4c2a8a7642e38f0cd983d46155e0",
-  "taille_exe": 663599024,
-  "notes": "• Nouvelle partie chez les contrebandiers : une introduction à jouer, « L'Héritage de Papy ». Huit étapes, 25 minutes environ. On peut la passer sans rien perdre. (mwarfou)\n• Cache-toi du douanier, sors La Berlue du hangar, passe sans être vu et répare la fuite. À plusieurs, les invités jouent l'équipage. (mwarfou)\n• En vol : [C] coupe les moteurs, et les patrouilles te voient moins. (mwarfou)\n• En vol : un tir peut percer le réservoir. Le carburant s'en va et ta trace se voit : répare vite. (mwarfou)",
+  "numero": 146,
+  "fichier": "Aphelie_146.zip",
+  "sha256": "198051fccba180cd6d79d355ba3ade8c73d156d0b6f0949d4a079d5bd3ae44c7",
+  "taille": 421147292,
+  "sha256_exe": "6295bea0275b1776c87f0344c97221eceede7550e9804dbc1264013c674890c4",
+  "taille_exe": 663601112,
+  "notes": "• Petits ordinateurs : une nouvelle qualité « Minimale », dans Réglages > Image. (inooxx13)\n• Si le jeu rame, il allège l'image tout seul et te le dit. Si tu as choisi ta qualité, il te donne seulement un conseil. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_145_maj.zip",
-    "sha256": "10b341c7f425e4902d9fe2d24a5ed34fea335754435e930745d5afe5f1fcedd6",
-    "taille": 251507968,
+    "fichier": "Aphelie_146_maj.zip",
+    "sha256": "16eb58df4726a7249c237b8cd56386afdf052f8ac734346f5b107715c7372ae9",
+    "taille": 251509949,
     "socle": 13
   }
 }
