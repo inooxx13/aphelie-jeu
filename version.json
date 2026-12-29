@@ -1,15 +1,15 @@
 {
-  "numero": 138,
-  "fichier": "Aphelie_138.zip",
-  "sha256": "93f42bd0ad4a622e8ed0a6bfbd9880a1da6134a45b0fad7cc879a845b10d6dee",
-  "taille": 420612765,
-  "sha256_exe": "780b3508ed7e753a75522ecef412e1dc43483a2bb25c0a17e9ee4db645d10605",
-  "taille_exe": 663062448,
-  "notes": "• Style bande dessinée : personnages, vaisseaux et appels ont des couleurs nettes et un gros trait noir. Plus de rouille ni de saleté. (mwarfou)\n• Un vaisseau à niveaux : jusqu'à trois en plus du rez-de-chaussée, étages ou sous-sols. Renforce la plateforme, puis monte par l'échelle. (mwarfou)\n• Chantier : garde le clic enfoncé et glisse pour poser ou enlever le sol, au pinceau ou en rectangle. (mwarfou)\n• Chantier : objet, cloison, porte ou poste de pilotage se tirent ailleurs sans changer d'onglet. (mwarfou)",
+  "numero": 139,
+  "fichier": "Aphelie_139.zip",
+  "sha256": "2ac945e4145761c650ad9721f5cc6aab9c914d11e5a6694dc971e3f10c97a3b3",
+  "taille": 420861107,
+  "sha256_exe": "03af11db63809bc8c67a1d3fac381eb56f625bc716549f847626bf300e51dd41",
+  "taille_exe": 663310136,
+  "notes": "• Chantier : pose tes armes sur la coque, dehors. La place reste libre dedans. Un chargeur, à l'intérieur, en alimente trois. (inooxx13)\n• Armurerie : chacun a sa liste d'armes, en images. Un clic et c'est donné. (inooxx13)\n• Touche I : l'inventaire s'ouvre partout à la station, avec les organes de la morgue dessinés. (inooxx13)\n• Morgue : on y voit mieux, et au jardin l'arbre ne gêne plus pour prendre les capsules. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_138_maj.zip",
-    "sha256": "b2efa3ad47dce73786e9d981afc815cf784bdfd393f5658be023b7957041ae5e",
-    "taille": 250973609,
+    "fichier": "Aphelie_139_maj.zip",
+    "sha256": "2430fad66dda1119f5cd7fa77b5cc71c4cea8b789c8984ad8a465333108421c1",
+    "taille": 251220842,
     "socle": 13
   }
 }
