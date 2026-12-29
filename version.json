@@ -1,15 +1,15 @@
 {
-  "numero": 140,
-  "fichier": "Aphelie_140.zip",
-  "sha256": "8d9188d6b5cb933cc6077796bb06914400171d8a185ba2622197f7c39ca8f955",
-  "taille": 420877043,
-  "sha256_exe": "a2c8582b5c21d984945a397e5e1f3bacabab5bf67c52c7c6828028fb07a23643",
-  "taille_exe": 663328856,
-  "notes": "• Vaisseau : chaque arme se met sur le clic gauche ou le clic droit, missiles compris. Au chantier : Équiper, puis « Combat ». (inooxx13)\n• Chantier : dégâts, tirs par seconde et portée de chaque arme, et ce qu'elle ajouterait à ton vaisseau. (inooxx13)\n• Armurerie : les vrais chiffres de chaque arme, selon la personne qui la porte. (inooxx13)",
+  "numero": 141,
+  "fichier": "Aphelie_141.zip",
+  "sha256": "9a128815cc42f977acbbbdee4320c5292f48e1fc4d0bed35dc55cb5b7cdfd438",
+  "taille": 420994367,
+  "sha256_exe": "ff619e20e41ac4315e6eb6da4ac00db5214a3c3891ef0183bfe37491359f7be6",
+  "taille_exe": 663444800,
+  "notes": "• Vaisseau : la mitrailleuse, la rafale, le canon électrique et les missiles groupés prennent des munitions. On les fabrique à la fonderie, et elles se chargent au départ. Les lasers tirent toujours. (inooxx13)\n• Réserve vide : ces armes tirent encore, à moitié force. Un chargeur porte 100 munitions de plus. (inooxx13)\n• Armes à pied : le Canon à résine fait plus mal, le Disperseur un peu moins. (inooxx13)\n• Abordage : plus de coffre coincé hors d'atteinte. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_140_maj.zip",
-    "sha256": "1097d5bc5de0e202c5bf0b0f6e8a897ff0083dee0b65873e32e9cf11088414eb",
-    "taille": 251239016,
+    "fichier": "Aphelie_141_maj.zip",
+    "sha256": "6486fb6b30b22617016ba5810b4e746ad7ef2016da3fd48c56dc47af4435903f",
+    "taille": 251354794,
     "socle": 13
   }
 }
