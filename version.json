@@ -1,15 +1,15 @@
 {
-  "numero": 155,
-  "fichier": "Aphelie_155.zip",
-  "sha256": "17e6ce0c9fae2750223ffc07c2edf21e6d29f21bd38599176407f69110112e60",
-  "taille": 408588696,
-  "sha256_exe": "9327a819ac1a1dcf60adf8736c6bf6e0c69c681c6b15424260d694ea54388a2c",
-  "taille_exe": 618862016,
-  "notes": "• Idée d'un joueur : les carcasses des robots abattus renforcent les armes et le blindage, à l'armurerie. Pour les armes, même sans fonderie. (inooxx13)\n• Idée d'un joueur : un quatrième sac à dos, qui porte 130. (inooxx13)\n• Corrigé : l'armurerie affichait mal la trempe d'une arme au maximum. (inooxx13)",
+  "numero": 156,
+  "fichier": "Aphelie_156.zip",
+  "sha256": "f77a8b1f56831f2d44450bfc0a17e90a6ea594c0db43d46b2104765fea21047b",
+  "taille": 408744304,
+  "sha256_exe": "fa4e6c616cc55e55b24d95b0f4c16f5694a3c023e33b6152298d654a953ff2a4",
+  "taille_exe": 619016160,
+  "notes": "• Idée d'un joueur : l'enclos, une nouvelle salle. En sortie, à pied, reste immobile ou accroupi près d'une bête paisible, attrape-la et porte-la jusqu'au vaisseau. (inooxx13)\n• Chaque bête mange 1 vivre par jour et donne la matière de sa planète. Récolte à pied, depuis la page, ou avec quelqu'un au poste « Enclos ». (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_155_maj.zip",
-    "sha256": "7434bcdbc1942779ccf959d253b5bf6ad8d74a7b957330ffa29d39bd5e6a6b05",
-    "taille": 251515704,
+    "fichier": "Aphelie_156_maj.zip",
+    "sha256": "e244c1745e8e69379c9101d48f713e47587036f29d6242bab9771da51f97a442",
+    "taille": 251669618,
     "socle": 13
   }
 }
