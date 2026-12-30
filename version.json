@@ -1,15 +1,15 @@
 {
-  "numero": 160,
-  "fichier": "Aphelie_160.zip",
-  "sha256": "380935d308d9071d67bcfcf2fc871607ce3749ed084b6c7c8e82d8502d5fd2a9",
-  "taille": 408901618,
-  "sha256_exe": "80a432286cf764f1d81aba9ebf0a65fb7fb32c2c428d61fe6fe484c434e4330c",
-  "taille_exe": 619178112,
-  "notes": "• Le Chant de Rullieta : une partie d'explorateur commence dans un village, sur le dos d'une baleine géante. (mwarfou)\n• On la traverse sans la réveiller : la mousse brille, on avance ; elle s'éteint, on ne bouge plus. (mwarfou)\n• En vol, on chante pour la guider entre les rochers, puis on coupe les filins de ceux qui l'emmènent. Seul ou à plusieurs. (mwarfou)\n• Trois nouvelles leçons dans le carnet : marcher sur une baleine, escorter, libérer quelqu'un. (mwarfou)",
+  "numero": 161,
+  "fichier": "Aphelie_161.zip",
+  "sha256": "c20e20b62f2e941b1d76f5daf6ce9df202085f932fffc0e582596ec9f8c591c3",
+  "taille": 408976809,
+  "sha256_exe": "23667067e9581387bce012aa2c9b41462d0c805d2a56770ca80eb4094ddf04b2",
+  "taille_exe": 619254416,
+  "notes": "• Le convoi d'Huguette : une partie de mercenaire commence avec un livret à signer et un vaisseau de location qui part toujours à gauche. (mwarfou)\n• On porte des piles d'oreillers sans les faire tomber, on défend le convoi, puis on affronte l'ancien locataire. Seul ou à plusieurs. (mwarfou)\n• Contrats : « Discuter » fait payer un cinquième d'avance. Le total ne change pas. (mwarfou)\n• En vol, vise un ennemi et appuie sur E : la tourelle tire sur lui d'abord. (mwarfou)\n• À quai, les réparations se paient aussi en métal. (mwarfou)",
   "maj": {
-    "fichier": "Aphelie_160_maj.zip",
-    "sha256": "97d504bfaa01cf1e7a380b8b93405db866af1bfdf3c45cfffa7f82af3aa44f0f",
-    "taille": 251830212,
+    "fichier": "Aphelie_161_maj.zip",
+    "sha256": "58404fa1d9c1446cb0d0d90e20df128daf58c48299d7dbecc63bf785230846dc",
+    "taille": 251906029,
     "socle": 13
   }
 }
