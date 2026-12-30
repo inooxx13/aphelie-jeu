@@ -1,15 +1,15 @@
 {
-  "numero": 156,
-  "fichier": "Aphelie_156.zip",
-  "sha256": "f77a8b1f56831f2d44450bfc0a17e90a6ea594c0db43d46b2104765fea21047b",
-  "taille": 408744304,
-  "sha256_exe": "fa4e6c616cc55e55b24d95b0f4c16f5694a3c023e33b6152298d654a953ff2a4",
-  "taille_exe": 619016160,
-  "notes": "• Idée d'un joueur : l'enclos, une nouvelle salle. En sortie, à pied, reste immobile ou accroupi près d'une bête paisible, attrape-la et porte-la jusqu'au vaisseau. (inooxx13)\n• Chaque bête mange 1 vivre par jour et donne la matière de sa planète. Récolte à pied, depuis la page, ou avec quelqu'un au poste « Enclos ». (inooxx13)",
+  "numero": 157,
+  "fichier": "Aphelie_157.zip",
+  "sha256": "aecfb94c90169bc3ec530b0c661f5af9ee1dd55d9bd8745a9b303afab4142d68",
+  "taille": 408746714,
+  "sha256_exe": "b8ccdbdebff04a85067d4750a14b9d2657cff4a5f7c22482fb19a40af9199ee7",
+  "taille_exe": 619021456,
+  "notes": "• L'enclos, la suite : chaque bête a un nom, que tu peux changer. (inooxx13)\n• Caresse-les, à pied, une fois par jour : elles prennent confiance et ton moral monte. (inooxx13)\n• Deux adultes de la même planète, bien nourris et en confiance, peuvent avoir un petit. Garde une place libre. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_156_maj.zip",
-    "sha256": "e244c1745e8e69379c9101d48f713e47587036f29d6242bab9771da51f97a442",
-    "taille": 251669618,
+    "fichier": "Aphelie_157_maj.zip",
+    "sha256": "7e2557e3e2601a2d692551712d3bd0f7e9ca988a671602e60bd8df6a1ada4fb9",
+    "taille": 251674987,
     "socle": 13
   }
 }
