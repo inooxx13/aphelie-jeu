@@ -1,15 +1,15 @@
 {
-  "numero": 154,
-  "fichier": "Aphelie_154.zip",
-  "sha256": "1f115cf0b746daffb1df3392f3732a713178dfa4733c18d4704589bdd586b50e",
-  "taille": 408587859,
-  "sha256_exe": "6517ab8b1f3f7bf5f018cb5bf06630a77aef76be0540108c7d42a28492fdcb4a",
-  "taille_exe": 618860136,
-  "notes": "• Menu principal : le bouton « Wiki du jeu » ouvre le wiki dans le navigateur. (inooxx13)\n• Le wiki est complété : chiffres des armes du vaisseau, tâches, robots, compétences, pannes, événements des planètes, territoires. (inooxx13)",
+  "numero": 155,
+  "fichier": "Aphelie_155.zip",
+  "sha256": "17e6ce0c9fae2750223ffc07c2edf21e6d29f21bd38599176407f69110112e60",
+  "taille": 408588696,
+  "sha256_exe": "9327a819ac1a1dcf60adf8736c6bf6e0c69c681c6b15424260d694ea54388a2c",
+  "taille_exe": 618862016,
+  "notes": "• Idée d'un joueur : les carcasses des robots abattus renforcent les armes et le blindage, à l'armurerie. Pour les armes, même sans fonderie. (inooxx13)\n• Idée d'un joueur : un quatrième sac à dos, qui porte 130. (inooxx13)\n• Corrigé : l'armurerie affichait mal la trempe d'une arme au maximum. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_154_maj.zip",
-    "sha256": "2640754b089b4c14fa832c2dc27585d548cbb7e079c1fcae038b133db5898f39",
-    "taille": 251513864,
+    "fichier": "Aphelie_155_maj.zip",
+    "sha256": "7434bcdbc1942779ccf959d253b5bf6ad8d74a7b957330ffa29d39bd5e6a6b05",
+    "taille": 251515704,
     "socle": 13
   }
 }
