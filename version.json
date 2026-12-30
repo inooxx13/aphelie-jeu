@@ -1,15 +1,15 @@
 {
-  "numero": 158,
-  "fichier": "Aphelie_158.zip",
-  "sha256": "1650827df698881371c8f3358cfe3d5278552f5cec2a6a0b57338fa7c35d5c68",
-  "taille": 408751055,
-  "sha256_exe": "78bd37b44d2988b99e93fde1ee52483dced25d78279aa6aab7db1c97095653dd",
-  "taille_exe": 619024424,
-  "notes": "• Les bêtes de l'enclos qui te font confiance laissent de la laine chaque jour. (inooxx13)\n• Avec cette laine, fabrique des couvertures, des housses et des doublures : tout l'équipage dort mieux, fait moins de bruit et encaisse mieux. (inooxx13)",
+  "numero": 159,
+  "fichier": "Aphelie_159.zip",
+  "sha256": "458548a9c97c928412629efe98389761ec85c9dcdaec9fb2293d84e3442932cd",
+  "taille": 408803931,
+  "sha256_exe": "bf1c528ace1cc18bc9401def732daf5a3126158d636752334ff24a40d2bd9fe8",
+  "taille_exe": 619080816,
+  "notes": "• L'Héritage de Papy, revu : on commence en cellule, et on s'échappe sous un carton, le long d'un couloir gardé. Vu par une lampe, retour en cellule. (mwarfou)\n• Le hangar est le même à pied et en vol, et la tournée finit dans une petite cachette au creux d'un astéroïde. (mwarfou)\n• En vol, Espace fait monter le vaisseau tout droit et Ctrl le fait descendre. La pause passe sur P. (mwarfou)\n• Les affiches ne clignotent plus sur les murs, et les objets mal posés sont remis en place. (mwarfou)",
   "maj": {
-    "fichier": "Aphelie_158_maj.zip",
-    "sha256": "33ed42c67c1fae8fa9719808894dbf7139c24b00e43e20ea93d7a31d7a969018",
-    "taille": 251677800,
+    "fichier": "Aphelie_159_maj.zip",
+    "sha256": "b1d6dc2bed4521c61916f6a39c04afb0a86f3f6aa33b05f8b032a1532db316c9",
+    "taille": 251733822,
     "socle": 13
   }
 }
