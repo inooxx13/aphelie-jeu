@@ -1,15 +1,15 @@
 {
-  "numero": 161,
-  "fichier": "Aphelie_161.zip",
-  "sha256": "c20e20b62f2e941b1d76f5daf6ce9df202085f932fffc0e582596ec9f8c591c3",
-  "taille": 408976809,
-  "sha256_exe": "23667067e9581387bce012aa2c9b41462d0c805d2a56770ca80eb4094ddf04b2",
-  "taille_exe": 619254416,
-  "notes": "• Le convoi d'Huguette : une partie de mercenaire commence avec un livret à signer et un vaisseau de location qui part toujours à gauche. (mwarfou)\n• On porte des piles d'oreillers sans les faire tomber, on défend le convoi, puis on affronte l'ancien locataire. Seul ou à plusieurs. (mwarfou)\n• Contrats : « Discuter » fait payer un cinquième d'avance. Le total ne change pas. (mwarfou)\n• En vol, vise un ennemi et appuie sur E : la tourelle tire sur lui d'abord. (mwarfou)\n• À quai, les réparations se paient aussi en métal. (mwarfou)",
+  "numero": 162,
+  "fichier": "Aphelie_162.zip",
+  "sha256": "143edb45c57098b846fecea3470a85ce18619714c3e7353ba194d0ffc96c319f",
+  "taille": 409078197,
+  "sha256_exe": "a694e1d52478637fa0cd99aa20b172b4ad7fd146b57d493ab79204f421a5c7fb",
+  "taille_exe": 619355680,
+  "notes": "• La loi des cuillères : une partie de pirate commence mousse, sur un vaisseau où les cuillères sont interdites. (mwarfou)\n• On vole la clé du capitaine sous l'œil d'un perroquet, on vote son départ, puis on aborde un cargo, après l'avoir salué. Seul ou à plusieurs. (mwarfou)\n• Après un abordage réussi, « Partager » donne dix crédits à chacun, et le moral monte. (mwarfou)",
   "maj": {
-    "fichier": "Aphelie_161_maj.zip",
-    "sha256": "58404fa1d9c1446cb0d0d90e20df128daf58c48299d7dbecc63bf785230846dc",
-    "taille": 251906029,
+    "fichier": "Aphelie_162_maj.zip",
+    "sha256": "b58a12bc54b4fd15a7025c93b2b94cf463a443ff83615f16a68f6d60d522c643",
+    "taille": 252006958,
     "socle": 13
   }
 }
