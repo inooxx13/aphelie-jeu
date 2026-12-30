@@ -1,15 +1,15 @@
 {
-  "numero": 162,
-  "fichier": "Aphelie_162.zip",
-  "sha256": "143edb45c57098b846fecea3470a85ce18619714c3e7353ba194d0ffc96c319f",
-  "taille": 409078197,
-  "sha256_exe": "a694e1d52478637fa0cd99aa20b172b4ad7fd146b57d493ab79204f421a5c7fb",
-  "taille_exe": 619355680,
-  "notes": "• La loi des cuillères : une partie de pirate commence mousse, sur un vaisseau où les cuillères sont interdites. (mwarfou)\n• On vole la clé du capitaine sous l'œil d'un perroquet, on vote son départ, puis on aborde un cargo, après l'avoir salué. Seul ou à plusieurs. (mwarfou)\n• Après un abordage réussi, « Partager » donne dix crédits à chacun, et le moral monte. (mwarfou)",
+  "numero": 163,
+  "fichier": "Aphelie_163.zip",
+  "sha256": "46eb34ccf6b3dc0af5b03d1713fa6c974fade06605faacc8d8c10cfef2a1ce8a",
+  "taille": 409287768,
+  "sha256_exe": "9395590f6492daa598962d49c9a86b61173647dea6bade77f16e8f8530120fab",
+  "taille_exe": 619572416,
+  "notes": "• Une partie commence par « Qui es-tu ? ». Onze visages : humain, androïde, orc, chat, lézard, insecte, méduse, champignon… Aucun bonus. (mwarfou)\n• Royalistes, La Couronne divisée : quatre familles et un carton à ne pas ouvrir. (mwarfou)\n• Marchands : livrer Germaine, un levain vivant, sans lui faire prendre froid. (mwarfou)\n• Orcs, La crémaillère : une pelle, une mine à creuser, et des voisins bruyants. (mwarfou)\n• On naît orc au début d'une partie. Ensuite, on n'y entre plus et on n'en sort plus. (mwarfou)\n• En vol, on donne des ordres à ses alliés. (mwarfou)",
   "maj": {
-    "fichier": "Aphelie_162_maj.zip",
-    "sha256": "b58a12bc54b4fd15a7025c93b2b94cf463a443ff83615f16a68f6d60d522c643",
-    "taille": 252006958,
+    "fichier": "Aphelie_163_maj.zip",
+    "sha256": "e033fe0fcc0ccd2ebccf91dc7411c71cba9e88283e7da78caaeda50c98790b2c",
+    "taille": 252222353,
     "socle": 13
   }
 }
