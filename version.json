@@ -1,15 +1,15 @@
 {
-  "numero": 163,
-  "fichier": "Aphelie_163.zip",
-  "sha256": "46eb34ccf6b3dc0af5b03d1713fa6c974fade06605faacc8d8c10cfef2a1ce8a",
-  "taille": 409287768,
-  "sha256_exe": "9395590f6492daa598962d49c9a86b61173647dea6bade77f16e8f8530120fab",
-  "taille_exe": 619572416,
-  "notes": "• Une partie commence par « Qui es-tu ? ». Onze visages : humain, androïde, orc, chat, lézard, insecte, méduse, champignon… Aucun bonus. (mwarfou)\n• Royalistes, La Couronne divisée : quatre familles et un carton à ne pas ouvrir. (mwarfou)\n• Marchands : livrer Germaine, un levain vivant, sans lui faire prendre froid. (mwarfou)\n• Orcs, La crémaillère : une pelle, une mine à creuser, et des voisins bruyants. (mwarfou)\n• On naît orc au début d'une partie. Ensuite, on n'y entre plus et on n'en sort plus. (mwarfou)\n• En vol, on donne des ordres à ses alliés. (mwarfou)",
+  "numero": 164,
+  "fichier": "Aphelie_164.zip",
+  "sha256": "680245c0d4178b4fd9f0ac8c8ae95fe9a4b3a57fa0907e61cb573d486ddf4c9f",
+  "taille": 409298895,
+  "sha256_exe": "df70f69f171c8eaf6b9193dffd6d48644783af54bf500ea9d70f434eb510f14f",
+  "taille_exe": 619583368,
+  "notes": "• « Qui es-tu ? » : chaque race donne un avantage et un défaut à tout l'équipage, dès la fin de l'introduction. Ils se lisent sous chaque visage. Les parties déjà commencées ne changent pas. (mwarfou)\n• Trois races de plus : Granit, un être de pierre ; Plume, un oiseau ; Méninge, un cerveau qui a su évoluer. (mwarfou)\n• À plusieurs, la race de l'hôte compte pour tout le monde. (mwarfou)\n• Dans une introduction à plusieurs, l'invité pris par les gardes reste bien en cellule. (mwarfou)",
   "maj": {
-    "fichier": "Aphelie_163_maj.zip",
-    "sha256": "e033fe0fcc0ccd2ebccf91dc7411c71cba9e88283e7da78caaeda50c98790b2c",
-    "taille": 252222353,
+    "fichier": "Aphelie_164_maj.zip",
+    "sha256": "5e9f9772e8d26a69d69b490f1247d92d37a5b0a4d21c0a4bde8e56600ab835cf",
+    "taille": 252232816,
     "socle": 13
   }
 }
