@@ -1,15 +1,15 @@
 {
-  "numero": 159,
-  "fichier": "Aphelie_159.zip",
-  "sha256": "458548a9c97c928412629efe98389761ec85c9dcdaec9fb2293d84e3442932cd",
-  "taille": 408803931,
-  "sha256_exe": "bf1c528ace1cc18bc9401def732daf5a3126158d636752334ff24a40d2bd9fe8",
-  "taille_exe": 619080816,
-  "notes": "• L'Héritage de Papy, revu : on commence en cellule, et on s'échappe sous un carton, le long d'un couloir gardé. Vu par une lampe, retour en cellule. (mwarfou)\n• Le hangar est le même à pied et en vol, et la tournée finit dans une petite cachette au creux d'un astéroïde. (mwarfou)\n• En vol, Espace fait monter le vaisseau tout droit et Ctrl le fait descendre. La pause passe sur P. (mwarfou)\n• Les affiches ne clignotent plus sur les murs, et les objets mal posés sont remis en place. (mwarfou)",
+  "numero": 160,
+  "fichier": "Aphelie_160.zip",
+  "sha256": "380935d308d9071d67bcfcf2fc871607ce3749ed084b6c7c8e82d8502d5fd2a9",
+  "taille": 408901618,
+  "sha256_exe": "80a432286cf764f1d81aba9ebf0a65fb7fb32c2c428d61fe6fe484c434e4330c",
+  "taille_exe": 619178112,
+  "notes": "• Le Chant de Rullieta : une partie d'explorateur commence dans un village, sur le dos d'une baleine géante. (mwarfou)\n• On la traverse sans la réveiller : la mousse brille, on avance ; elle s'éteint, on ne bouge plus. (mwarfou)\n• En vol, on chante pour la guider entre les rochers, puis on coupe les filins de ceux qui l'emmènent. Seul ou à plusieurs. (mwarfou)\n• Trois nouvelles leçons dans le carnet : marcher sur une baleine, escorter, libérer quelqu'un. (mwarfou)",
   "maj": {
-    "fichier": "Aphelie_159_maj.zip",
-    "sha256": "b1d6dc2bed4521c61916f6a39c04afb0a86f3f6aa33b05f8b032a1532db316c9",
-    "taille": 251733822,
+    "fichier": "Aphelie_160_maj.zip",
+    "sha256": "97d504bfaa01cf1e7a380b8b93405db866af1bfdf3c45cfffa7f82af3aa44f0f",
+    "taille": 251830212,
     "socle": 13
   }
 }
