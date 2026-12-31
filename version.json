@@ -1,15 +1,15 @@
 {
-  "numero": 165,
-  "fichier": "Aphelie_165.zip",
-  "sha256": "e59a42ef5645ce2d4fc86e8880c71af7a9ea19481d1adbd96999c63a77f10062",
-  "taille": 421563534,
-  "sha256_exe": "beaa83b34811a9e06b7294bdbeba1824dc9782a434db79b94609f8238cc938d4",
-  "taille_exe": 631870416,
-  "notes": "• Équipage, onglet « Accessoires » : quinze objets à porter à la station. Chapeaux, lunettes, écharpes, sacs, ceinture. Gratuits, juste pour l'allure. (inooxx13)\n• Les sept chefs de camp ont chacun leur corps et leur visage. (inooxx13)\n• Six nouveaux gardes, un par camp : soldat, éclaireuse, guetteuse, garde royal… Leur force ne change pas. (inooxx13)\n• Orcs, pirates, chefs et gardes marchent enfin les jambes droites. (inooxx13)\n• Les accessoires des habitants des planètes sont mieux posés. (inooxx13)",
+  "numero": 166,
+  "fichier": "Aphelie_166.zip",
+  "sha256": "ee09bcd6ec79384b4f1fe2b56d4e0700857d8e1f553d6980cf1370f391b20a0c",
+  "taille": 439822174,
+  "sha256_exe": "3070a4b8abab7822128f78113c2cbcd141bdc98912e062c5b813a537815461dd",
+  "taille_exe": 650178112,
+  "notes": "• Les habitants des camps ont chacun leur corps et leur visage : 21 métiers, du fermier au vieux loup de mer. (inooxx13)\n• Dans un village, on ne croise plus deux fois la même personne : les couleurs des habits changent. (inooxx13)\n• Chefs et gardes ont un visage juste, de face comme de côté. (inooxx13)\n• Quand ils parlent, leurs bras bougent bien et tiennent au corps. (inooxx13)\n• Tout le monde a une ombre douce sous les pieds. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_165_maj.zip",
-    "sha256": "af828a95983b3251b3ef1efc1667ab0ded98dd41fe903bd22299b7c48042411c",
-    "taille": 264496943,
+    "fichier": "Aphelie_166_maj.zip",
+    "sha256": "3f6001f2ff8004fe4469daa1562d26660a64a76d3596eb1f76bd423e711069aa",
+    "taille": 282761223,
     "socle": 13
   }
 }
