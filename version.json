@@ -1,15 +1,15 @@
 {
-  "numero": 164,
-  "fichier": "Aphelie_164.zip",
-  "sha256": "680245c0d4178b4fd9f0ac8c8ae95fe9a4b3a57fa0907e61cb573d486ddf4c9f",
-  "taille": 409298895,
-  "sha256_exe": "df70f69f171c8eaf6b9193dffd6d48644783af54bf500ea9d70f434eb510f14f",
-  "taille_exe": 619583368,
-  "notes": "• « Qui es-tu ? » : chaque race donne un avantage et un défaut à tout l'équipage, dès la fin de l'introduction. Ils se lisent sous chaque visage. Les parties déjà commencées ne changent pas. (mwarfou)\n• Trois races de plus : Granit, un être de pierre ; Plume, un oiseau ; Méninge, un cerveau qui a su évoluer. (mwarfou)\n• À plusieurs, la race de l'hôte compte pour tout le monde. (mwarfou)\n• Dans une introduction à plusieurs, l'invité pris par les gardes reste bien en cellule. (mwarfou)",
+  "numero": 165,
+  "fichier": "Aphelie_165.zip",
+  "sha256": "e59a42ef5645ce2d4fc86e8880c71af7a9ea19481d1adbd96999c63a77f10062",
+  "taille": 421563534,
+  "sha256_exe": "beaa83b34811a9e06b7294bdbeba1824dc9782a434db79b94609f8238cc938d4",
+  "taille_exe": 631870416,
+  "notes": "• Équipage, onglet « Accessoires » : quinze objets à porter à la station. Chapeaux, lunettes, écharpes, sacs, ceinture. Gratuits, juste pour l'allure. (inooxx13)\n• Les sept chefs de camp ont chacun leur corps et leur visage. (inooxx13)\n• Six nouveaux gardes, un par camp : soldat, éclaireuse, guetteuse, garde royal… Leur force ne change pas. (inooxx13)\n• Orcs, pirates, chefs et gardes marchent enfin les jambes droites. (inooxx13)\n• Les accessoires des habitants des planètes sont mieux posés. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_164_maj.zip",
-    "sha256": "5e9f9772e8d26a69d69b490f1247d92d37a5b0a4d21c0a4bde8e56600ab835cf",
-    "taille": 252232816,
+    "fichier": "Aphelie_165_maj.zip",
+    "sha256": "af828a95983b3251b3ef1efc1667ab0ded98dd41fe903bd22299b7c48042411c",
+    "taille": 264496943,
     "socle": 13
   }
 }
