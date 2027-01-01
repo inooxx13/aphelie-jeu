@@ -1,15 +1,15 @@
 {
-  "numero": 166,
-  "fichier": "Aphelie_166.zip",
-  "sha256": "ee09bcd6ec79384b4f1fe2b56d4e0700857d8e1f553d6980cf1370f391b20a0c",
-  "taille": 439822174,
-  "sha256_exe": "3070a4b8abab7822128f78113c2cbcd141bdc98912e062c5b813a537815461dd",
-  "taille_exe": 650178112,
-  "notes": "• Les habitants des camps ont chacun leur corps et leur visage : 21 métiers, du fermier au vieux loup de mer. (inooxx13)\n• Dans un village, on ne croise plus deux fois la même personne : les couleurs des habits changent. (inooxx13)\n• Chefs et gardes ont un visage juste, de face comme de côté. (inooxx13)\n• Quand ils parlent, leurs bras bougent bien et tiennent au corps. (inooxx13)\n• Tout le monde a une ombre douce sous les pieds. (inooxx13)",
+  "numero": 167,
+  "fichier": "Aphelie_167.zip",
+  "sha256": "8745d1e70a00b6dc0e81444b2cf8b6439c32b74ce31aac4cb763a2436f5f880e",
+  "taille": 445121141,
+  "sha256_exe": "5c4e147c58191c7b5db4f00d197ec068c5e9c806a856942ab8080b277646d684",
+  "taille_exe": 655495336,
+  "notes": "• Quatre armes redessinées : la carabine, le pistolet-mitrailleur, le disperseur et le fusil de précision, en bois, laiton et tôle écaillée. (inooxx13)\n• Elles ont le même style que les personnages, en main comme dans les menus. (inooxx13)\n• Les armes rares changent de forme elles aussi et gardent leurs couleurs. (inooxx13)\n• Les dégâts ne changent pas. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_166_maj.zip",
-    "sha256": "3f6001f2ff8004fe4469daa1562d26660a64a76d3596eb1f76bd423e711069aa",
-    "taille": 282761223,
+    "fichier": "Aphelie_167_maj.zip",
+    "sha256": "75319c8fe147eb6090ac1917076c90cfffcd109b89cd573946366b89371c7df3",
+    "taille": 288058474,
     "socle": 13
   }
 }
