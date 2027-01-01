@@ -1,15 +1,15 @@
 {
-  "numero": 169,
-  "fichier": "Aphelie_169.zip",
-  "sha256": "4e8e9feb7b18bfaeb5b8c87760b9f706bf9cb29bdd62cfbb0cdbf041ea1bdb2a",
-  "taille": 475704798,
-  "sha256_exe": "7d0bd93504243ddd435d46314bb115b605c5e460a7b067a251bcd287a6e84104",
-  "taille_exe": 686689048,
-  "notes": "• Crête, Moustache, Écaille, Facette, Bocal, Chapeau, Granit, Plume et Méninge ont un vrai corps et un nouveau visage, femme et homme. L'androïde et l'homme humain aussi. (mwarfou)\n• Les sept orcs ont des visages plus fins et des tenues plus soignées. Grumf et Vrille en profitent. (mwarfou)\n• On croise des gens de toutes les races : au marché, dans les stations, au palais et en cellule. (mwarfou)\n• Les écharpes, lanternes, perruques et chapeaux qui tombaient mal sont retirés pour le moment. (mwarfou)",
+  "numero": 170,
+  "fichier": "Aphelie_170.zip",
+  "sha256": "26f1b89cfec7c00c414b2f0edc71e5b26a041b5e580c028010ff5d5a5918d010",
+  "taille": 485693987,
+  "sha256_exe": "363a03ce07ebd88958851b641ed6be02a7f835b3cb6e1a527201ec690bd20863",
+  "taille_exe": 696945472,
+  "notes": "• Huit nouveaux visages humains au choix, femmes et hommes : infirmière au chignon tressé, cheveux néon, œil bionique, barbe rousse… Chacun a son corps et sa tenue. (mwarfou)\n• Chez les orcs, trois femmes à choisir : la crête, les tresses ou la queue de cheval. On les croise aussi dans leur camp. (mwarfou)\n• Certains sont plus grands, d'autres plus petits. Les nouveaux humains se promènent dans les stations. (mwarfou)\n• L'androïde et les oiseaux n'ont plus d'écharpe. (mwarfou)",
   "maj": {
-    "fichier": "Aphelie_169_maj.zip",
-    "sha256": "a71defcf91925c99a936cabb304c8d856ad2f239023848c25db6c3ed9507dfae",
-    "taille": 318666537,
+    "fichier": "Aphelie_170_maj.zip",
+    "sha256": "db122671830d705150962fba7400a096daa6d1d3d6192e24713ff23be9d4d65c",
+    "taille": 328669265,
     "socle": 13
   }
 }
