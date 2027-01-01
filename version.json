@@ -1,15 +1,15 @@
 {
-  "numero": 168,
-  "fichier": "Aphelie_168.zip",
-  "sha256": "341ee34d114c9c8ad5e76a01f971ece3f9022649e2c9fdaebdd5506716971f5d",
-  "taille": 447984973,
-  "sha256_exe": "7e8965b576620707dcab2da15963b89c6e365dc4557c3e9de175e1e77e15854e",
-  "taille_exe": 658373552,
-  "notes": "• La lance à cristal a sa propre forme : un grand cristal turquoise entre deux mâchoires blanches. (inooxx13)\n• Le canon à résine aussi : un réservoir rose plein de bulles, des tuyaux et une grosse bouche cerclée de cuivre. (inooxx13)\n• En main, ces deux armes ressemblent enfin à leur dessin dans les menus. Leurs dégâts ne changent pas. (inooxx13)",
+  "numero": 169,
+  "fichier": "Aphelie_169.zip",
+  "sha256": "4e8e9feb7b18bfaeb5b8c87760b9f706bf9cb29bdd62cfbb0cdbf041ea1bdb2a",
+  "taille": 475704798,
+  "sha256_exe": "7d0bd93504243ddd435d46314bb115b605c5e460a7b067a251bcd287a6e84104",
+  "taille_exe": 686689048,
+  "notes": "• Crête, Moustache, Écaille, Facette, Bocal, Chapeau, Granit, Plume et Méninge ont un vrai corps et un nouveau visage, femme et homme. L'androïde et l'homme humain aussi. (mwarfou)\n• Les sept orcs ont des visages plus fins et des tenues plus soignées. Grumf et Vrille en profitent. (mwarfou)\n• On croise des gens de toutes les races : au marché, dans les stations, au palais et en cellule. (mwarfou)\n• Les écharpes, lanternes, perruques et chapeaux qui tombaient mal sont retirés pour le moment. (mwarfou)",
   "maj": {
-    "fichier": "Aphelie_168_maj.zip",
-    "sha256": "2c8799e1c996b1f9c822dbbe8db4a5d5880d1dd40378aa913360601e4c1c2794",
-    "taille": 290923070,
+    "fichier": "Aphelie_169_maj.zip",
+    "sha256": "a71defcf91925c99a936cabb304c8d856ad2f239023848c25db6c3ed9507dfae",
+    "taille": 318666537,
     "socle": 13
   }
 }
