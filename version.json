@@ -1,15 +1,15 @@
 {
-  "numero": 167,
-  "fichier": "Aphelie_167.zip",
-  "sha256": "8745d1e70a00b6dc0e81444b2cf8b6439c32b74ce31aac4cb763a2436f5f880e",
-  "taille": 445121141,
-  "sha256_exe": "5c4e147c58191c7b5db4f00d197ec068c5e9c806a856942ab8080b277646d684",
-  "taille_exe": 655495336,
-  "notes": "• Quatre armes redessinées : la carabine, le pistolet-mitrailleur, le disperseur et le fusil de précision, en bois, laiton et tôle écaillée. (inooxx13)\n• Elles ont le même style que les personnages, en main comme dans les menus. (inooxx13)\n• Les armes rares changent de forme elles aussi et gardent leurs couleurs. (inooxx13)\n• Les dégâts ne changent pas. (inooxx13)",
+  "numero": 168,
+  "fichier": "Aphelie_168.zip",
+  "sha256": "341ee34d114c9c8ad5e76a01f971ece3f9022649e2c9fdaebdd5506716971f5d",
+  "taille": 447984973,
+  "sha256_exe": "7e8965b576620707dcab2da15963b89c6e365dc4557c3e9de175e1e77e15854e",
+  "taille_exe": 658373552,
+  "notes": "• La lance à cristal a sa propre forme : un grand cristal turquoise entre deux mâchoires blanches. (inooxx13)\n• Le canon à résine aussi : un réservoir rose plein de bulles, des tuyaux et une grosse bouche cerclée de cuivre. (inooxx13)\n• En main, ces deux armes ressemblent enfin à leur dessin dans les menus. Leurs dégâts ne changent pas. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_167_maj.zip",
-    "sha256": "75319c8fe147eb6090ac1917076c90cfffcd109b89cd573946366b89371c7df3",
-    "taille": 288058474,
+    "fichier": "Aphelie_168_maj.zip",
+    "sha256": "2c8799e1c996b1f9c822dbbe8db4a5d5880d1dd40378aa913360601e4c1c2794",
+    "taille": 290923070,
     "socle": 13
   }
 }
