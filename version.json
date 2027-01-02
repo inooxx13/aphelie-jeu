@@ -1,15 +1,15 @@
 {
-  "numero": 171,
-  "fichier": "Aphelie_171.zip",
-  "sha256": "b20d79f8ce60ae5c7df108c1cfbdaf9196c06ae856edd2df36b52288a493cb9f",
-  "taille": 490682257,
-  "sha256_exe": "a5fe193def7a46646498d33b3cdbecf01187d2b68462c114efc68249564b8ec4",
-  "taille_exe": 701969576,
-  "notes": "• Le sol des planètes est plus vivant : chaque monde a ses petites plantes, qui poussent par groupes et au pied des rochers. (inooxx13)\n• Herbes dorées à La Ceinture, clochettes qui luisent aux Ruines, perles de glace sur Givre, vrilles au Nid, lames de verre à pointe de braise sur L'Autre Rive. (inooxx13)\n• On passe à travers. Il y en a moins quand on baisse la qualité d'image, et aucune en « Minimale ». (inooxx13)",
+  "numero": 172,
+  "fichier": "Aphelie_172.zip",
+  "sha256": "cee5814e623f09fcd2e195a16f94bc2ddf8be7a6e5f6a49d6d410790e3111af4",
+  "taille": 491490315,
+  "sha256_exe": "547a17b0bdf10e11ca7fc182f0a0d1716f938153958de217e726c918f1da5d55",
+  "taille_exe": 702781656,
+  "notes": "• Les villages sont fleuris : des massifs au pied des maisons, au bord de la route et autour de la place. (inooxx13)\n• Les quinze planètes habitées ont aussi leurs plantes sauvages, différentes sur chacune. (inooxx13)\n• Une planète sauvage n'a pas de massifs : ils arrivent avec le village que l'on y bâtit. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_171_maj.zip",
-    "sha256": "1c6fbe44f8e07e5c4d5ffcfe2ab57c7ace1d46e450fa92cd3db916d66b6fc2bc",
-    "taille": 333662844,
+    "fichier": "Aphelie_172_maj.zip",
+    "sha256": "37358ee6dff19cceb973f91a0340a0c6134a886d66f3710185a146d32e826b4c",
+    "taille": 334472539,
     "socle": 13
   }
 }
