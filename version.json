@@ -1,15 +1,15 @@
 {
-  "numero": 170,
-  "fichier": "Aphelie_170.zip",
-  "sha256": "26f1b89cfec7c00c414b2f0edc71e5b26a041b5e580c028010ff5d5a5918d010",
-  "taille": 485693987,
-  "sha256_exe": "363a03ce07ebd88958851b641ed6be02a7f835b3cb6e1a527201ec690bd20863",
-  "taille_exe": 696945472,
-  "notes": "• Huit nouveaux visages humains au choix, femmes et hommes : infirmière au chignon tressé, cheveux néon, œil bionique, barbe rousse… Chacun a son corps et sa tenue. (mwarfou)\n• Chez les orcs, trois femmes à choisir : la crête, les tresses ou la queue de cheval. On les croise aussi dans leur camp. (mwarfou)\n• Certains sont plus grands, d'autres plus petits. Les nouveaux humains se promènent dans les stations. (mwarfou)\n• L'androïde et les oiseaux n'ont plus d'écharpe. (mwarfou)",
+  "numero": 171,
+  "fichier": "Aphelie_171.zip",
+  "sha256": "b20d79f8ce60ae5c7df108c1cfbdaf9196c06ae856edd2df36b52288a493cb9f",
+  "taille": 490682257,
+  "sha256_exe": "a5fe193def7a46646498d33b3cdbecf01187d2b68462c114efc68249564b8ec4",
+  "taille_exe": 701969576,
+  "notes": "• Le sol des planètes est plus vivant : chaque monde a ses petites plantes, qui poussent par groupes et au pied des rochers. (inooxx13)\n• Herbes dorées à La Ceinture, clochettes qui luisent aux Ruines, perles de glace sur Givre, vrilles au Nid, lames de verre à pointe de braise sur L'Autre Rive. (inooxx13)\n• On passe à travers. Il y en a moins quand on baisse la qualité d'image, et aucune en « Minimale ». (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_170_maj.zip",
-    "sha256": "db122671830d705150962fba7400a096daa6d1d3d6192e24713ff23be9d4d65c",
-    "taille": 328669265,
+    "fichier": "Aphelie_171_maj.zip",
+    "sha256": "1c6fbe44f8e07e5c4d5ffcfe2ab57c7ace1d46e450fa92cd3db916d66b6fc2bc",
+    "taille": 333662844,
     "socle": 13
   }
 }
