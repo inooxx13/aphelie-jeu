@@ -1,15 +1,15 @@
 {
-  "numero": 172,
-  "fichier": "Aphelie_172.zip",
-  "sha256": "cee5814e623f09fcd2e195a16f94bc2ddf8be7a6e5f6a49d6d410790e3111af4",
-  "taille": 491490315,
-  "sha256_exe": "547a17b0bdf10e11ca7fc182f0a0d1716f938153958de217e726c918f1da5d55",
-  "taille_exe": 702781656,
-  "notes": "• Les villages sont fleuris : des massifs au pied des maisons, au bord de la route et autour de la place. (inooxx13)\n• Les quinze planètes habitées ont aussi leurs plantes sauvages, différentes sur chacune. (inooxx13)\n• Une planète sauvage n'a pas de massifs : ils arrivent avec le village que l'on y bâtit. (inooxx13)",
+  "numero": 173,
+  "fichier": "Aphelie_173.zip",
+  "sha256": "f69a6ef587c981c649bd8088424d5a6cd7c0d44f15d63365246be65004419142",
+  "taille": 491494573,
+  "sha256_exe": "670cec93cebc885370ad2751339c240426af09200f0765a33c63f02d4b8a8ae6",
+  "taille_exe": 702785648,
+  "notes": "• À pied, l'écran est plus léger : une réserve s'affiche seulement quand elle change ou quand elle manque. (inooxx13)\n• L montre tout. Pour garder l'ancien écran : Réglages, « Affichage à pied », Complet. (inooxx13)\n• Dans les couloirs de la station, la caméra reste derrière toi, même collé au mur. (inooxx13)",
   "maj": {
-    "fichier": "Aphelie_172_maj.zip",
-    "sha256": "37358ee6dff19cceb973f91a0340a0c6134a886d66f3710185a146d32e826b4c",
-    "taille": 334472539,
+    "fichier": "Aphelie_173_maj.zip",
+    "sha256": "9086a9a212b34dbf4f1e2fd97584edfe332eb0aade2937607fa351b304f92a44",
+    "taille": 334476447,
     "socle": 13
   }
 }
